@@ -66,6 +66,18 @@ mkdir -p logs
 PY="$SDV_PY"
 echo "Interpreter: $PY"
 
+# ESPN Site API refusing both of its hosts: sportsdataverse-py then tries the
+# request through ProxyBonanza, then Decodo (SDV_PY_ESPN_PROXY, sdv-py #1517).
+# Credentials come from ~/.Renviron at call time (Python never reads it); an
+# already-exported value wins, and nothing is printed.
+export SDV_PY_ESPN_PROXY="${SDV_PY_ESPN_PROXY:-1}"
+RENV="${HOME}/.Renviron"
+for v in PROXY_KEY PROXY_PKG DECODO_USER_NAME DECODO_PASSWORD; do
+  if [ -z "${!v:-}" ] && [ -f "$RENV" ]; then
+    export "$v=$(grep -E "^$v=" "$RENV" | head -1 | cut -d= -f2- | tr -d '"\r')"
+  fi
+done
+
 # The resolver's last-resort ambient-python fallback is only safe with this
 # check -- see sdv_preflight in scripts/_venv.sh.
 sdv_preflight sportsdataverse.scrape.espn sportsdataverse.nba
