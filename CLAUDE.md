@@ -88,6 +88,7 @@ python/
   espn_nba_09_player_core_scrape.py  # -> nba/player_core/
 scripts/
   daily_nba_scraper.sh        # CI entry point — per-season loop over 9 scrapers
+  check_scrape_log.sh         # Fails on "!!! SCRAPER FAILED" / push errors in a season log
 nba/                          # Committed scraped output (consumed downstream)
   schedules/{rds,parquet}/
   json/{raw,final}/
@@ -95,6 +96,7 @@ nba/                          # Committed scraped output (consumed downstream)
   standings/  game_rosters/  draft/  player_season_stats/  team_stats/  team_rosters/
 .github/workflows/
   hoopR_nba_data_trigger.yaml # Fires repository_dispatch (event-type daily_nba_data) on push
+  scrape_health.yml           # Red run when a pushed log records a failed scraper or push
 pyproject.toml                # uv-managed deps; sportsdataverse pinned to git main
 uv.lock                       # committed lockfile (uv sync --frozen in CI)
 ```
@@ -117,6 +119,13 @@ per-season log under `logs/`). That push fires
   trigger fires once per season.
 - **Force-pushes do not fire the trigger** (`push` event only). Push
   normally; never force-push to `main`.
+- **A failed scraper turns `scrape-health` red, not the droplet run**: the
+  wrapper still pushes what did scrape and exits 1 into the droplet's cron,
+  where nobody sees it. `.github/workflows/scrape_health.yml` runs
+  `scripts/check_scrape_log.sh` on each pushed season log and fails on its
+  `!!! SCRAPER FAILED` / `::error` lines (the 2026-12-03/04 schedules 403s,
+  hoopR-nba-data #39). It does not cover a run that never starts or never
+  pushes.
 
 The Python scrapers depend on `sportsdataverse-py` (declared in
 `pyproject.toml`, pinned to git `main` via `[tool.uv.sources]`); they call `sdv.nba.espn_nba_pbp(game_id, raw=True)`,

@@ -1,0 +1,59 @@
+name: scrape-health
+
+# The daily scrape runs on the droplet, not here, so a scraper that dies only
+# shows up as a "!!! SCRAPER FAILED" line in the season log it commits. The
+# 2026-12-03/04 schedules 403s went unnoticed that way while the data build
+# reused a stale schedule (hoopR-nba-data #39). This turns that line into a red
+# run on the pushed log commit, which GitHub reports to whoever pushed it.
+#
+# It does not stop the push or the data-build dispatch: whatever did scrape is
+# still published, and hoopR-nba-data fails its own build on a stale schedule.
+
+on:
+  push:
+    branches: [main]
+    paths: ['logs/**']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: repo
+          # nba/ is the payload archive. tree:0 fetches no trees up front,
+          # and the sparse checkout pulls in only the logs and the checker.
+          filter: tree:0
+          sparse-checkout: |
+            logs
+            scripts/check_scrape_log.sh
+          sparse-checkout-cone-mode: false
+
+      - name: Logs in this push
+        id: logs
+        working-directory: repo
+        env:
+          BEFORE: ${{ github.event.before }}
+        # The push payload GitHub hands to Actions has no per-commit file
+        # lists, so diff the pushed range instead: every commit in the push is
+        # covered, and the logs/ pathspec keeps git out of the payload trees.
+        run: |
+          if [ "$BEFORE" = 0000000000000000000000000000000000000000 ]; then
+            echo "::notice ::new branch, no earlier commit to compare against"
+            : > ../changed_logs.txt
+          else
+            git fetch --no-tags --depth=1 --filter=tree:0 origin "$BEFORE"
+            git diff --name-only --diff-filter=d "$BEFORE" HEAD -- 'logs/*.log' > ../changed_logs.txt
+          fi
+          cat ../changed_logs.txt
+          echo "count=$(wc -l < ../changed_logs.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Check for scraper or push failures
+        if: steps.logs.outputs.count != '0'
+        working-directory: repo
+        run: |
+          mapfile -t logs < ../changed_logs.txt
+          bash scripts/check_scrape_log.sh "${logs[@]}"
