@@ -2,7 +2,7 @@
 
 The fixtures are logs/hoopR_nba_raw_logfile_2027.log as the droplet committed
 it on 2026-12-03 (schedules answered 403, hoopR-nba-data #39) and on
-2026-12-05 (the first clean run after the sportsdataverse-py retry fix).
+2026-12-05 (the first clean run after the 403s).
 """
 
 import shutil
