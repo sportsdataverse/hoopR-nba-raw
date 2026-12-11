@@ -42,7 +42,7 @@ testpaths = ["tests"]
 pythonpath = ["python"]
 markers = [
     # Reads the committed nba/ archive tree, which PR CI does not check out
-    # (sparse checkout of the code only). None yet; registered so archive-backed
+    # (sparse checkout of the code only). Used by test_clean_schedule.py; registered so archive-backed
     # tests can be added without touching CI.
     "archive: requires the committed nba/ payload tree",
 ]

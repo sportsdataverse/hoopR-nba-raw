@@ -6,6 +6,11 @@ import pandas as pd
 import pytest
 from espn_nba_01_schedules_scrape import clean_schedule
 
+# Reads the committed nba/ archive, which CI does not check out. Unmarked, the
+# lockout test failed every push to main from 2026-11-18 on, so a red `tests`
+# run stopped meaning anything.
+pytestmark = pytest.mark.archive
+
 PQ = Path(__file__).resolve().parents[1] / "nba" / "schedules" / "parquet"
 SEASONS = sorted(int(p.stem.rsplit("_", 1)[1]) for p in PQ.glob("nba_schedule_*.parquet"))
 
