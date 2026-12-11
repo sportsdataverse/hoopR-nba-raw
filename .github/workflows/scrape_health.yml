@@ -1,0 +1,49 @@
+name: scrape-health
+
+# The daily scrape runs on the droplet, not here, so a scraper that dies only
+# shows up as a "!!! SCRAPER FAILED" line in the season log it commits. The
+# 2026-12-03/04 schedules 403s went unnoticed that way while the data build
+# reused a stale schedule (hoopR-nba-data #39). This turns that line into a red
+# run on the pushed log commit, which GitHub reports to whoever pushed it.
+#
+# It does not stop the push or the data-build dispatch: whatever did scrape is
+# still published, and hoopR-nba-data fails its own build on a stale schedule.
+
+on:
+  push:
+    branches: [main]
+    paths: ['logs/**']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Logs in this push
+        id: logs
+        # Every .log added or changed by any commit in the push, from the
+        # event payload, so a rebased multi-commit push is covered too.
+        run: |
+          jq -r '[.commits[] | (.added + .modified)[]] | unique[] | select(startswith("logs/") and endswith(".log"))' \
+            "$GITHUB_EVENT_PATH" > changed_logs.txt
+          cat changed_logs.txt
+          echo "count=$(wc -l < changed_logs.txt)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v5
+        if: steps.logs.outputs.count != '0'
+        with:
+          path: repo
+          # nba/ is the payload archive; only the logs and the checker are needed.
+          sparse-checkout: |
+            logs
+            scripts/check_scrape_log.sh
+          sparse-checkout-cone-mode: false
+
+      - name: Check for scraper or push failures
+        if: steps.logs.outputs.count != '0'
+        working-directory: repo
+        run: |
+          mapfile -t logs < ../changed_logs.txt
+          bash scripts/check_scrape_log.sh "${logs[@]}"
