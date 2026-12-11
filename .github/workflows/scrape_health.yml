@@ -21,25 +21,35 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Logs in this push
-        id: logs
-        # Every .log added or changed by any commit in the push, from the
-        # event payload, so a rebased multi-commit push is covered too.
-        run: |
-          jq -r '[.commits[] | (.added + .modified)[]] | unique[] | select(startswith("logs/") and endswith(".log"))' \
-            "$GITHUB_EVENT_PATH" > changed_logs.txt
-          cat changed_logs.txt
-          echo "count=$(wc -l < changed_logs.txt)" >> "$GITHUB_OUTPUT"
-
       - uses: actions/checkout@v5
-        if: steps.logs.outputs.count != '0'
         with:
           path: repo
-          # nba/ is the payload archive; only the logs and the checker are needed.
+          # nba/ is the payload archive. tree:0 fetches no trees up front,
+          # and the sparse checkout pulls in only the logs and the checker.
+          filter: tree:0
           sparse-checkout: |
             logs
             scripts/check_scrape_log.sh
           sparse-checkout-cone-mode: false
+
+      - name: Logs in this push
+        id: logs
+        working-directory: repo
+        env:
+          BEFORE: ${{ github.event.before }}
+        # The push payload GitHub hands to Actions has no per-commit file
+        # lists, so diff the pushed range instead: every commit in the push is
+        # covered, and the logs/ pathspec keeps git out of the payload trees.
+        run: |
+          if [ "$BEFORE" = 0000000000000000000000000000000000000000 ]; then
+            echo "::notice ::new branch, no earlier commit to compare against"
+            : > ../changed_logs.txt
+          else
+            git fetch --no-tags --depth=1 --filter=tree:0 origin "$BEFORE"
+            git diff --name-only --diff-filter=d "$BEFORE" HEAD -- 'logs/*.log' > ../changed_logs.txt
+          fi
+          cat ../changed_logs.txt
+          echo "count=$(wc -l < ../changed_logs.txt)" >> "$GITHUB_OUTPUT"
 
       - name: Check for scraper or push failures
         if: steps.logs.outputs.count != '0'
