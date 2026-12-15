@@ -1,6 +1,7 @@
 #!/bin/bash
 # Scrape raw ESPN NBA game JSON, schedules and per-dataset payloads
-# Usage: bash scripts/daily_nba_scraper.sh -s 2025 -e 2025
+# Usage: bash scripts/daily_nba_scraper.sh [-s 2025 -e 2025] [-r true]
+#   (no -s/-e: the current season, see "Season resolution" below)
 
 
 # Commit + push, surviving a remote that moved while the build was running.
@@ -44,16 +45,67 @@ sdv_commit_push() {
   return 1
 }
 
+# Season resolution. With -s/-e omitted the run scrapes the current NBA season,
+# so the crontab need not hard-code a year; an explicit -s/-e always wins, and
+# either one alone sets both ends. NBA seasons are named by the year they END
+# (2027 = 2026-27) and roll over on October 1 (UTC): Oct-Dec of year Y -> Y+1,
+# Jan-Sep -> Y. Same rule as sportsdataverse-py's most_recent_nba_season().
+#   check: bash scripts/daily_nba_scraper.sh --print-season [-s 2027 -e 2027 -r true]
+#          parses the arguments, prints the resolved values and exits: no scrape,
+#          no interpreter, no git.
+# SDV_SEASON_DATE=YYYY-MM-DD stands in for today (tests and what-if checks).
+sdv_current_season() {
+  local today="${SDV_SEASON_DATE:-$(date -u +%Y-%m-%d)}"
+  if ! [[ "$today" =~ ^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$ ]]; then
+    echo "ERROR: season date must be YYYY-MM-DD, got '$today'" >&2
+    return 1
+  fi
+  local year=$((10#${today:0:4})) month=$((10#${today:5:2}))
+  if [ "$month" -ge 10 ]; then echo $((year + 1)); else echo "$year"; fi
+}
+
+PRINT_SEASON=false
+_args=()
+for _a in "$@"; do
+  if [ "$_a" = "--print-season" ]; then PRINT_SEASON=true; else _args+=("$_a"); fi
+done
+set -- ${_args[@]+"${_args[@]}"}
+
 while getopts s:e:r: flag
 do
     case "${flag}" in
         s) START_YEAR=${OPTARG};;
         e) END_YEAR=${OPTARG};;
         r) RESCRAPE=${OPTARG};;
+        # An unknown or malformed option (e.g. --print-season=true) stops here
+        # instead of falling through into a live run.
+        \?) echo "usage: bash scripts/daily_nba_scraper.sh [--print-season] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2;;
     esac
 done
+# getopts stops at the first non-option word; a leftover one (a bare year, an
+# em-dash flag) would otherwise run the default season unasked.
+shift $((OPTIND - 1))
+if [ $# -gt 0 ]; then
+  echo "unexpected argument: $1" >&2; echo "usage: bash scripts/daily_nba_scraper.sh [--print-season] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2
+fi
 
+if [ -z "${START_YEAR:-}" ] && [ -z "${END_YEAR:-}" ]; then
+  START_YEAR=$(sdv_current_season) || exit 2
+fi
+START_YEAR=${START_YEAR:-$END_YEAR}
+END_YEAR=${END_YEAR:-$START_YEAR}
 RESCRAPE=${RESCRAPE:-TRUE}
+# getopts takes the next word as an option's value even when it is another
+# flag (-s -e 2027 sets START_YEAR=-e), so check the resolved values too.
+if ! [[ "$START_YEAR" =~ ^[0-9]{4}$ && "$END_YEAR" =~ ^[0-9]{4}$ ]] || [[ "$RESCRAPE" == -* ]]; then
+  echo "invalid arguments: START_YEAR='$START_YEAR' END_YEAR='$END_YEAR' RESCRAPE='$RESCRAPE'" >&2
+  echo "usage: bash scripts/daily_nba_scraper.sh [--print-season] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2
+fi
+if [ "$PRINT_SEASON" = true ]; then
+  printf 'START_YEAR=%s\nEND_YEAR=%s\nRESCRAPE=%s\n' "$START_YEAR" "$END_YEAR" "$RESCRAPE"
+  exit 0
+fi
+echo "Seasons set to: $START_YEAR-$END_YEAR"
 echo "Rescrape set to: $RESCRAPE"
 mkdir -p logs
 

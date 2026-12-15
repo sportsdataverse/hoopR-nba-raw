@@ -42,6 +42,7 @@ player_core), then commits + pushes. All seasons are integer years.
 ```sh
 # Full daily flow for one or more seasons (the entry point CI uses)
 bash scripts/daily_nba_scraper.sh -s 2025 -e 2025 -r false
+bash scripts/daily_nba_scraper.sh --print-season            # resolved season + flags, no scrape
 
 # Or call any scraper directly when iterating
 python3 python/espn_nba_01_schedules_scrape.py    -s 2025 -e 2025 -r false

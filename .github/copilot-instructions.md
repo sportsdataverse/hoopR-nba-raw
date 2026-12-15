@@ -16,7 +16,7 @@ Do not confuse with `hoopR-nba-stats-raw` (NBA Stats API cache) or
 ## Repository Workflow
 
 - Branch from `main`; `main` is the default and release branch.
-- The CI entry point is `scripts/daily_nba_scraper.sh -s <START> -e <END> -r <true|false>`.
+- The CI entry point is `scripts/daily_nba_scraper.sh [-s <START> -e <END>] [-r <true|false>]`; without `-s`/`-e` it scrapes the league's current season (`--print-season` prints the resolved arguments and exits, no scrape).
 - Scrapers shell out to `sportsdataverse-py`. Fix ESPN parser bugs upstream there, not here.
 - Don't reorganize the `nba/` output tree without aligning `hoopR-nba-data/R/espn_nba_0[1-3]_*.R`.
 - The daily commit message `"NBA Raw Updated (Start: YYYY End: YYYY)"` is parsed downstream — do not change the format.
