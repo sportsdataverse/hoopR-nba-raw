@@ -2688,67 +2688,21 @@
 "uid": "s:40~l:46~e:401910154~c:401910154",
 "date": "2026-12-21T00:00:00Z",
 "timeValid": true,
-"status": "pre",
+"status": "post",
 "statusType": {
-"id": "1",
-"name": "STATUS_SCHEDULED",
-"state": "pre",
-"completed": false,
-"description": "Scheduled",
-"detail": "Sun, December 20th at 7:00 PM EST",
-"shortDetail": "12/20 - 7:00 PM EST"
+"id": "3",
+"name": "STATUS_FINAL",
+"state": "post",
+"completed": true,
+"description": "Final",
+"detail": "Final",
+"shortDetail": "Final"
 },
 "neutralSite": false,
-"broadcasts": [
-{
-"type": {
-"id": "6",
-"shortName": "Subscription Package"
-},
-"market": {
-"id": "3",
-"type": "Away"
-},
-"media": {
-"shortName": "NBA League Pass"
-},
-"lang": "en",
-"region": "us"
-},
-{
-"type": {
-"id": "1",
-"shortName": "TV"
-},
-"market": {
-"id": "3",
-"type": "Away"
-},
-"media": {
-"shortName": "KSBI"
-},
-"lang": "en",
-"region": "us"
-},
-{
-"type": {
-"id": "4",
-"shortName": "Streaming"
-},
-"market": {
-"id": "3",
-"type": "Away"
-},
-"media": {
-"shortName": "Thunder App"
-},
-"lang": "en",
-"region": "us"
-}
-],
 "competitors": [
 {
 "homeAway": "home",
+"winner": false,
 "team": {
 "id": "1",
 "uid": "s:40~l:46~t:1",
@@ -2813,10 +2767,11 @@
 }
 ]
 },
-"score": "0"
+"score": "110"
 },
 {
 "homeAway": "away",
+"winner": true,
 "team": {
 "id": "25",
 "uid": "s:40~l:46~t:25",
@@ -2881,7 +2836,7 @@
 }
 ]
 },
-"score": "0"
+"score": "120"
 }
 ],
 "links": [
@@ -2986,6 +2941,66 @@
 "injuries": [
 {
 "status": "Out",
+"date": "2026-12-20T22:34Z",
+"athlete": {
+"id": "4432823",
+"uid": "s:40~l:46~a:4432823",
+"guid": "313a44e5-e230-3d17-91c0-307106d0087f",
+"lastName": "Williams",
+"fullName": "Jaylin Williams",
+"displayName": "Jaylin Williams",
+"shortName": "J. Williams",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nba/player/_/id/4432823/jaylin-williams",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png",
+"alt": "Jaylin Williams"
+},
+"jersey": "6",
+"position": {
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F"
+},
+"collegeAthlete": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4432823?lang=en&region=us"
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT",
+"displayDescription": "Out"
+},
+"type": "Back",
+"location": "Torso",
+"detail": "Spasms",
+"returnDate": "2026-12-22"
+}
+},
+{
+"status": "Out",
 "date": "2026-12-19T22:54Z",
 "athlete": {
 "id": "2991350",
@@ -3046,66 +3061,6 @@
 }
 },
 {
-"status": "Day-To-Day",
-"date": "2026-12-19T22:52Z",
-"athlete": {
-"id": "4432823",
-"uid": "s:40~l:46~a:4432823",
-"guid": "313a44e5-e230-3d17-91c0-307106d0087f",
-"lastName": "Williams",
-"fullName": "Jaylin Williams",
-"displayName": "Jaylin Williams",
-"shortName": "J. Williams",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nba/player/_/id/4432823/jaylin-williams",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png",
-"alt": "Jaylin Williams"
-},
-"jersey": "6",
-"position": {
-"name": "Forward",
-"displayName": "Forward",
-"abbreviation": "F"
-},
-"collegeAthlete": {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4432823?lang=en&region=us"
-},
-"status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
-}
-},
-"type": {
-"id": "6",
-"name": "INJURY_STATUS_DAYTODAY",
-"description": "day-to-day",
-"abbreviation": "DD"
-},
-"details": {
-"fantasyStatus": {
-"description": "GTD",
-"abbreviation": "GTD",
-"displayDescription": "GTD"
-},
-"type": "Back",
-"location": "Torso",
-"detail": "Spasms",
-"returnDate": "2026-12-20"
-}
-},
-{
 "status": "Out",
 "date": "2026-12-19T19:23Z",
 "athlete": {
@@ -3155,9 +3110,9 @@
 },
 "details": {
 "fantasyStatus": {
-"description": "OUT",
-"abbreviation": "OUT",
-"displayDescription": "Out"
+"description": "OFS",
+"abbreviation": "OFS",
+"displayDescription": "OFS"
 },
 "type": "Knee",
 "location": "Leg",
@@ -4075,105 +4030,34 @@
 },
 "articles": [
 {
-"id": 50835771,
-"nowId": "1-50835771",
-"contentKey": "50835771-1-22-1",
-"dataSourceIdentifier": "d6ae90ad7aa0c",
-"type": "Preview",
-"headline": "Atlanta and Oklahoma City meet in non-conference showdown",
-"description": "Oklahoma City Thunder (14-13, ninth in the Western Conference) vs. Atlanta Hawks (17-10, fourth in the Eastern Conference)",
-"lastModified": "2026-12-20T07:23:33Z",
-"published": "2026-12-20T07:23:33Z",
+"id": 50819571,
+"nowId": "1-50819571",
+"contentKey": "50819571-1-6-1",
+"dataSourceIdentifier": "862a81914394c",
+"type": "Story",
+"headline": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
+"description": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
+"lastModified": "2026-12-21T10:14:11Z",
+"published": "2026-12-21T10:14:11Z",
 "images": [
 {
-"type": "stitcher",
-"name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.applewatch.awayhome.1"
+"dataSourceIdentifier": "f8d06bd86293d",
+"id": 50685985,
+"type": "header",
+"name": "Barry Sanders and Emmitt Smith on the friendly rivalry between Jahmyr Gibbs and Bijan Robinson [1296x729]",
+"alt": "Barry Sanders and Emmitt Smith on the friendly rivalry between Jahmyr Gibbs and Bijan Robinson",
+"credit": "ESPN",
+"height": 729,
+"width": 1296,
+"url": "https://a.espncdn.com/photo/2026/1204/nba_seven-players_16x9.png"
 },
 {
-"type": "stitcher",
-"name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.applewatch.homeaway.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.16x9.1",
-"ratio": "16x9",
-"height": 173,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.16x9.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.16x9.1",
-"ratio": "16x9",
-"height": 173,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.homeaway.16x9.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.1x1.1",
-"ratio": "1x1",
-"height": 308,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.1x1.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.1x1.1",
-"ratio": "1x1",
-"height": 308,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.homeaway.1x1.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.5x2.1",
-"ratio": "5x2",
-"height": 124,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.5x2.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.5x2.1",
-"ratio": "5x2",
-"height": 124,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.homeaway.5x2.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.16x9.2",
-"ratio": "16x9",
-"height": 353,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.16x9.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.16x9.2",
-"ratio": "16x9",
-"height": 353,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.homeaway.16x9.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.5x2.2",
-"ratio": "5x2",
-"height": 251,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.5x2.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.5x2.2",
-"ratio": "5x2",
-"height": 251,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.homeaway.5x2.2"
+"type": "Media",
+"name": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+"caption": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+"height": 324,
+"width": 576,
+"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg"
 }
 ],
 "categories": [
@@ -4204,244 +4088,237 @@
 }
 },
 {
-"id": 4358,
+"id": 343502,
+"type": "topic",
+"guid": "128bbd3d-8775-0ab1-e970-30664ab9d3e2",
+"description": "nba trade deadline",
+"sportId": 0,
+"topicId": 717
+},
+{
+"id": 601968,
+"type": "athlete",
+"uid": "s:40~l:46~a:4684742",
+"guid": "ee7a682c-a3e6-39eb-9bfa-2b7a84ae7e76",
+"description": "Ausar Thompson",
+"sportId": 46,
+"athleteId": 4684742,
+"athlete": {
+"id": 4684742,
+"description": "Ausar Thompson",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4684742/ausar-thompson"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4684742/ausar-thompson"
+}
+}
+}
+}
+},
+{
+"id": 106460,
+"type": "athlete",
+"uid": "s:40~l:46~a:6583",
+"guid": "dcf63163-4dbf-c59d-1920-3ecc2f8bd5fb",
+"description": "Anthony Davis",
+"sportId": 46,
+"athleteId": 6583,
+"athlete": {
+"id": 6583,
+"description": "Anthony Davis",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/6583/anthony-davis"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/6583/anthony-davis"
+}
+}
+}
+}
+},
+{
+"id": 128815,
+"type": "athlete",
+"uid": "s:40~l:46~a:3059318",
+"guid": "89410119-0011-5ba0-efed-7b0b6c756c23",
+"description": "Joel Embiid",
+"sportId": 46,
+"athleteId": 3059318,
+"athlete": {
+"id": 3059318,
+"description": "Joel Embiid",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/3059318/joel-embiid"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/3059318/joel-embiid"
+}
+}
+}
+}
+},
+{
+"id": 92019,
+"type": "athlete",
+"uid": "s:40~l:46~a:6442",
+"guid": "4fb2e3fc-ad79-d9bc-ddd9-bbb09f29ead3",
+"description": "Kyrie Irving",
+"sportId": 46,
+"athleteId": 6442,
+"athlete": {
+"id": 6442,
+"description": "Kyrie Irving",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/6442/kyrie-irving"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/6442/kyrie-irving"
+}
+}
+}
+}
+},
+{
+"id": 457645,
+"type": "athlete",
+"uid": "s:40~l:46~a:4594268",
+"guid": "a2edb458-a371-3fba-ba5a-b24dd2fd2d9e",
+"description": "Anthony Edwards",
+"sportId": 46,
+"athleteId": 4594268,
+"athlete": {
+"id": 4594268,
+"description": "Anthony Edwards",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4594268/anthony-edwards"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4594268/anthony-edwards"
+}
+}
+}
+}
+},
+{
+"id": 533656,
+"type": "athlete",
+"uid": "s:40~l:46~a:4869342",
+"guid": "7b066993-61be-35fd-9070-c1b9a57c7b31",
+"description": "Dyson Daniels",
+"sportId": 46,
+"athleteId": 4869342,
+"athlete": {
+"id": 4869342,
+"description": "Dyson Daniels",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4869342/dyson-daniels"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4869342/dyson-daniels"
+}
+}
+}
+}
+},
+{
+"id": 688554,
+"type": "athlete",
+"uid": "s:40~l:46~a:5037871",
+"guid": "d8fd1989-052d-3e45-91f2-6fda54fa5c8e",
+"description": "Dylan Harper",
+"sportId": 46,
+"athleteId": 5037871,
+"athlete": {
+"id": 5037871,
+"description": "Dylan Harper",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/5037871/dylan-harper"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/5037871/dylan-harper"
+}
+}
+}
+}
+},
+{
+"id": 4422,
 "type": "team",
-"uid": "s:40~l:46~t:1",
-"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
-"description": "Atlanta Hawks",
+"uid": "s:40~l:46~t:8",
+"guid": "4e096981-dc02-51d0-3dcd-2468fcc1e22d",
+"description": "Detroit Pistons",
 "sportId": 46,
-"teamId": 1,
+"teamId": 8,
 "team": {
-"id": 1,
-"description": "Atlanta Hawks",
-"abbreviation": "ATL",
-"shortDisplayName": "Hawks",
+"id": 8,
+"description": "Detroit Pistons",
+"abbreviation": "DET",
+"shortDisplayName": "Pistons",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+"href": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+"href": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
 }
 }
 }
 }
 },
 {
-"id": 4695,
+"id": 4339,
 "type": "team",
-"uid": "s:40~l:46~t:25",
-"guid": "bd458c44-2d33-47eb-cebc-35d3d4ac595c",
-"description": "Oklahoma City Thunder",
+"uid": "s:40~l:46~t:27",
+"guid": "64d73af6-b8ec-e213-87e8-a4eab3a692e7",
+"description": "Washington Wizards",
 "sportId": 46,
-"teamId": 25,
+"teamId": 27,
 "team": {
-"id": 25,
-"description": "Oklahoma City Thunder",
-"abbreviation": "OKC",
-"shortDisplayName": "Thunder",
+"id": 27,
+"description": "Washington Wizards",
+"abbreviation": "WSH",
+"shortDisplayName": "Wizards",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
+"href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
-}
-}
-}
-}
-},
-{
-"type": "event",
-"uid": "s:40~l:46~e:401910154",
-"guid": "845f9fba-b27a-3545-9064-521e24e275c3",
-"description": "Oklahoma City Thunder @ Atlanta Hawks",
-"eventId": 401910154,
-"event": {
-"id": 401910154,
-"sport": "basketball",
-"league": "nba",
-"description": "Oklahoma City Thunder @ Atlanta Hawks"
-}
-}
-],
-"links": {
-"api": {
-"self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50835771"
-}
-},
-"app": {
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50835771"
-}
-},
-"mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50835771"
-},
-"web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910154"
-}
-},
-"premium": false
-},
-{
-"id": 50835770,
-"nowId": "1-50835770",
-"contentKey": "50835770-1-22-1",
-"dataSourceIdentifier": "9a9c3d893689c",
-"type": "Preview",
-"headline": "Philadelphia plays Charlotte, aims to break road slide",
-"description": "Philadelphia 76ers (19-9, second in the Eastern Conference) vs. Charlotte Hornets (9-18, 14th in the Eastern Conference)",
-"lastModified": "2026-12-20T07:23:32Z",
-"published": "2026-12-20T07:23:32Z",
-"images": [
-{
-"type": "stitcher",
-"name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.applewatch.awayhome.1"
-},
-{
-"type": "stitcher",
-"name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.applewatch.homeaway.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.16x9.1",
-"ratio": "16x9",
-"height": 173,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.awayhome.16x9.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.16x9.1",
-"ratio": "16x9",
-"height": 173,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.homeaway.16x9.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.1x1.1",
-"ratio": "1x1",
-"height": 308,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.awayhome.1x1.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.1x1.1",
-"ratio": "1x1",
-"height": 308,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.homeaway.1x1.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.5x2.1",
-"ratio": "5x2",
-"height": 124,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.awayhome.5x2.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.5x2.1",
-"ratio": "5x2",
-"height": 124,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.homeaway.5x2.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.16x9.2",
-"ratio": "16x9",
-"height": 353,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.awayhome.16x9.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.16x9.2",
-"ratio": "16x9",
-"height": 353,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.homeaway.16x9.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.5x2.2",
-"ratio": "5x2",
-"height": 251,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.awayhome.5x2.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.5x2.2",
-"ratio": "5x2",
-"height": 251,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910159.png?templateId=espn.all.homeaway.5x2.2"
-}
-],
-"categories": [
-{
-"id": 9577,
-"type": "league",
-"uid": "s:40~l:46",
-"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-"description": "NBA",
-"sportId": 46,
-"leagueId": 46,
-"league": {
-"id": 46,
-"description": "NBA",
-"abbreviation": "NBA",
-"links": {
-"mobile": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-},
-"web": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-}
-}
-}
-},
-{
-"id": 127884,
-"type": "team",
-"uid": "s:40~l:46~t:30",
-"guid": "377633c2-0dd1-91a1-83c0-9ed2d0c00ea1",
-"description": "Charlotte Hornets",
-"sportId": 46,
-"teamId": 30,
-"team": {
-"id": 30,
-"description": "Charlotte Hornets",
-"abbreviation": "CHA",
-"shortDisplayName": "Hornets",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets"
+"href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
 }
 }
 }
@@ -4475,70 +4352,249 @@
 }
 },
 {
-"type": "event",
-"uid": "s:40~l:46~e:401910159",
-"guid": "0cb8be64-a48b-3689-8937-0fe2841ffa67",
-"description": "Philadelphia 76ers @ Charlotte Hornets",
-"eventId": 401910159,
-"event": {
-"id": 401910159,
-"sport": "basketball",
-"league": "nba",
-"description": "Philadelphia 76ers @ Charlotte Hornets"
+"id": 4485,
+"type": "team",
+"uid": "s:40~l:46~t:6",
+"guid": "f00d1f4e-4ce6-d581-466c-5b52531cf7ad",
+"description": "Dallas Mavericks",
+"sportId": 46,
+"teamId": 6,
+"team": {
+"id": 6,
+"description": "Dallas Mavericks",
+"abbreviation": "DAL",
+"shortDisplayName": "Mavericks",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
+}
+}
+}
+}
+},
+{
+"id": 4533,
+"type": "team",
+"uid": "s:40~l:46~t:16",
+"guid": "13f727cb-254d-b484-a337-93fcc0047add",
+"description": "Minnesota Timberwolves",
+"sportId": 46,
+"teamId": 16,
+"team": {
+"id": 16,
+"description": "Minnesota Timberwolves",
+"abbreviation": "MIN",
+"shortDisplayName": "Timberwolves",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+}
+}
+}
+}
+},
+{
+"id": 4358,
+"type": "team",
+"uid": "s:40~l:46~t:1",
+"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
+"description": "Atlanta Hawks",
+"sportId": 46,
+"teamId": 1,
+"team": {
+"id": 1,
+"description": "Atlanta Hawks",
+"abbreviation": "ATL",
+"shortDisplayName": "Hawks",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+}
+}
+}
+}
+},
+{
+"id": 4548,
+"type": "team",
+"uid": "s:40~l:46~t:24",
+"guid": "8aef8547-32f5-0943-a1de-e734567674cc",
+"description": "San Antonio Spurs",
+"sportId": 46,
+"teamId": 24,
+"team": {
+"id": 24,
+"description": "San Antonio Spurs",
+"abbreviation": "SA",
+"shortDisplayName": "Spurs",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+}
+}
+}
+}
+},
+{
+"id": 737430,
+"type": "contributor",
+"guid": "a6810773-d3f7-3f7b-b268-6dab1e4f9ede",
+"description": "Vincent Goodwill",
+"slug": "vincent-goodwill",
+"contributor": {
+"id": 4253,
+"description": "Vincent Goodwill"
 }
 }
 ],
+"byline": "Vincent Goodwill",
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50835770"
+"href": "https://content.core.api.espn.com/v1/sports/news/50819571"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50835770"
+"href": "sportscenter://x-callback-url/showStory?uid=50819571"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50835770"
+"href": "http://m.espn.go.com/nba/story?storyId=50819571"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910159"
+"href": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving"
 }
 },
 "premium": false
 },
 {
-"id": 50835675,
-"nowId": "1-50835675",
-"contentKey": "50835675-1-5-1",
-"dataSourceIdentifier": "f271f63f39d62",
-"type": "HeadlineNews",
-"headline": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
-"description": "Down two starters including league MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Los Angeles Lakers outlasted the Nuggets 114-106 on Saturday, with coach JJ Redick calling his team \"a very connected group.\"",
-"lastModified": "2026-12-20T07:30:25Z",
-"published": "2026-12-20T07:30:25Z",
+"id": 50846167,
+"nowId": "1-50846167",
+"contentKey": "50846167-1-22-1",
+"dataSourceIdentifier": "2d335d1fbdb10",
+"type": "Preview",
+"headline": "Los Angeles plays Indiana, seeks 5th straight win",
+"description": "Indiana Pacers (12-16, 10th in the Eastern Conference) vs. Los Angeles Lakers (22-6, second in the Western Conference)",
+"lastModified": "2026-12-21T07:03:45Z",
+"published": "2026-12-21T07:03:45Z",
 "images": [
 {
-"dataSourceIdentifier": "9af6695227aa6",
-"id": 50835558,
-"type": "header",
-"name": "Austin Reaves [600x400]",
-"credit": "Christopher Hanewinckel-Imagn Images",
-"height": 400,
-"width": 600,
-"url": "https://a.espncdn.com/photo/2026/1220/r1762260_600x400_3-2.jpg"
+"type": "stitcher",
+"name": "espn.applewatch.awayhome.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.applewatch.awayhome.1"
+},
+{
+"type": "stitcher",
+"name": "espn.applewatch.homeaway.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.applewatch.homeaway.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.awayhome.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.homeaway.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.awayhome.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.homeaway.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.awayhome.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.homeaway.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.awayhome.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.homeaway.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.awayhome.5x2.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910167.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
-{
-"id": 409224,
-"type": "topic",
-"guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-"description": "news",
-"sportId": 0,
-"topicId": 781
-},
 {
 "id": 9577,
 "type": "league",
@@ -4560,33 +4616,6 @@
 "web": {
 "leagues": {
 "href": "https://www.espn.com/nba/"
-}
-}
-}
-}
-},
-{
-"id": 4502,
-"type": "team",
-"uid": "s:40~l:46~t:7",
-"guid": "c4aceb39-0eb9-a30b-1120-9cb5b12b677a",
-"description": "Denver Nuggets",
-"sportId": 46,
-"teamId": 7,
-"team": {
-"id": 7,
-"description": "Denver Nuggets",
-"abbreviation": "DEN",
-"shortDisplayName": "Nuggets",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
 }
 }
 }
@@ -4620,77 +4649,169 @@
 }
 },
 {
-"id": 698422,
-"type": "contributor",
-"guid": "1d8ecf87-0581-33b4-9cad-7e7d488956ab",
-"description": "Dave McMenamin",
-"slug": "dave-mcmenamin",
-"contributor": {
-"id": 1836,
-"description": "Dave McMenamin"
+"id": 4438,
+"type": "team",
+"uid": "s:40~l:46~t:11",
+"guid": "547fc042-3e02-4795-9637-9ab84322b625",
+"description": "Indiana Pacers",
+"sportId": 46,
+"teamId": 11,
+"team": {
+"id": 11,
+"description": "Indiana Pacers",
+"abbreviation": "IND",
+"shortDisplayName": "Pacers",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+}
+}
+}
+}
+},
+{
+"type": "event",
+"uid": "s:40~l:46~e:401910167",
+"guid": "a1ba24f9-3408-35d4-9d80-671c9a023bb6",
+"description": "Indiana Pacers @ Los Angeles Lakers",
+"eventId": 401910167,
+"event": {
+"id": 401910167,
+"sport": "basketball",
+"league": "nba",
+"description": "Indiana Pacers @ Los Angeles Lakers"
 }
 }
 ],
-"byline": "Dave McMenamin",
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50835675"
+"href": "https://content.core.api.espn.com/v1/sports/news/50846167"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50835675"
+"href": "sportscenter://x-callback-url/showStory?uid=50846167"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50835675"
+"href": "http://m.espn.go.com/nba/story?storyId=50846167"
 },
 "web": {
-"href": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory"
+"href": "http://www.espn.com/nba/preview?gameId=401910167"
 }
 },
 "premium": false
 },
 {
-"id": 50835272,
-"nowId": "1-50835272",
-"contentKey": "50835272-1-5-1",
-"dataSourceIdentifier": "e4d47da1fd4bb",
-"type": "HeadlineNews",
-"headline": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
-"description": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
-"lastModified": "2026-12-20T06:21:34Z",
-"published": "2026-12-20T06:21:34Z",
+"id": 50846166,
+"nowId": "1-50846166",
+"contentKey": "50846166-1-22-1",
+"dataSourceIdentifier": "2adb4ad87e750",
+"type": "Preview",
+"headline": "Flagg leads Dallas against Golden State after 48-point game",
+"description": "Dallas Mavericks (16-11, seventh in the Western Conference) vs. Golden State Warriors (15-13, 10th in the Western Conference)",
+"lastModified": "2026-12-21T07:03:44Z",
+"published": "2026-12-21T07:03:44Z",
 "images": [
 {
-"dataSourceIdentifier": "b5f751a87e509",
-"id": 50835131,
-"type": "header",
-"name": "Cooper Flagg [600x600]",
-"credit": "Getty Images",
-"height": 600,
-"width": 600,
-"url": "https://a.espncdn.com/photo/2026/1220/r1762249_600x600_1-1.jpg"
+"type": "stitcher",
+"name": "espn.applewatch.awayhome.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.applewatch.awayhome.1"
 },
 {
-"type": "Media",
-"name": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
-"caption": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
-"height": 324,
-"width": 576,
-"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/ss_20261219_222324947_3799222/ss_20261219_222324947_3799222.jpg"
+"type": "stitcher",
+"name": "espn.applewatch.homeaway.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.applewatch.homeaway.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.awayhome.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.homeaway.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.awayhome.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.homeaway.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.awayhome.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.homeaway.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.awayhome.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.homeaway.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.awayhome.5x2.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910171.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
-{
-"id": 409224,
-"type": "topic",
-"guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-"description": "news",
-"sportId": 0,
-"topicId": 781
-},
 {
 "id": 9577,
 "type": "league",
@@ -4712,6 +4833,33 @@
 "web": {
 "leagues": {
 "href": "https://www.espn.com/nba/"
+}
+}
+}
+}
+},
+{
+"id": 4600,
+"type": "team",
+"uid": "s:40~l:46~t:9",
+"guid": "77a8546f-24bf-a333-8161-bf9f75396c49",
+"description": "Golden State Warriors",
+"sportId": 46,
+"teamId": 9,
+"team": {
+"id": 9,
+"description": "Golden State Warriors",
+"abbreviation": "GS",
+"shortDisplayName": "Warriors",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
 }
 }
 }
@@ -4745,407 +4893,59 @@
 }
 },
 {
-"id": 4392,
-"type": "team",
-"uid": "s:40~l:46~t:4",
-"guid": "e588ccf1-ba03-ea43-c34c-9a9c8d1895ca",
-"description": "Chicago Bulls",
-"sportId": 46,
-"teamId": 4,
-"team": {
-"id": 4,
-"description": "Chicago Bulls",
-"abbreviation": "CHI",
-"shortDisplayName": "Bulls",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
-}
-}
-}
-}
-},
-{
-"id": 686869,
-"type": "athlete",
-"uid": "s:40~l:46~a:5041939",
-"guid": "6cf6ea11-b3e4-35fd-bb91-f9f6caf6e2c8",
-"description": "Cooper Flagg",
-"sportId": 46,
-"athleteId": 5041939,
-"athlete": {
-"id": 5041939,
-"description": "Cooper Flagg",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/5041939/cooper-flagg"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/5041939/cooper-flagg"
-}
-}
-}
-}
-},
-{
-"id": 698423,
-"type": "contributor",
-"guid": "4ef3a72c-8433-33cc-9d1c-a89460e4a177",
-"description": "Tim MacMahon",
-"slug": "tim-macmahon",
-"contributor": {
-"id": 1808,
-"description": "Tim MacMahon"
+"type": "event",
+"uid": "s:40~l:46~e:401910171",
+"guid": "e34187b1-c12e-3ecc-bc9e-0628ed44b3e6",
+"description": "Dallas Mavericks @ Golden State Warriors",
+"eventId": 401910171,
+"event": {
+"id": 401910171,
+"sport": "basketball",
+"league": "nba",
+"description": "Dallas Mavericks @ Golden State Warriors"
 }
 }
 ],
-"byline": "Tim MacMahon",
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50835272"
+"href": "https://content.core.api.espn.com/v1/sports/news/50846166"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50835272"
+"href": "sportscenter://x-callback-url/showStory?uid=50846166"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50835272"
+"href": "http://m.espn.go.com/nba/story?storyId=50846166"
 },
 "web": {
-"href": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
+"href": "http://www.espn.com/nba/preview?gameId=401910171"
 }
 },
 "premium": false
 },
 {
-"id": 50835099,
-"nowId": "1-50835099",
-"contentKey": "50835099-1-293-1",
-"dataSourceIdentifier": "300e0d57234ba",
-"type": "Media",
-"headline": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-"description": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-"lastModified": "2026-12-20T05:22:31Z",
-"published": "2026-12-20T05:22:31Z",
-"images": [
-{
-"name": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-"caption": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-"alt": "",
-"height": 324,
-"width": 576,
-"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/1e5778e6-7c4c-4937-bc50-2f8c35c219fa/1e5778e6-7c4c-4937-bc50-2f8c35c219fa.jpg"
-}
-],
-"categories": [
-{
-"id": 154355,
-"type": "athlete",
-"uid": "s:40~l:46~a:3936299",
-"guid": "153b92a9-8489-74e3-c524-6527eb991e84",
-"description": "Jamal Murray",
-"sportId": 46,
-"athleteId": 3936299,
-"athlete": {
-"id": 3936299,
-"description": "Jamal Murray",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/3936299/jamal-murray"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/3936299/jamal-murray"
-}
-}
-}
-}
-},
-{
-"id": 4502,
-"type": "team",
-"uid": "s:40~l:46~t:7",
-"guid": "c4aceb39-0eb9-a30b-1120-9cb5b12b677a",
-"description": "Denver Nuggets",
-"sportId": 46,
-"teamId": 7,
-"team": {
-"id": 7,
-"description": "Denver Nuggets",
-"abbreviation": "DEN",
-"shortDisplayName": "Nuggets",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-}
-}
-}
-}
-},
-{
-"id": 4630,
-"type": "team",
-"uid": "s:40~l:46~t:13",
-"guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
-"description": "Los Angeles Lakers",
-"sportId": 46,
-"teamId": 13,
-"team": {
-"id": 13,
-"description": "Los Angeles Lakers",
-"abbreviation": "LAL",
-"shortDisplayName": "Lakers",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
-}
-}
-}
-}
-},
-{
-"id": 533743,
-"type": "athlete",
-"uid": "s:40~l:46~a:4431767",
-"guid": "44c766da-e62b-549a-0575-18b1efc537a1",
-"description": "Christian Braun",
-"sportId": 46,
-"athleteId": 4431767,
-"athlete": {
-"id": 4431767,
-"description": "Christian Braun",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4431767/christian-braun"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4431767/christian-braun"
-}
-}
-}
-}
-},
-{
-"id": 711821,
-"type": "editorialindicator",
-"guid": "f3e05446-8d07-3064-a239-c10c32884ea2",
-"description": "SC4U - Full Highlight"
-},
-{
-"id": 503007,
-"type": "athlete",
-"uid": "s:40~l:46~a:4066457",
-"guid": "8a9d9e1c-6174-0009-4883-3b4e16b492d0",
-"description": "Austin Reaves",
-"sportId": 46,
-"athleteId": 4066457,
-"athlete": {
-"id": 4066457,
-"description": "Austin Reaves",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4066457/austin-reaves"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4066457/austin-reaves"
-}
-}
-}
-}
-},
-{
-"id": 492287,
-"type": "athlete",
-"uid": "s:40~l:46~a:4433137",
-"guid": "ddb32530-906d-3a8e-94c6-e72430294a1a",
-"description": "Ziaire Williams",
-"sportId": 46,
-"athleteId": 4433137,
-"athlete": {
-"id": 4433137,
-"description": "Ziaire Williams",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4433137/ziaire-williams"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4433137/ziaire-williams"
-}
-}
-}
-}
-},
-{
-"id": 9577,
-"type": "league",
-"uid": "s:40~l:46",
-"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-"description": "NBA",
-"sportId": 46,
-"leagueId": 46,
-"league": {
-"id": 46,
-"description": "NBA",
-"abbreviation": "NBA",
-"links": {
-"mobile": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-},
-"web": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-}
-}
-}
-},
-{
-"id": 711827,
-"type": "editorialindicator",
-"guid": "26380a67-7938-32a0-9c82-33abab9f7ad4",
-"description": "3 Star Rating"
-},
-{
-"id": 711824,
-"type": "editorialindicator",
-"guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
-"description": "SC4U  - Eligible"
-},
-{
-"id": 409228,
-"type": "topic",
-"guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-"description": "fantasy",
-"sportId": 0,
-"topicId": 785
-},
-{
-"id": 191422,
-"type": "topic",
-"guid": "9660cd01-90a5-2726-f826-03bcf57d32ae",
-"description": "nba highlight",
-"sportId": 0,
-"topicId": 707
-},
-{
-"id": 12025,
-"type": "league",
-"guid": "12c6e39f-b760-49b1-8e4c-b3eb90814c34",
-"description": "Fantasy NBA",
-"sportId": 0,
-"leagueId": 3090,
-"league": {
-"id": 3090,
-"description": "Fantasy NBA"
-}
-},
-{
-"type": "event",
-"uid": "s:40~l:46~e:401910148",
-"guid": "3c6bf4fa-e3e8-35f5-86b4-83a32ca0f052",
-"description": "Los Angeles Lakers @ Denver Nuggets",
-"eventId": 401910148,
-"event": {
-"id": 401910148,
-"sport": "basketball",
-"league": "nba",
-"description": "Los Angeles Lakers @ Denver Nuggets",
-"links": {
-"mobile": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910148"
-}
-},
-"web": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910148"
-}
-}
-}
-}
-}
-],
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/fec79dd0-fdb6-4e40-a4c4-d10a23e7ffd9"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50835099"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50835099&videoDSI=300e0d57234ba"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50835099/game-highlights",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50835099/game-highlights",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=300e0d57234ba"
-}
-}
-}
-},
-"premium": false
-},
-{
-"id": 50834991,
-"nowId": "1-50834991",
-"contentKey": "50834991-1-21-1",
-"dataSourceIdentifier": "8e510a041c1c2",
-"type": "Recap",
-"headline": "Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
-"description": "\u2014 Austin Reaves scored 27 points, and the short-handed Los Angeles Lakers spoiled the debut of three Denver players with a 114-106 win over the Nuggets on Saturday night.",
-"lastModified": "2026-12-20T05:03:32Z",
-"published": "2026-12-20T05:03:32Z",
+"id": 50846165,
+"nowId": "1-50846165",
+"contentKey": "50846165-1-22-1",
+"dataSourceIdentifier": "ae3b2afa98d21",
+"type": "Preview",
+"headline": "Los Angeles faces Denver on 5-game home skid",
+"description": "Denver Nuggets (14-12, eighth in the Western Conference) vs. Los Angeles Clippers (5-22, 14th in the Western Conference)",
+"lastModified": "2026-12-21T07:03:43Z",
+"published": "2026-12-21T07:03:43Z",
 "images": [
 {
 "type": "stitcher",
 "name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.applewatch.awayhome.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.applewatch.awayhome.1"
 },
 {
 "type": "stitcher",
 "name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.applewatch.homeaway.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.applewatch.homeaway.1"
 },
 {
 "type": "stitcher",
@@ -5153,7 +4953,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.awayhome.16x9.1"
 },
 {
 "type": "stitcher",
@@ -5161,7 +4961,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.homeaway.16x9.1"
 },
 {
 "type": "stitcher",
@@ -5169,7 +4969,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.awayhome.1x1.1"
 },
 {
 "type": "stitcher",
@@ -5177,7 +4977,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.homeaway.1x1.1"
 },
 {
 "type": "stitcher",
@@ -5185,7 +4985,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.awayhome.5x2.1"
 },
 {
 "type": "stitcher",
@@ -5193,7 +4993,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.homeaway.5x2.1"
 },
 {
 "type": "stitcher",
@@ -5201,7 +5001,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.awayhome.16x9.2"
 },
 {
 "type": "stitcher",
@@ -5209,7 +5009,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.homeaway.16x9.2"
 },
 {
 "type": "stitcher",
@@ -5217,7 +5017,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.awayhome.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.awayhome.5x2.2"
 },
 {
 "type": "stitcher",
@@ -5225,15 +5025,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910148.png?templateId=espn.all.homeaway.5x2.2"
-},
-{
-"type": "Media",
-"name": "Walker Kessler elevates for jam",
-"caption": "Walker Kessler elevates for jam",
-"height": 324,
-"width": 576,
-"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/30961729-21f2-48c5-850f-4af51556306f/30961729-21f2-48c5-850f-4af51556306f.jpg"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910168.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
@@ -5258,6 +5050,33 @@
 "web": {
 "leagues": {
 "href": "https://www.espn.com/nba/"
+}
+}
+}
+}
+},
+{
+"id": 154798,
+"type": "team",
+"uid": "s:40~l:46~t:12",
+"guid": "083a58a6-b849-3501-e67b-059290d12295",
+"description": "LA Clippers",
+"sportId": 46,
+"teamId": 12,
+"team": {
+"id": 12,
+"description": "LA Clippers",
+"abbreviation": "LAC",
+"shortDisplayName": "Clippers",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
 }
 }
 }
@@ -5291,27 +5110,217 @@
 }
 },
 {
-"id": 4630,
-"type": "team",
-"uid": "s:40~l:46~t:13",
-"guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
-"description": "Los Angeles Lakers",
+"type": "event",
+"uid": "s:40~l:46~e:401910168",
+"guid": "b75cb076-f188-3453-8754-9f95483d641f",
+"description": "Denver Nuggets @ LA Clippers",
+"eventId": 401910168,
+"event": {
+"id": 401910168,
+"sport": "basketball",
+"league": "nba",
+"description": "Denver Nuggets @ LA Clippers"
+}
+}
+],
+"links": {
+"api": {
+"self": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50846165"
+}
+},
+"app": {
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showStory?uid=50846165"
+}
+},
+"mobile": {
+"href": "http://m.espn.go.com/nba/story?storyId=50846165"
+},
+"web": {
+"href": "http://www.espn.com/nba/preview?gameId=401910168"
+}
+},
+"premium": false
+},
+{
+"id": 50846164,
+"nowId": "1-50846164",
+"contentKey": "50846164-1-22-1",
+"dataSourceIdentifier": "78768b3a157a7",
+"type": "Preview",
+"headline": "New Orleans faces Memphis, aims to stop 4-game slide",
+"description": "Memphis Grizzlies (19-11, fifth in the Western Conference) vs. New Orleans Pelicans (8-22, 12th in the Western Conference)",
+"lastModified": "2026-12-21T07:03:42Z",
+"published": "2026-12-21T07:03:42Z",
+"images": [
+{
+"type": "stitcher",
+"name": "espn.applewatch.awayhome.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.applewatch.awayhome.1"
+},
+{
+"type": "stitcher",
+"name": "espn.applewatch.homeaway.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.applewatch.homeaway.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.awayhome.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.homeaway.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.awayhome.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.homeaway.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.awayhome.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.homeaway.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.awayhome.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.homeaway.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.awayhome.5x2.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910165.png?templateId=espn.all.homeaway.5x2.2"
+}
+],
+"categories": [
+{
+"id": 9577,
+"type": "league",
+"uid": "s:40~l:46",
+"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+"description": "NBA",
 "sportId": 46,
-"teamId": 13,
+"leagueId": 46,
+"league": {
+"id": 46,
+"description": "NBA",
+"abbreviation": "NBA",
+"links": {
+"mobile": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+},
+"web": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+}
+}
+}
+},
+{
+"id": 114922,
+"type": "team",
+"uid": "s:40~l:46~t:3",
+"guid": "9461f397-7882-94c0-c18c-e89bdc9e570e",
+"description": "New Orleans Pelicans",
+"sportId": 46,
+"teamId": 3,
 "team": {
-"id": 13,
-"description": "Los Angeles Lakers",
-"abbreviation": "LAL",
-"shortDisplayName": "Lakers",
+"id": 3,
+"description": "New Orleans Pelicans",
+"abbreviation": "NO",
+"shortDisplayName": "Pelicans",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+"href": "https://www.espn.com/nba/team/_/name/no/new-orleans-pelicans"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+"href": "https://www.espn.com/nba/team/_/name/no/new-orleans-pelicans"
+}
+}
+}
+}
+},
+{
+"id": 4584,
+"type": "team",
+"uid": "s:40~l:46~t:29",
+"guid": "af5d4942-aeb5-2d07-2a8a-f70b54617e51",
+"description": "Memphis Grizzlies",
+"sportId": 46,
+"teamId": 29,
+"team": {
+"id": 29,
+"description": "Memphis Grizzlies",
+"abbreviation": "MEM",
+"shortDisplayName": "Grizzlies",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
 }
 }
 }
@@ -5319,2339 +5328,257 @@
 },
 {
 "type": "event",
-"uid": "s:40~l:46~e:401910148",
-"guid": "3c6bf4fa-e3e8-35f5-86b4-83a32ca0f052",
-"description": "Los Angeles Lakers @ Denver Nuggets",
-"eventId": 401910148,
+"uid": "s:40~l:46~e:401910165",
+"guid": "3a3d9573-91e6-3574-869c-4ff8b202e0a9",
+"description": "Memphis Grizzlies @ New Orleans Pelicans",
+"eventId": 401910165,
 "event": {
-"id": 401910148,
+"id": 401910165,
 "sport": "basketball",
 "league": "nba",
-"description": "Los Angeles Lakers @ Denver Nuggets",
-"links": {
-"mobile": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910148"
-}
-},
-"web": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910148"
-}
-}
-}
+"description": "Memphis Grizzlies @ New Orleans Pelicans"
 }
 }
 ],
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50834991"
+"href": "https://content.core.api.espn.com/v1/sports/news/50846164"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50834991"
+"href": "sportscenter://x-callback-url/showStory?uid=50846164"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50834991"
+"href": "http://m.espn.go.com/nba/story?storyId=50846164"
 },
 "web": {
-"href": "http://www.espn.com/nba/recap?gameId=401910148"
+"href": "http://www.espn.com/nba/preview?gameId=401910165"
+}
+},
+"premium": false
+},
+{
+"id": 50846163,
+"nowId": "1-50846163",
+"contentKey": "50846163-1-22-1",
+"dataSourceIdentifier": "5a317aa1d8dcd",
+"type": "Preview",
+"headline": "Bane, Magic to host Acuff and the Kings",
+"description": "Sacramento Kings (4-23, 15th in the Western Conference) vs. Orlando Magic (14-13, seventh in the Eastern Conference)",
+"lastModified": "2026-12-21T07:03:41Z",
+"published": "2026-12-21T07:03:41Z",
+"images": [
+{
+"type": "stitcher",
+"name": "espn.applewatch.awayhome.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.applewatch.awayhome.1"
+},
+{
+"type": "stitcher",
+"name": "espn.applewatch.homeaway.1",
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.applewatch.homeaway.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.awayhome.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.1",
+"ratio": "16x9",
+"height": 173,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.homeaway.16x9.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.awayhome.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.1x1.1",
+"ratio": "1x1",
+"height": 308,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.homeaway.1x1.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.awayhome.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.1",
+"ratio": "5x2",
+"height": 124,
+"width": 308,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.homeaway.5x2.1"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.awayhome.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.16x9.2",
+"ratio": "16x9",
+"height": 353,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.homeaway.16x9.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.awayhome.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.awayhome.5x2.2"
+},
+{
+"type": "stitcher",
+"name": "espn.all.homeaway.5x2.2",
+"ratio": "5x2",
+"height": 251,
+"width": 628,
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910161.png?templateId=espn.all.homeaway.5x2.2"
+}
+],
+"categories": [
+{
+"id": 9577,
+"type": "league",
+"uid": "s:40~l:46",
+"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+"description": "NBA",
+"sportId": 46,
+"leagueId": 46,
+"league": {
+"id": 46,
+"description": "NBA",
+"abbreviation": "NBA",
+"links": {
+"mobile": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+},
+"web": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+}
+}
+}
+},
+{
+"id": 4309,
+"type": "team",
+"uid": "s:40~l:46~t:19",
+"guid": "74c23102-8c27-c8e6-ec1b-8a8fd4d42554",
+"description": "Orlando Magic",
+"sportId": 46,
+"teamId": 19,
+"team": {
+"id": 19,
+"description": "Orlando Magic",
+"abbreviation": "ORL",
+"shortDisplayName": "Magic",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
+}
+}
+}
+}
+},
+{
+"id": 4676,
+"type": "team",
+"uid": "s:40~l:46~t:23",
+"guid": "e266c4ea-9af3-1bd8-06fb-fd608fd30e26",
+"description": "Sacramento Kings",
+"sportId": 46,
+"teamId": 23,
+"team": {
+"id": 23,
+"description": "Sacramento Kings",
+"abbreviation": "SAC",
+"shortDisplayName": "Kings",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+}
+}
+}
+}
+},
+{
+"type": "event",
+"uid": "s:40~l:46~e:401910161",
+"guid": "b545c7b5-6d3c-32e2-b65f-9ef337302a91",
+"description": "Sacramento Kings @ Orlando Magic",
+"eventId": 401910161,
+"event": {
+"id": 401910161,
+"sport": "basketball",
+"league": "nba",
+"description": "Sacramento Kings @ Orlando Magic"
+}
+}
+],
+"links": {
+"api": {
+"self": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50846163"
+}
+},
+"app": {
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showStory?uid=50846163"
+}
+},
+"mobile": {
+"href": "http://m.espn.go.com/nba/story?storyId=50846163"
+},
+"web": {
+"href": "http://www.espn.com/nba/preview?gameId=401910161"
 }
 },
 "premium": false
 }
 ]
 },
-"article": {
-"id": 50527680,
-"nowId": "1-50527680",
-"contentKey": "50527680-1-21-1",
-"dataSourceIdentifier": "d894df0536a99",
-"publishedkey": "nba401910014",
-"type": "Recap",
-"gameId": "401910014",
-"headline": "Hawks outlast the Thunder 117-112 as Dort and Wiggins make winning returns to Oklahoma City",
-"description": "\u2014 Onyeka Okongwu scored 28 points, Nickeil Alexander-Walker added 19 and the Atlanta Hawks outlasted the Oklahoma City Thunder 117-112 on Wednesday night.",
-"linkText": "Hawks outlast the Thunder 117-112 as Dort and Wiggins make winning returns to Oklahoma City",
-"categorized": "2026-11-19T12:12:59Z",
-"originallyPosted": "2026-11-19T03:46:36Z",
-"lastModified": "2026-11-19T03:54:38Z",
-"published": "2026-11-19T03:46:36Z",
-"section": "NBA",
-"source": "AP",
-"images": [
-{
-"type": "Media",
-"name": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"caption": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"height": 324,
-"width": 576,
-"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg"
-}
-],
-"video": [
-{
-"id": 50527415,
-"dataSourceIdentifier": "7f596d6d537b5",
-"cerebroId": "6afe6c307f6a5e2e3634ec92",
-"pccId": "6e117c9a-43b4-476f-a403-174fdbb2197d",
-"source": "espn",
-"headline": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"shortHeadline": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"caption": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"title": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"description": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"shortDescription": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
-"lastModified": "2026-11-19T03:35:19Z",
-"originalPublishDate": "2026-11-19T03:25:36Z",
-"premium": false,
-"syndicatable": true,
-"duration": 73,
-"videoRatio": "16:9,9:16",
-"timeRestrictions": {
-"embargoDate": "2026-11-19T03:25:27Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"ZM",
-"RE",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"BR",
-"SC",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"ST",
-"CD",
-"KM",
-"KN",
-"SV",
-"CF",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"TC",
-"CR",
-"CU",
-"CV",
-"TG",
-"LC",
-"TT",
-"TZ",
-"LR",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"UY",
-"MQ",
-"MS",
-"MU",
-"MW",
-"MX",
-"VC",
-"ER",
-"MZ",
-"ET",
-"VE",
-"VG",
-"VI",
-"NA",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"gameId": 401910014,
-"plays": [
-{
-"id": 40191001412
-}
-],
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg",
-"images": [
-{
-"name": "Poster Image",
-"caption": "",
-"alt": "",
-"credit": "",
-"height": 324,
-"width": 576,
-"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg"
-}
-],
-"posterImages": {
-"default": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_default.jpg",
-"width": 576,
-"height": 324
-},
-"firstFrame": {
-"href": "https://cmp-espn.media.dssott.com/opp/img/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/thumb-1-w720-h406-f4.jpg"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg"
-},
-"square": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_1x1.jpg"
-},
-"vertical": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_9x16.jpg"
-},
-"verticalFirstFrame": {
-"href": "https://cmp-espn.media.dssott.com/opp/img/espn/9x16/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/thumb-1-w406-h720-f4.jpg"
-},
-"wide": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_5x2.jpg"
-}
-},
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/6e117c9a-43b4-476f-a403-174fdbb2197d"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50527415"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6e117c9a-43b4-476f-a403-174fdbb2197d/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527415/game-highlights",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50527415"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6e117c9a-43b4-476f-a403-174fdbb2197d/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527415/game-highlights"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6e117c9a-43b4-476f-a403-174fdbb2197d/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527415/game-highlights"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/6e117c9a-43b4-476f-a403-174fdbb2197d/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50527415&videoDSI=7f596d6d537b5"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50527415/game-highlights",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50527415/game-highlights",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=7f596d6d537b5"
-}
-},
-"short": {
-"href": "https://www.espn.com/video/clip/_/id/50527415/game-highlights"
-}
-}
-},
-"categories": [
-{
-"id": 492294,
-"type": "athlete",
-"uid": "s:40~l:46~a:4701230",
-"guid": "a3bb4b30-41a4-3cb0-abea-2e1746695cb8",
-"description": "Jalen Johnson",
-"sportId": 46,
-"athleteId": 4701230,
-"athlete": {
-"id": 4701230,
-"description": "Jalen Johnson",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4701230/jalen-johnson"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4701230/jalen-johnson"
-}
-}
-}
-}
-},
-{
-"id": 395413,
-"type": "athlete",
-"uid": "s:40~l:46~a:4397020",
-"guid": "7f199b67-58d7-790d-458c-29e62293032b",
-"description": "Luguentz Dort",
-"sportId": 46,
-"athleteId": 4397020,
-"athlete": {
-"id": 4397020,
-"description": "Luguentz Dort",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4397020/luguentz-dort"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4397020/luguentz-dort"
-}
-}
-}
-}
-},
-{
-"id": 457699,
-"type": "athlete",
-"uid": "s:40~l:46~a:4431680",
-"guid": "08149ba6-a2b3-3f01-a031-f631824a3ef1",
-"description": "Onyeka Okongwu",
-"sportId": 46,
-"athleteId": 4431680,
-"athlete": {
-"id": 4431680,
-"description": "Onyeka Okongwu",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4431680/onyeka-okongwu"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4431680/onyeka-okongwu"
-}
-}
-}
-}
-},
-{
-"id": 4358,
-"type": "team",
-"uid": "s:40~l:46~t:1",
-"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
-"description": "Atlanta Hawks",
-"sportId": 46,
-"teamId": 1,
-"team": {
-"id": 1,
-"description": "Atlanta Hawks",
-"abbreviation": "ATL",
-"shortDisplayName": "Hawks",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
-}
-}
-}
-}
-},
-{
-"id": 4695,
-"type": "team",
-"uid": "s:40~l:46~t:25",
-"guid": "bd458c44-2d33-47eb-cebc-35d3d4ac595c",
-"description": "Oklahoma City Thunder",
-"sportId": 46,
-"teamId": 25,
-"team": {
-"id": 25,
-"description": "Oklahoma City Thunder",
-"abbreviation": "OKC",
-"shortDisplayName": "Thunder",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
-}
-}
-}
-}
-},
-{
-"id": 711821,
-"type": "editorialindicator",
-"guid": "f3e05446-8d07-3064-a239-c10c32884ea2",
-"description": "SC4U - Full Highlight"
-},
-{
-"id": 9577,
-"type": "league",
-"uid": "s:40~l:46",
-"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-"description": "NBA",
-"sportId": 46,
-"leagueId": 46,
-"league": {
-"id": 46,
-"description": "NBA",
-"abbreviation": "NBA",
-"links": {
-"mobile": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-},
-"web": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-}
-}
-}
-},
-{
-"id": 711827,
-"type": "editorialindicator",
-"guid": "26380a67-7938-32a0-9c82-33abab9f7ad4",
-"description": "3 Star Rating"
-},
-{
-"id": 711824,
-"type": "editorialindicator",
-"guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
-"description": "SC4U  - Eligible"
-},
-{
-"id": 187309,
-"type": "athlete",
-"uid": "s:40~l:46~a:4278073",
-"guid": "4dcec409-3ff9-2881-2bc3-b4289ce6c36d",
-"description": "Shai Gilgeous-Alexander",
-"sportId": 46,
-"athleteId": 4278073,
-"athlete": {
-"id": 4278073,
-"description": "Shai Gilgeous-Alexander",
-"links": {
-"mobile": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander"
-}
-},
-"web": {
-"athletes": {
-"href": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander"
-}
-}
-}
-}
-},
-{
-"id": 409228,
-"type": "topic",
-"guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-"description": "fantasy",
-"sportId": 0,
-"topicId": 785
-},
-{
-"id": 191422,
-"type": "topic",
-"guid": "9660cd01-90a5-2726-f826-03bcf57d32ae",
-"description": "nba highlight",
-"sportId": 0,
-"topicId": 707
-},
-{
-"id": 12025,
-"type": "league",
-"guid": "12c6e39f-b760-49b1-8e4c-b3eb90814c34",
-"description": "Fantasy NBA",
-"sportId": 0,
-"leagueId": 3090,
-"league": {
-"id": 3090,
-"description": "Fantasy NBA"
-}
-},
-{
-"type": "event",
-"uid": "s:40~l:46~e:401910014",
-"guid": "6c58430d-4dd6-3cbb-a06d-75caf2e220d9",
-"description": "Atlanta Hawks @ Oklahoma City Thunder",
-"eventId": 401910014,
-"event": {
-"id": 401910014,
-"sport": "basketball",
-"league": "nba",
-"description": "Atlanta Hawks @ Oklahoma City Thunder",
-"links": {
-"mobile": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910014"
-}
-},
-"web": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910014"
-}
-}
-}
-}
-}
-],
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"contributingPartner": "wsc",
-"contributingSystem": "wsc",
-"tracking": {
-"coverageType": "Final Game Highlight",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_atlanta_hawks_vs_oklahoma_city_thunder_game_highlights",
-"trackingName": "NBA_One-Play (Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights) 2026/11/19 ESHEET"
-}
-}
-],
-"categories": [
-{
-"id": 9577,
-"type": "league",
-"uid": "s:40~l:46",
-"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-"description": "NBA",
-"sportId": 46,
-"leagueId": 46,
-"league": {
-"id": 46,
-"description": "NBA",
-"abbreviation": "NBA",
-"links": {
-"mobile": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-},
-"web": {
-"leagues": {
-"href": "https://www.espn.com/nba/"
-}
-}
-}
-}
-},
-{
-"id": 4695,
-"type": "team",
-"uid": "s:40~l:46~t:25",
-"guid": "bd458c44-2d33-47eb-cebc-35d3d4ac595c",
-"description": "Oklahoma City Thunder",
-"sportId": 46,
-"teamId": 25,
-"team": {
-"id": 25,
-"description": "Oklahoma City Thunder",
-"abbreviation": "OKC",
-"shortDisplayName": "Thunder",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
-}
-}
-}
-}
-},
-{
-"id": 4358,
-"type": "team",
-"uid": "s:40~l:46~t:1",
-"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
-"description": "Atlanta Hawks",
-"sportId": 46,
-"teamId": 1,
-"team": {
-"id": 1,
-"description": "Atlanta Hawks",
-"abbreviation": "ATL",
-"shortDisplayName": "Hawks",
-"links": {
-"mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
-}
-},
-"web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
-}
-}
-}
-}
-},
-{
-"type": "event",
-"uid": "s:40~l:46~e:401910014",
-"guid": "6c58430d-4dd6-3cbb-a06d-75caf2e220d9",
-"description": "Atlanta Hawks @ Oklahoma City Thunder",
-"eventId": 401910014,
-"event": {
-"id": 401910014,
-"sport": "basketball",
-"league": "nba",
-"description": "Atlanta Hawks @ Oklahoma City Thunder",
-"links": {
-"mobile": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910014"
-}
-},
-"web": {
-"event": {
-"href": "https://www.espn.com/nba/game/_/gameId/401910014"
-}
-}
-}
-}
-}
-],
-"keywords": [
-"NBA",
-"Oklahoma City Thunder",
-"Atlanta Hawks",
-"Atlanta Hawks @ Oklahoma City Thunder"
-],
-"story": "OKLAHOMA CITY -- \u2014 <a href=\"http://www.espn.com/nba/player/_/id/4431680/onyeka-okongwu\">Onyeka Okongwu</a> scored 28 points, <a href=\"http://www.espn.com/nba/player/_/id/4278039/nickeil-alexander-walker\">Nickeil Alexander-Walker</a> added 19 and the <a href=\"http://www.espn.com/nba/team/_/name/atl/atlanta-hawks\">Atlanta Hawks</a> outlasted the <a href=\"http://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder\">Oklahoma City Thunder</a> 117-112 on Wednesday night.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4701230/jalen-johnson\">Jalen Johnson</a> had 16 points, 12 rebounds and 11 assists for Atlanta (9-6), which made 20 of 50 3-point shots (40%). Lu Dort (16) and <a href=\"http://www.espn.com/nba/player/_/id/4397183/aaron-wiggins\">Aaron Wiggins</a> (14) combined for 30 points in their return to Oklahoma City.\n\n\r\n              Dort and Wiggins helped the Thunder win the 2024-25 NBA title before being traded this past summer as the team sought to shed salary. Both players received video tributes and standing ovations.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander\">Shai Gilgeous-Alexander</a> scored 34 points, <a href=\"http://www.espn.com/nba/player/_/id/4683778/jared-mccain\">Jared McCain</a> added 18 and <a href=\"http://www.espn.com/nba/player/_/id/4222252/isaiah-hartenstein\">Isaiah Hartenstein</a> contributed 17 rebounds for Oklahoma City (9-6), which has lost four of five games and continues to play without injured starters <a href=\"http://www.espn.com/nba/player/_/id/4593803/jalen-williams\">Jalen Williams</a>, <a href=\"http://www.espn.com/nba/player/_/id/4683692/cason-wallace\">Cason Wallace</a> and <a href=\"http://www.espn.com/nba/player/_/id/4433255/chet-holmgren\">Chet Holmgren</a>. <a href=\"http://www.espn.com/nba/player/_/id/4900671/ajay-mitchell\">Ajay Mitchell</a> had 13 points.\n\n\r\n              Wiggins started in place of injured rookie <a href=\"http://www.espn.com/nba/player/_/id/5149077/kingston-flemings\">Kingston Flemings</a> and played 26 minutes. His 3-pointer with 2.2 seconds left before halftime gave Atlanta a 64-51 lead. The Hawks got 18 points in the half from Okongwu, who made four of his team's 11 3s in the half, including three straight.\n\n\r\n              But Oklahoma City, behind 15 points from Gilgeous-Alexander, outscored Atlanta 32-19 in the third quarter and tied the score at 83 on a driving layup by Mitchell with 1.4 seconds remaining.\n\n\r\n              Atlanta's deep shooting was too much for the Thunder, who made 9 of 27 from beyond the arc (33.3%). A 3 by Dort followed by a 3 by Wiggins gave the Hawks a 92-86 lead they never relinquished. Another 3-pointer by Dort midway through the fourth was followed by a shot from deep by Zuby Ejifor that made it 102-92. \n\n\r\n              <hl2>Up next</hl2>\r\n              Hawks: Host Charlotte on Friday night.\n\n\r\n              Thunder: Host New Orleans on Friday night.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nba\">See AP\u2019s full NBA coverage here</a>",
-"allowComments": true,
-"allowContentReactions": false,
-"allowSearch": true,
-"isLiveBlog": false,
-"links": {
-"api": {
-"news": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50527680"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50527680"
-}
-},
-"app": {
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50527680"
-}
-},
-"mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50527680"
-},
-"web": {
-"href": "http://www.espn.com/nba/recap?gameId=401910014"
-}
-},
-"metrics": [
-{
-"count": 0,
-"type": "views"
-},
-{
-"count": 0,
-"type": "fShares"
-},
-{
-"count": 0,
-"type": "tweets"
-},
-{
-"count": 0,
-"type": "comments"
-},
-{
-"count": 0,
-"type": "emails"
-},
-{
-"count": 0,
-"type": "votes"
-},
-{
-"count": 0,
-"type": "popularity"
-}
-],
-"premium": false
-},
-"videos": [
-{
-"id": 50526465,
-"cerebroId": "6afe57fbe0b9b66f46f102ec",
-"source": "espn",
-"headline": "Aday Mara elevates for the big-time swat",
-"description": "Aday Mara elevates for the big-time swat",
-"lastModified": "2026-11-19T01:59:32Z",
-"originalPublishDate": "2026-11-19T01:59:23Z",
-"duration": 14,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T01:59:14Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"ZM",
-"RE",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"SC",
-"BR",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"CD",
-"ST",
-"KM",
-"SV",
-"KN",
-"CF",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"TC",
-"CR",
-"CU",
-"CV",
-"TG",
-"LC",
-"TT",
-"TZ",
-"LR",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"MQ",
-"UY",
-"MS",
-"MU",
-"MW",
-"MX",
-"MZ",
-"ER",
-"VC",
-"ET",
-"VE",
-"VG",
-"VI",
-"NA",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/8f78d651-1fed-4b85-9934-58a360fce830"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50526465"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/8f78d651-1fed-4b85-9934-58a360fce830/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50526465"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/8f78d651-1fed-4b85-9934-58a360fce830/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/8f78d651-1fed-4b85-9934-58a360fce830/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/8f78d651-1fed-4b85-9934-58a360fce830/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50526465&videoDSI=279e358040fb2"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=279e358040fb2"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_aday_mara_elevates_for_the_bigtime_swat",
-"trackingName": "NBA_One-Play (Aday Mara elevates for the big-time swat) 2026/11/19 ESHEET"
-}
-},
-{
-"id": 50526529,
-"cerebroId": "6afe596a39f82d580313d48a",
-"source": "espn",
-"headline": "Kenrich Williams soars for big Dunk",
-"description": "Kenrich Williams soars for big Dunk",
-"lastModified": "2026-11-19T02:05:40Z",
-"originalPublishDate": "2026-11-19T02:05:31Z",
-"duration": 22,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T02:05:23Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"RE",
-"ZM",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"SC",
-"BR",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"CD",
-"ST",
-"KM",
-"CF",
-"SV",
-"KN",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"CR",
-"TC",
-"CU",
-"TG",
-"CV",
-"LC",
-"TT",
-"LR",
-"TZ",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"MQ",
-"UY",
-"MS",
-"MU",
-"MW",
-"MX",
-"ER",
-"MZ",
-"VC",
-"ET",
-"VE",
-"VG",
-"NA",
-"VI",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/6248a7d2-1eb2-45c1-8494-82ee64d3acaf"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50526529"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50526529"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50526529&videoDSI=453f823abee37"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=453f823abee37"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_kenrich_williams_soars_for_big_dunk",
-"trackingName": "NBA_One-Play (Kenrich Williams soars for big Dunk) 2026/11/19 ESHEET"
-}
-},
-{
-"id": 50526588,
-"cerebroId": "6afe5b0439f82d580313d575",
-"source": "espn",
-"headline": "Jalen Johnson swiftly drives for a poster slam",
-"description": "Jalen Johnson swiftly drives for a poster slam",
-"lastModified": "2026-11-19T02:14:15Z",
-"originalPublishDate": "2026-11-19T02:12:20Z",
-"duration": 16,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T02:12:13Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"RE",
-"ZM",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"SC",
-"BR",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"CD",
-"ST",
-"KM",
-"CF",
-"SV",
-"KN",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"CR",
-"TC",
-"CU",
-"TG",
-"CV",
-"LC",
-"TT",
-"LR",
-"TZ",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"MQ",
-"UY",
-"MS",
-"MU",
-"MW",
-"MX",
-"ER",
-"MZ",
-"VC",
-"ET",
-"VE",
-"VG",
-"NA",
-"VI",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/c1a0dab6-3cb8-444f-be04-5e080f58fdb2"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50526588"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50526588"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50526588&videoDSI=ebeca105c7454"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=ebeca105c7454"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_jalen_johnson_swiftly_drives_for_a_poster_slam",
-"trackingName": "NBA_One-Play (Jalen Johnson swiftly drives for a poster slam) 2026/11/19 ESHEET"
-}
-},
-{
-"id": 50527218,
-"cerebroId": "6afe6857e0b9b66f46f11951",
-"source": "espn",
-"headline": "Jalen Johnson elevates for dunk",
-"description": "Jalen Johnson elevates for dunk",
-"lastModified": "2026-11-19T03:09:20Z",
-"originalPublishDate": "2026-11-19T03:09:12Z",
-"duration": 16,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T03:09:04Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"ZM",
-"RE",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"SC",
-"BR",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"CD",
-"ST",
-"KM",
-"SV",
-"KN",
-"CF",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"TC",
-"CR",
-"CU",
-"CV",
-"TG",
-"LC",
-"TT",
-"TZ",
-"LR",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"MQ",
-"UY",
-"MS",
-"MU",
-"MW",
-"MX",
-"MZ",
-"ER",
-"VC",
-"ET",
-"VE",
-"VG",
-"VI",
-"NA",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/f88259fe-5c6d-484d-ab05-59947abd3221"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50527218"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f88259fe-5c6d-484d-ab05-59947abd3221/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50527218"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f88259fe-5c6d-484d-ab05-59947abd3221/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f88259fe-5c6d-484d-ab05-59947abd3221/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/f88259fe-5c6d-484d-ab05-59947abd3221/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50527218&videoDSI=afbb51bcffcb4"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=afbb51bcffcb4"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_jalen_johnson_elevates_for_dunk",
-"trackingName": "NBA_One-Play (Jalen Johnson elevates for dunk) 2026/11/19 ESHEET"
-}
-},
-{
-"id": 50527222,
-"cerebroId": "6afe68637f6a5e2e3634ea0b",
-"source": "espn",
-"headline": "Kenrich Williams rocks the rim with dunk",
-"description": "Kenrich Williams rocks the rim with dunk",
-"lastModified": "2026-11-19T03:09:32Z",
-"originalPublishDate": "2026-11-19T03:09:23Z",
-"duration": 14,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T03:09:16Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"ZM",
-"RE",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"BR",
-"SC",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"ST",
-"CD",
-"KM",
-"KN",
-"SV",
-"CF",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"TC",
-"CR",
-"CU",
-"CV",
-"TG",
-"LC",
-"TT",
-"TZ",
-"LR",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"UY",
-"MQ",
-"MS",
-"MU",
-"MW",
-"MX",
-"VC",
-"ER",
-"MZ",
-"ET",
-"VE",
-"VG",
-"VI",
-"NA",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/fa77e19d-644a-4ec3-99c5-ad05d77abf06"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50527222"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50527222"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50527222&videoDSI=898366e5d1092"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=898366e5d1092"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_kenrich_williams_rocks_the_rim_with_dunk",
-"trackingName": "NBA_One-Play (Kenrich Williams rocks the rim with dunk) 2026/11/19 ESHEET"
-}
-},
-{
-"id": 50527228,
-"cerebroId": "6afe68787f6a5e2e3634ea19",
-"source": "espn",
-"headline": "Jalen Johnson skies for big slam dunk",
-"description": "Jalen Johnson skies for big slam dunk",
-"lastModified": "2026-11-19T03:09:52Z",
-"originalPublishDate": "2026-11-19T03:09:44Z",
-"duration": 16,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T03:09:37Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"ZM",
-"RE",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"BR",
-"SC",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"ST",
-"CD",
-"KM",
-"KN",
-"SV",
-"CF",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"TC",
-"CR",
-"CU",
-"CV",
-"TG",
-"LC",
-"TT",
-"TZ",
-"LR",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"UY",
-"MQ",
-"MS",
-"MU",
-"MW",
-"MX",
-"VC",
-"ER",
-"MZ",
-"ET",
-"VE",
-"VG",
-"VI",
-"NA",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/ab68e6fa-dbda-4531-9636-b7bcfea5601b"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50527228"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50527228"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50527228&videoDSI=1ca860a030b53"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=1ca860a030b53"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_jalen_johnson_skies_for_big_slam_dunk",
-"trackingName": "NBA_One-Play (Jalen Johnson skies for big slam dunk) 2026/11/19 ESHEET"
-}
-},
-{
-"id": 50527310,
-"cerebroId": "6afe6a6f39f82d580313eb57",
-"source": "espn",
-"headline": "Shai Gilgeous-Alexander with the massive swat at the rim",
-"description": "Shai Gilgeous-Alexander elevates for the big-time block",
-"lastModified": "2026-11-19T03:18:19Z",
-"originalPublishDate": "2026-11-19T03:18:08Z",
-"duration": 18,
-"timeRestrictions": {
-"embargoDate": "2026-11-19T03:18:01Z",
-"expirationDate": "2027-07-31T04:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"geoRestrictions": {
-"countries": [
-"PR",
-"HN",
-"PY",
-"HT",
-"IE",
-"AG",
-"ZA",
-"AI",
-"AM",
-"AO",
-"AR",
-"AS",
-"RE",
-"ZM",
-"AU",
-"AW",
-"ZW",
-"BB",
-"JM",
-"BF",
-"RW",
-"BI",
-"BJ",
-"BM",
-"BO",
-"BQ",
-"SC",
-"BR",
-"BS",
-"BW",
-"BZ",
-"SL",
-"KE",
-"SN",
-"SR",
-"SS",
-"CD",
-"ST",
-"KM",
-"CF",
-"SV",
-"KN",
-"CG",
-"SX",
-"CI",
-"SZ",
-"CL",
-"CM",
-"CO",
-"KY",
-"CR",
-"TC",
-"CU",
-"TG",
-"CV",
-"LC",
-"TT",
-"LR",
-"TZ",
-"LS",
-"DO",
-"UG",
-"UK",
-"UM",
-"MF",
-"MG",
-"US",
-"EC",
-"ML",
-"MP",
-"MQ",
-"UY",
-"MS",
-"MU",
-"MW",
-"MX",
-"ER",
-"MZ",
-"VC",
-"ET",
-"VE",
-"VG",
-"NA",
-"VI",
-"NE",
-"NG",
-"NI",
-"NZ",
-"GA",
-"GB",
-"GD",
-"GF",
-"GH",
-"GM",
-"GN",
-"GP",
-"GQ",
-"GT",
-"GU",
-"GW",
-"PA",
-"GY",
-"PE",
-"PH"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/f5659eb0-79bd-433e-8eef-d6fa5183bf6e"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50527310"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50527310"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50527310&videoDSI=fa563ac6cea18"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=fa563ac6cea18"
-}
-}
-}
-},
-"ad": {
-"bundle": "nba_top_plays",
-"sport": "nba"
-},
-"tracking": {
-"coverageType": "OnePlay",
-"leagueName": "NBA",
-"program": "NBA",
-"sportName": "basketball",
-"trackingId": "dm_20261119_NBA_shai_gilgeousalexander_with_the_massive_swat_at_the_rim",
-"trackingName": "NBA_One-Play (Shai Gilgeous-Alexander with the massive swat at the rim) 2026/11/19 ESHEET"
-}
-}
-],
 "plays": [
 {
 "id": "4019100145",
@@ -27555,7 +25482,6 @@
 ]
 }
 },
-"wallclockAvailable": true,
 "winprobability": [
 {
 "homeWinPercentage": 0.754,
@@ -29998,6 +27924,2294 @@
 "playId": "401910014699"
 }
 ],
+"article": {
+"id": 50527680,
+"nowId": "1-50527680",
+"contentKey": "50527680-1-21-1",
+"dataSourceIdentifier": "d894df0536a99",
+"publishedkey": "nba401910014",
+"type": "Recap",
+"gameId": "401910014",
+"headline": "Hawks outlast the Thunder 117-112 as Dort and Wiggins make winning returns to Oklahoma City",
+"description": "\u2014 Onyeka Okongwu scored 28 points, Nickeil Alexander-Walker added 19 and the Atlanta Hawks outlasted the Oklahoma City Thunder 117-112 on Wednesday night.",
+"linkText": "Hawks outlast the Thunder 117-112 as Dort and Wiggins make winning returns to Oklahoma City",
+"categorized": "2026-11-19T12:12:59Z",
+"originallyPosted": "2026-11-19T03:46:36Z",
+"lastModified": "2026-11-19T03:54:38Z",
+"published": "2026-11-19T03:46:36Z",
+"section": "NBA",
+"source": "AP",
+"images": [
+{
+"type": "Media",
+"name": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"caption": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"height": 324,
+"width": 576,
+"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg"
+}
+],
+"video": [
+{
+"id": 50527415,
+"dataSourceIdentifier": "7f596d6d537b5",
+"cerebroId": "6afe6c307f6a5e2e3634ec92",
+"pccId": "6e117c9a-43b4-476f-a403-174fdbb2197d",
+"source": "espn",
+"headline": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"shortHeadline": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"caption": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"title": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"description": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"shortDescription": "Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights",
+"lastModified": "2026-11-19T03:35:19Z",
+"originalPublishDate": "2026-11-19T03:25:36Z",
+"premium": false,
+"syndicatable": true,
+"duration": 73,
+"videoRatio": "16:9,9:16",
+"timeRestrictions": {
+"embargoDate": "2026-11-19T03:25:27Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"ZM",
+"RE",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"BR",
+"SC",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"ST",
+"CD",
+"KM",
+"KN",
+"SV",
+"CF",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"TC",
+"CR",
+"CU",
+"CV",
+"TG",
+"LC",
+"TT",
+"TZ",
+"LR",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"UY",
+"MQ",
+"MS",
+"MU",
+"MW",
+"MX",
+"VC",
+"ER",
+"MZ",
+"ET",
+"VE",
+"VG",
+"VI",
+"NA",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"gameId": 401910014,
+"plays": [
+{
+"id": 40191001412
+}
+],
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg",
+"images": [
+{
+"name": "Poster Image",
+"caption": "",
+"alt": "",
+"credit": "",
+"height": 324,
+"width": 576,
+"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg"
+}
+],
+"posterImages": {
+"default": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_default.jpg",
+"width": 576,
+"height": 324
+},
+"firstFrame": {
+"href": "https://cmp-espn.media.dssott.com/opp/img/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/thumb-1-w720-h406-f4.jpg"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.jpg"
+},
+"square": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_1x1.jpg"
+},
+"vertical": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_9x16.jpg"
+},
+"verticalFirstFrame": {
+"href": "https://cmp-espn.media.dssott.com/opp/img/espn/9x16/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/thumb-1-w406-h720-f4.jpg"
+},
+"wide": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7_5x2.jpg"
+}
+},
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/6e117c9a-43b4-476f-a403-174fdbb2197d"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50527415"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6e117c9a-43b4-476f-a403-174fdbb2197d/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527415/game-highlights",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50527415"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6e117c9a-43b4-476f-a403-174fdbb2197d/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527415/game-highlights"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6e117c9a-43b4-476f-a403-174fdbb2197d/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527415/game-highlights"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/6e117c9a-43b4-476f-a403-174fdbb2197d/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7/d6b0f9fb-366e-4ad3-8b3f-594c8d64e7d7.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50527415&videoDSI=7f596d6d537b5"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50527415/game-highlights",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50527415/game-highlights",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=7f596d6d537b5"
+}
+},
+"short": {
+"href": "https://www.espn.com/video/clip/_/id/50527415/game-highlights"
+}
+}
+},
+"categories": [
+{
+"id": 492294,
+"type": "athlete",
+"uid": "s:40~l:46~a:4701230",
+"guid": "a3bb4b30-41a4-3cb0-abea-2e1746695cb8",
+"description": "Jalen Johnson",
+"sportId": 46,
+"athleteId": 4701230,
+"athlete": {
+"id": 4701230,
+"description": "Jalen Johnson",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4701230/jalen-johnson"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4701230/jalen-johnson"
+}
+}
+}
+}
+},
+{
+"id": 395413,
+"type": "athlete",
+"uid": "s:40~l:46~a:4397020",
+"guid": "7f199b67-58d7-790d-458c-29e62293032b",
+"description": "Luguentz Dort",
+"sportId": 46,
+"athleteId": 4397020,
+"athlete": {
+"id": 4397020,
+"description": "Luguentz Dort",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4397020/luguentz-dort"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4397020/luguentz-dort"
+}
+}
+}
+}
+},
+{
+"id": 457699,
+"type": "athlete",
+"uid": "s:40~l:46~a:4431680",
+"guid": "08149ba6-a2b3-3f01-a031-f631824a3ef1",
+"description": "Onyeka Okongwu",
+"sportId": 46,
+"athleteId": 4431680,
+"athlete": {
+"id": 4431680,
+"description": "Onyeka Okongwu",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4431680/onyeka-okongwu"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4431680/onyeka-okongwu"
+}
+}
+}
+}
+},
+{
+"id": 4358,
+"type": "team",
+"uid": "s:40~l:46~t:1",
+"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
+"description": "Atlanta Hawks",
+"sportId": 46,
+"teamId": 1,
+"team": {
+"id": 1,
+"description": "Atlanta Hawks",
+"abbreviation": "ATL",
+"shortDisplayName": "Hawks",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+}
+}
+}
+}
+},
+{
+"id": 4695,
+"type": "team",
+"uid": "s:40~l:46~t:25",
+"guid": "bd458c44-2d33-47eb-cebc-35d3d4ac595c",
+"description": "Oklahoma City Thunder",
+"sportId": 46,
+"teamId": 25,
+"team": {
+"id": 25,
+"description": "Oklahoma City Thunder",
+"abbreviation": "OKC",
+"shortDisplayName": "Thunder",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
+}
+}
+}
+}
+},
+{
+"id": 711821,
+"type": "editorialindicator",
+"guid": "f3e05446-8d07-3064-a239-c10c32884ea2",
+"description": "SC4U - Full Highlight"
+},
+{
+"id": 9577,
+"type": "league",
+"uid": "s:40~l:46",
+"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+"description": "NBA",
+"sportId": 46,
+"leagueId": 46,
+"league": {
+"id": 46,
+"description": "NBA",
+"abbreviation": "NBA",
+"links": {
+"mobile": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+},
+"web": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+}
+}
+}
+},
+{
+"id": 711827,
+"type": "editorialindicator",
+"guid": "26380a67-7938-32a0-9c82-33abab9f7ad4",
+"description": "3 Star Rating"
+},
+{
+"id": 711824,
+"type": "editorialindicator",
+"guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
+"description": "SC4U  - Eligible"
+},
+{
+"id": 187309,
+"type": "athlete",
+"uid": "s:40~l:46~a:4278073",
+"guid": "4dcec409-3ff9-2881-2bc3-b4289ce6c36d",
+"description": "Shai Gilgeous-Alexander",
+"sportId": 46,
+"athleteId": 4278073,
+"athlete": {
+"id": 4278073,
+"description": "Shai Gilgeous-Alexander",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander"
+}
+}
+}
+}
+},
+{
+"id": 409228,
+"type": "topic",
+"guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
+"description": "fantasy",
+"sportId": 0,
+"topicId": 785
+},
+{
+"id": 191422,
+"type": "topic",
+"guid": "9660cd01-90a5-2726-f826-03bcf57d32ae",
+"description": "nba highlight",
+"sportId": 0,
+"topicId": 707
+},
+{
+"id": 12025,
+"type": "league",
+"guid": "12c6e39f-b760-49b1-8e4c-b3eb90814c34",
+"description": "Fantasy NBA",
+"sportId": 0,
+"leagueId": 3090,
+"league": {
+"id": 3090,
+"description": "Fantasy NBA"
+}
+},
+{
+"type": "event",
+"uid": "s:40~l:46~e:401910014",
+"guid": "6c58430d-4dd6-3cbb-a06d-75caf2e220d9",
+"description": "Atlanta Hawks @ Oklahoma City Thunder",
+"eventId": 401910014,
+"event": {
+"id": 401910014,
+"sport": "basketball",
+"league": "nba",
+"description": "Atlanta Hawks @ Oklahoma City Thunder",
+"links": {
+"mobile": {
+"event": {
+"href": "https://www.espn.com/nba/game/_/gameId/401910014"
+}
+},
+"web": {
+"event": {
+"href": "https://www.espn.com/nba/game/_/gameId/401910014"
+}
+}
+}
+}
+}
+],
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"contributingPartner": "wsc",
+"contributingSystem": "wsc",
+"tracking": {
+"coverageType": "Final Game Highlight",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_atlanta_hawks_vs_oklahoma_city_thunder_game_highlights",
+"trackingName": "NBA_One-Play (Atlanta Hawks vs. Oklahoma City Thunder: Game Highlights) 2026/11/19 ESHEET"
+}
+}
+],
+"categories": [
+{
+"id": 9577,
+"type": "league",
+"uid": "s:40~l:46",
+"guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+"description": "NBA",
+"sportId": 46,
+"leagueId": 46,
+"league": {
+"id": 46,
+"description": "NBA",
+"abbreviation": "NBA",
+"links": {
+"mobile": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+},
+"web": {
+"leagues": {
+"href": "https://www.espn.com/nba/"
+}
+}
+}
+}
+},
+{
+"id": 4695,
+"type": "team",
+"uid": "s:40~l:46~t:25",
+"guid": "bd458c44-2d33-47eb-cebc-35d3d4ac595c",
+"description": "Oklahoma City Thunder",
+"sportId": 46,
+"teamId": 25,
+"team": {
+"id": 25,
+"description": "Oklahoma City Thunder",
+"abbreviation": "OKC",
+"shortDisplayName": "Thunder",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
+}
+}
+}
+}
+},
+{
+"id": 4358,
+"type": "team",
+"uid": "s:40~l:46~t:1",
+"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
+"description": "Atlanta Hawks",
+"sportId": 46,
+"teamId": 1,
+"team": {
+"id": 1,
+"description": "Atlanta Hawks",
+"abbreviation": "ATL",
+"shortDisplayName": "Hawks",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
+}
+}
+}
+}
+},
+{
+"type": "event",
+"uid": "s:40~l:46~e:401910014",
+"guid": "6c58430d-4dd6-3cbb-a06d-75caf2e220d9",
+"description": "Atlanta Hawks @ Oklahoma City Thunder",
+"eventId": 401910014,
+"event": {
+"id": 401910014,
+"sport": "basketball",
+"league": "nba",
+"description": "Atlanta Hawks @ Oklahoma City Thunder",
+"links": {
+"mobile": {
+"event": {
+"href": "https://www.espn.com/nba/game/_/gameId/401910014"
+}
+},
+"web": {
+"event": {
+"href": "https://www.espn.com/nba/game/_/gameId/401910014"
+}
+}
+}
+}
+}
+],
+"keywords": [
+"NBA",
+"Oklahoma City Thunder",
+"Atlanta Hawks",
+"Atlanta Hawks @ Oklahoma City Thunder"
+],
+"story": "OKLAHOMA CITY -- \u2014 <a href=\"http://www.espn.com/nba/player/_/id/4431680/onyeka-okongwu\">Onyeka Okongwu</a> scored 28 points, <a href=\"http://www.espn.com/nba/player/_/id/4278039/nickeil-alexander-walker\">Nickeil Alexander-Walker</a> added 19 and the <a href=\"http://www.espn.com/nba/team/_/name/atl/atlanta-hawks\">Atlanta Hawks</a> outlasted the <a href=\"http://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder\">Oklahoma City Thunder</a> 117-112 on Wednesday night.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4701230/jalen-johnson\">Jalen Johnson</a> had 16 points, 12 rebounds and 11 assists for Atlanta (9-6), which made 20 of 50 3-point shots (40%). Lu Dort (16) and <a href=\"http://www.espn.com/nba/player/_/id/4397183/aaron-wiggins\">Aaron Wiggins</a> (14) combined for 30 points in their return to Oklahoma City.\n\n\r\n              Dort and Wiggins helped the Thunder win the 2024-25 NBA title before being traded this past summer as the team sought to shed salary. Both players received video tributes and standing ovations.\n\n\r\n              <a href=\"http://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander\">Shai Gilgeous-Alexander</a> scored 34 points, <a href=\"http://www.espn.com/nba/player/_/id/4683778/jared-mccain\">Jared McCain</a> added 18 and <a href=\"http://www.espn.com/nba/player/_/id/4222252/isaiah-hartenstein\">Isaiah Hartenstein</a> contributed 17 rebounds for Oklahoma City (9-6), which has lost four of five games and continues to play without injured starters <a href=\"http://www.espn.com/nba/player/_/id/4593803/jalen-williams\">Jalen Williams</a>, <a href=\"http://www.espn.com/nba/player/_/id/4683692/cason-wallace\">Cason Wallace</a> and <a href=\"http://www.espn.com/nba/player/_/id/4433255/chet-holmgren\">Chet Holmgren</a>. <a href=\"http://www.espn.com/nba/player/_/id/4900671/ajay-mitchell\">Ajay Mitchell</a> had 13 points.\n\n\r\n              Wiggins started in place of injured rookie <a href=\"http://www.espn.com/nba/player/_/id/5149077/kingston-flemings\">Kingston Flemings</a> and played 26 minutes. His 3-pointer with 2.2 seconds left before halftime gave Atlanta a 64-51 lead. The Hawks got 18 points in the half from Okongwu, who made four of his team's 11 3s in the half, including three straight.\n\n\r\n              But Oklahoma City, behind 15 points from Gilgeous-Alexander, outscored Atlanta 32-19 in the third quarter and tied the score at 83 on a driving layup by Mitchell with 1.4 seconds remaining.\n\n\r\n              Atlanta's deep shooting was too much for the Thunder, who made 9 of 27 from beyond the arc (33.3%). A 3 by Dort followed by a 3 by Wiggins gave the Hawks a 92-86 lead they never relinquished. Another 3-pointer by Dort midway through the fourth was followed by a shot from deep by Zuby Ejifor that made it 102-92. \n\n\r\n              <hl2>Up next</hl2>\r\n              Hawks: Host Charlotte on Friday night.\n\n\r\n              Thunder: Host New Orleans on Friday night.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nba\">See AP\u2019s full NBA coverage here</a>",
+"allowComments": true,
+"allowContentReactions": false,
+"allowSearch": true,
+"isLiveBlog": false,
+"links": {
+"api": {
+"news": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50527680"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50527680"
+}
+},
+"app": {
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showStory?uid=50527680"
+}
+},
+"mobile": {
+"href": "http://m.espn.go.com/nba/story?storyId=50527680"
+},
+"web": {
+"href": "http://www.espn.com/nba/recap?gameId=401910014"
+}
+},
+"metrics": [
+{
+"count": 0,
+"type": "views"
+},
+{
+"count": 0,
+"type": "fShares"
+},
+{
+"count": 0,
+"type": "tweets"
+},
+{
+"count": 0,
+"type": "comments"
+},
+{
+"count": 0,
+"type": "emails"
+},
+{
+"count": 0,
+"type": "votes"
+},
+{
+"count": 0,
+"type": "popularity"
+}
+],
+"premium": false
+},
+"videos": [
+{
+"id": 50526465,
+"cerebroId": "6afe57fbe0b9b66f46f102ec",
+"source": "espn",
+"headline": "Aday Mara elevates for the big-time swat",
+"description": "Aday Mara elevates for the big-time swat",
+"lastModified": "2026-11-19T01:59:32Z",
+"originalPublishDate": "2026-11-19T01:59:23Z",
+"duration": 14,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T01:59:14Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"ZM",
+"RE",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"SC",
+"BR",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"CD",
+"ST",
+"KM",
+"SV",
+"KN",
+"CF",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"TC",
+"CR",
+"CU",
+"CV",
+"TG",
+"LC",
+"TT",
+"TZ",
+"LR",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"MQ",
+"UY",
+"MS",
+"MU",
+"MW",
+"MX",
+"MZ",
+"ER",
+"VC",
+"ET",
+"VE",
+"VG",
+"VI",
+"NA",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/8f78d651-1fed-4b85-9934-58a360fce830"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50526465"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/8f78d651-1fed-4b85-9934-58a360fce830/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50526465"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/8f78d651-1fed-4b85-9934-58a360fce830/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/8f78d651-1fed-4b85-9934-58a360fce830/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/8f78d651-1fed-4b85-9934-58a360fce830/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d/0cb21063-da4d-4bdd-8a54-3c7a7eeaa31d.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50526465&videoDSI=279e358040fb2"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50526465/aday-mara-elevates-big-swat",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=279e358040fb2"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_aday_mara_elevates_for_the_bigtime_swat",
+"trackingName": "NBA_One-Play (Aday Mara elevates for the big-time swat) 2026/11/19 ESHEET"
+}
+},
+{
+"id": 50526529,
+"cerebroId": "6afe596a39f82d580313d48a",
+"source": "espn",
+"headline": "Kenrich Williams soars for big Dunk",
+"description": "Kenrich Williams soars for big Dunk",
+"lastModified": "2026-11-19T02:05:40Z",
+"originalPublishDate": "2026-11-19T02:05:31Z",
+"duration": 22,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T02:05:23Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"RE",
+"ZM",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"SC",
+"BR",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"CD",
+"ST",
+"KM",
+"CF",
+"SV",
+"KN",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"CR",
+"TC",
+"CU",
+"TG",
+"CV",
+"LC",
+"TT",
+"LR",
+"TZ",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"MQ",
+"UY",
+"MS",
+"MU",
+"MW",
+"MX",
+"ER",
+"MZ",
+"VC",
+"ET",
+"VE",
+"VG",
+"NA",
+"VI",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/6248a7d2-1eb2-45c1-8494-82ee64d3acaf"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50526529"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50526529"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/6248a7d2-1eb2-45c1-8494-82ee64d3acaf/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c9f6e148-db89-4428-a319-d09fbd967504/c9f6e148-db89-4428-a319-d09fbd967504.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50526529&videoDSI=453f823abee37"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50526529/kenrich-williams-soars-big-dunk",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=453f823abee37"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_kenrich_williams_soars_for_big_dunk",
+"trackingName": "NBA_One-Play (Kenrich Williams soars for big Dunk) 2026/11/19 ESHEET"
+}
+},
+{
+"id": 50526588,
+"cerebroId": "6afe5b0439f82d580313d575",
+"source": "espn",
+"headline": "Jalen Johnson swiftly drives for a poster slam",
+"description": "Jalen Johnson swiftly drives for a poster slam",
+"lastModified": "2026-11-19T02:14:15Z",
+"originalPublishDate": "2026-11-19T02:12:20Z",
+"duration": 16,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T02:12:13Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"RE",
+"ZM",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"SC",
+"BR",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"CD",
+"ST",
+"KM",
+"CF",
+"SV",
+"KN",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"CR",
+"TC",
+"CU",
+"TG",
+"CV",
+"LC",
+"TT",
+"LR",
+"TZ",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"MQ",
+"UY",
+"MS",
+"MU",
+"MW",
+"MX",
+"ER",
+"MZ",
+"VC",
+"ET",
+"VE",
+"VG",
+"NA",
+"VI",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/c1a0dab6-3cb8-444f-be04-5e080f58fdb2"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50526588"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50526588"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/c1a0dab6-3cb8-444f-be04-5e080f58fdb2/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/6646bde7-280e-47f5-96bc-73b227b1459b/6646bde7-280e-47f5-96bc-73b227b1459b.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50526588&videoDSI=ebeca105c7454"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50526588/jalen-johnson-swiftly-drives-poster-slam",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=ebeca105c7454"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_jalen_johnson_swiftly_drives_for_a_poster_slam",
+"trackingName": "NBA_One-Play (Jalen Johnson swiftly drives for a poster slam) 2026/11/19 ESHEET"
+}
+},
+{
+"id": 50527218,
+"cerebroId": "6afe6857e0b9b66f46f11951",
+"source": "espn",
+"headline": "Jalen Johnson elevates for dunk",
+"description": "Jalen Johnson elevates for dunk",
+"lastModified": "2026-11-19T03:09:20Z",
+"originalPublishDate": "2026-11-19T03:09:12Z",
+"duration": 16,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T03:09:04Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"ZM",
+"RE",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"SC",
+"BR",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"CD",
+"ST",
+"KM",
+"SV",
+"KN",
+"CF",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"TC",
+"CR",
+"CU",
+"CV",
+"TG",
+"LC",
+"TT",
+"TZ",
+"LR",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"MQ",
+"UY",
+"MS",
+"MU",
+"MW",
+"MX",
+"MZ",
+"ER",
+"VC",
+"ET",
+"VE",
+"VG",
+"VI",
+"NA",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/f88259fe-5c6d-484d-ab05-59947abd3221"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50527218"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f88259fe-5c6d-484d-ab05-59947abd3221/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50527218"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f88259fe-5c6d-484d-ab05-59947abd3221/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f88259fe-5c6d-484d-ab05-59947abd3221/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/f88259fe-5c6d-484d-ab05-59947abd3221/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c71cc285-c730-44fd-8fbf-196fc74e2aeb/c71cc285-c730-44fd-8fbf-196fc74e2aeb.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50527218&videoDSI=afbb51bcffcb4"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50527218/jalen-johnson-elevates-dunk",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=afbb51bcffcb4"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_jalen_johnson_elevates_for_dunk",
+"trackingName": "NBA_One-Play (Jalen Johnson elevates for dunk) 2026/11/19 ESHEET"
+}
+},
+{
+"id": 50527222,
+"cerebroId": "6afe68637f6a5e2e3634ea0b",
+"source": "espn",
+"headline": "Kenrich Williams rocks the rim with dunk",
+"description": "Kenrich Williams rocks the rim with dunk",
+"lastModified": "2026-11-19T03:09:32Z",
+"originalPublishDate": "2026-11-19T03:09:23Z",
+"duration": 14,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T03:09:16Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"ZM",
+"RE",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"BR",
+"SC",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"ST",
+"CD",
+"KM",
+"KN",
+"SV",
+"CF",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"TC",
+"CR",
+"CU",
+"CV",
+"TG",
+"LC",
+"TT",
+"TZ",
+"LR",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"UY",
+"MQ",
+"MS",
+"MU",
+"MW",
+"MX",
+"VC",
+"ER",
+"MZ",
+"ET",
+"VE",
+"VG",
+"VI",
+"NA",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/fa77e19d-644a-4ec3-99c5-ad05d77abf06"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50527222"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50527222"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/fa77e19d-644a-4ec3-99c5-ad05d77abf06/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/022fee11-b4bf-414d-879b-e2e6fcf7390d/022fee11-b4bf-414d-879b-e2e6fcf7390d.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50527222&videoDSI=898366e5d1092"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50527222/kenrich-williams-rocks-rim-dunk",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=898366e5d1092"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_kenrich_williams_rocks_the_rim_with_dunk",
+"trackingName": "NBA_One-Play (Kenrich Williams rocks the rim with dunk) 2026/11/19 ESHEET"
+}
+},
+{
+"id": 50527228,
+"cerebroId": "6afe68787f6a5e2e3634ea19",
+"source": "espn",
+"headline": "Jalen Johnson skies for big slam dunk",
+"description": "Jalen Johnson skies for big slam dunk",
+"lastModified": "2026-11-19T03:09:52Z",
+"originalPublishDate": "2026-11-19T03:09:44Z",
+"duration": 16,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T03:09:37Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"ZM",
+"RE",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"BR",
+"SC",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"ST",
+"CD",
+"KM",
+"KN",
+"SV",
+"CF",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"TC",
+"CR",
+"CU",
+"CV",
+"TG",
+"LC",
+"TT",
+"TZ",
+"LR",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"UY",
+"MQ",
+"MS",
+"MU",
+"MW",
+"MX",
+"VC",
+"ER",
+"MZ",
+"ET",
+"VE",
+"VG",
+"VI",
+"NA",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/ab68e6fa-dbda-4531-9636-b7bcfea5601b"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50527228"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50527228"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/ab68e6fa-dbda-4531-9636-b7bcfea5601b/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/c5c5e223-ee85-42cf-82c8-eeda616308b1/c5c5e223-ee85-42cf-82c8-eeda616308b1.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50527228&videoDSI=1ca860a030b53"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50527228/jalen-johnson-skies-big-slam-dunk",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=1ca860a030b53"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_jalen_johnson_skies_for_big_slam_dunk",
+"trackingName": "NBA_One-Play (Jalen Johnson skies for big slam dunk) 2026/11/19 ESHEET"
+}
+},
+{
+"id": 50527310,
+"cerebroId": "6afe6a6f39f82d580313eb57",
+"source": "espn",
+"headline": "Shai Gilgeous-Alexander with the massive swat at the rim",
+"description": "Shai Gilgeous-Alexander elevates for the big-time block",
+"lastModified": "2026-11-19T03:18:19Z",
+"originalPublishDate": "2026-11-19T03:18:08Z",
+"duration": 18,
+"timeRestrictions": {
+"embargoDate": "2026-11-19T03:18:01Z",
+"expirationDate": "2027-07-31T04:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"geoRestrictions": {
+"countries": [
+"PR",
+"HN",
+"PY",
+"HT",
+"IE",
+"AG",
+"ZA",
+"AI",
+"AM",
+"AO",
+"AR",
+"AS",
+"RE",
+"ZM",
+"AU",
+"AW",
+"ZW",
+"BB",
+"JM",
+"BF",
+"RW",
+"BI",
+"BJ",
+"BM",
+"BO",
+"BQ",
+"SC",
+"BR",
+"BS",
+"BW",
+"BZ",
+"SL",
+"KE",
+"SN",
+"SR",
+"SS",
+"CD",
+"ST",
+"KM",
+"CF",
+"SV",
+"KN",
+"CG",
+"SX",
+"CI",
+"SZ",
+"CL",
+"CM",
+"CO",
+"KY",
+"CR",
+"TC",
+"CU",
+"TG",
+"CV",
+"LC",
+"TT",
+"LR",
+"TZ",
+"LS",
+"DO",
+"UG",
+"UK",
+"UM",
+"MF",
+"MG",
+"US",
+"EC",
+"ML",
+"MP",
+"MQ",
+"UY",
+"MS",
+"MU",
+"MW",
+"MX",
+"ER",
+"MZ",
+"VC",
+"ET",
+"VE",
+"VG",
+"NA",
+"VI",
+"NE",
+"NG",
+"NI",
+"NZ",
+"GA",
+"GB",
+"GD",
+"GF",
+"GH",
+"GM",
+"GN",
+"GP",
+"GQ",
+"GT",
+"GU",
+"GW",
+"PA",
+"GY",
+"PE",
+"PH"
+],
+"type": "whitelist"
+},
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.jpg",
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/f5659eb0-79bd-433e-8eef-d6fa5183bf6e"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50527310"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50527310"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/f5659eb0-79bd-433e-8eef-d6fa5183bf6e/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1119/203dfb6a-1756-435e-a4a3-9b1839dc532f/203dfb6a-1756-435e-a4a3-9b1839dc532f.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50527310&videoDSI=fa563ac6cea18"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=fa563ac6cea18"
+}
+}
+}
+},
+"ad": {
+"bundle": "nba_top_plays",
+"sport": "nba"
+},
+"tracking": {
+"coverageType": "OnePlay",
+"leagueName": "NBA",
+"program": "NBA",
+"sportName": "basketball",
+"trackingId": "dm_20261119_NBA_shai_gilgeousalexander_with_the_massive_swat_at_the_rim",
+"trackingName": "NBA_One-Play (Shai Gilgeous-Alexander with the massive swat at the rim) 2026/11/19 ESHEET"
+}
+}
+],
+"wallclockAvailable": true,
 "meta": {
 "gp_topic": "gp-basketball-nba-401910014",
 "gameSwitcherEnabled": true,
@@ -30051,8 +30265,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": 1.0,
-"displayValue": "W1"
+"value": 2.0,
+"displayValue": "W2"
 },
 {
 "name": "winPercent",
@@ -30061,8 +30275,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.6666667,
-"displayValue": ".667"
+"value": 0.6785714,
+"displayValue": ".679"
 },
 {
 "name": "wins",
@@ -30071,8 +30285,8 @@
 "description": "Wins",
 "abbreviation": "W",
 "type": "wins",
-"value": 18.0,
-"displayValue": "18"
+"value": 19.0,
+"displayValue": "19"
 }
 ],
 "logo": [
@@ -30114,8 +30328,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 1.0,
-"displayValue": "1"
+"value": 2.0,
+"displayValue": "2"
 },
 {
 "name": "losses",
@@ -30124,8 +30338,8 @@
 "description": "Losses",
 "abbreviation": "L",
 "type": "losses",
-"value": 10.0,
-"displayValue": "10"
+"value": 11.0,
+"displayValue": "11"
 },
 {
 "name": "streak",
@@ -30134,8 +30348,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": 2.0,
-"displayValue": "W2"
+"value": -1.0,
+"displayValue": "L1"
 },
 {
 "name": "winPercent",
@@ -30144,8 +30358,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.6296296,
-"displayValue": ".630"
+"value": 0.60714287,
+"displayValue": ".607"
 },
 {
 "name": "wins",
@@ -30197,8 +30411,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 4.0,
-"displayValue": "4"
+"value": 4.5,
+"displayValue": "4.5"
 },
 {
 "name": "losses",
@@ -30280,8 +30494,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 8.5,
-"displayValue": "8.5"
+"value": 9.5,
+"displayValue": "9.5"
 },
 {
 "name": "losses",
@@ -30290,8 +30504,8 @@
 "description": "Losses",
 "abbreviation": "L",
 "type": "losses",
-"value": 18.0,
-"displayValue": "18"
+"value": 19.0,
+"displayValue": "19"
 },
 {
 "name": "streak",
@@ -30300,8 +30514,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": 1.0,
-"displayValue": "W1"
+"value": -1.0,
+"displayValue": "L1"
 },
 {
 "name": "winPercent",
@@ -30310,8 +30524,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.35714287,
-"displayValue": ".357"
+"value": 0.3448276,
+"displayValue": ".345"
 },
 {
 "name": "wins",
@@ -30363,8 +30577,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 9.0,
-"displayValue": "9"
+"value": 9.5,
+"displayValue": "9.5"
 },
 {
 "name": "losses",
@@ -30705,8 +30919,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 5.0,
-"displayValue": "5"
+"value": 4.5,
+"displayValue": "4.5"
 },
 {
 "name": "losses",
@@ -30725,8 +30939,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": -1.0,
-"displayValue": "L1"
+"value": 1.0,
+"displayValue": "W1"
 },
 {
 "name": "winPercent",
@@ -30735,8 +30949,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.5185185,
-"displayValue": ".519"
+"value": 0.53571427,
+"displayValue": ".536"
 },
 {
 "name": "wins",
@@ -30745,8 +30959,8 @@
 "description": "Wins",
 "abbreviation": "W",
 "type": "wins",
-"value": 14.0,
-"displayValue": "14"
+"value": 15.0,
+"displayValue": "15"
 }
 ],
 "logo": [
@@ -30788,8 +31002,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 13.0,
-"displayValue": "13"
+"value": 13.5,
+"displayValue": "13.5"
 },
 {
 "name": "losses",
@@ -30798,8 +31012,8 @@
 "description": "Losses",
 "abbreviation": "L",
 "type": "losses",
-"value": 22.0,
-"displayValue": "22"
+"value": 23.0,
+"displayValue": "23"
 },
 {
 "name": "streak",
@@ -30808,8 +31022,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": -4.0,
-"displayValue": "L4"
+"value": -5.0,
+"displayValue": "L5"
 },
 {
 "name": "winPercent",
@@ -30818,8 +31032,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.2413793,
-"displayValue": ".241"
+"value": 0.23333333,
+"displayValue": ".233"
 },
 {
 "name": "wins",
