@@ -1,21 +1,13 @@
 """Scrape ESPN NBA draft results per year.
 
-Output: ``nba/standings/json/{season}.json`` -- raw ESPN response. The
-downstream R parser in ``hoopR-nba-data`` reads these JSONs to build the
-per-season tidy standings frame and upload it to the
-``espn_nba_standings`` release tag on ``sportsdataverse-data``.
+Output: ``nba/draft/json/{season}.json`` -- the raw ESPN draft payload, each
+pick's ``athlete`` filled in with that player's core-API prospect record. The
+draft builder in ``hoopR-nba-data`` reads these files and publishes the
+``espn_nba_draft`` release.
 
-Standings is one HTTP call per season -- there is no per-team iteration,
-so concurrency only helps when scraping a multi-season backfill.
-
-Requirements:
-    Uses the unified cross-league ``espn_nba_standings`` endpoint in
-    ``sportsdataverse-py`` (sportsdataverse/_common_espn.py, re-exported
-    from ``sportsdataverse.nba``). The new generic signature returns the
-    raw ESPN payload by default (``return_parsed=False``) -- no ``raw=``
-    kwarg like the older per-sport helpers. ``requirements.txt`` should
-    pin a sportsdataverse-py version that exports it; until that release
-    lands, install sdv-py from source (``pip install -e <path>/sdv-py``).
+The year goes in ``season=``. The endpoint ignores ``year=`` and answers with
+the current draft, which is how every file from 2003 to 2025 came to hold the
+2026 picks. A payload whose own ``year`` is not the one asked for is refused.
 """
 
 from __future__ import annotations
@@ -42,9 +34,13 @@ logger = logging.getLogger(__name__)
 PATH_TO_OUTPUT = "nba/draft/json"
 DEFAULT_THREADS = 1
 
-# CORE-API season-draft athletes collection (returned in draft order). The
-# site-API draft picks carry no athlete, so we walk this to supply the drafted
-# players.
+DRAFT_URL = (
+    "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/"
+    "draft?season={season}"
+)
+
+# CORE-API season-draft athletes collection. It holds every prospect in ESPN's
+# prospect ranking, NOT in draft order, so records join to picks on athlete id.
 DRAFT_PROSPECTS_REF = (
     "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/"
     "seasons/{season}/draft/athletes"
@@ -57,12 +53,11 @@ def _resp_json(resp: Any) -> Any:
     )
 
 
-def _draft_prospects_in_order(season: int) -> list:
-    """Walk the CORE-API season-draft athletes (paginated $refs) and return the
-    prospect entities in draft order. The first len(picks) map 1:1 to overall
-    picks 1..N; later prospects are undrafted. Verified against 2025 (Cooper
-    Flagg #1, Dylan Harper #2, ...)."""
-    out: list = []
+def _draft_prospects(season: int) -> dict[str, dict]:
+    """Walk the CORE-API season-draft athletes (paginated ``$ref``s) and return
+    the prospect records keyed by athlete id. A record that cannot be read is
+    logged and left out: the pick keeps the site payload's own athlete block."""
+    out: dict[str, dict] = {}
     base = DRAFT_PROSPECTS_REF.format(season=int(season))
     page = 1
     try:
@@ -74,7 +69,8 @@ def _draft_prospects_in_order(season: int) -> list:
                 if not ref:
                     continue
                 try:
-                    out.append(_resp_json(download(ref)))
+                    prospect = _resp_json(download(ref))
+                    out[str(prospect["id"])] = prospect
                 except Exception as e:  # noqa: BLE001
                     logger.warning(
                         f"draft {season}: prospect fetch failed: {e!r}"
@@ -89,6 +85,22 @@ def _draft_prospects_in_order(season: int) -> list:
     return out
 
 
+def merge_prospects(payload: dict, prospects: dict[str, dict]) -> int:
+    """Fill each pick's ``athlete`` from the prospect with the same id.
+
+    The pick's own values win; the prospect only adds what the pick lacks (first
+    and last name, guid, height in inches, college reference). Returns the number
+    of picks that found their prospect."""
+    matched = 0
+    for pick in payload.get("picks") or []:
+        athlete = pick.get("athlete") or {}
+        prospect = prospects.get(str(athlete.get("id")))
+        if prospect:
+            pick["athlete"] = {**prospect, **athlete}
+            matched += 1
+    return matched
+
+
 def download_draft(
     season: int, output_dir: Path, rerun_existing: bool
 ) -> str:
@@ -96,27 +108,16 @@ def download_draft(
     if out_path.exists() and not rerun_existing:
         return f"skip {season}"
     try:
-        # The site-API draft endpoint takes a year param and returns full
-        # round/pick data (rounds may be an int count with picks[] at top
-        # level). Hit the URL directly -- espn_nba_draft() does not thread a
-        # year kwarg to the request.
-        url = (
-            "http://site.api.espn.com/apis/site/v2/sports/basketball/nba/"
-            f"draft?year={int(season)}"
-        )
-        raw = _resp_json(download(url))
-        # Inject drafted players: site-API picks have no athlete, so map the
-        # core-API prospects (draft order) onto picks[i]["athlete"] -- the
-        # downstream R parser (espn_nba_08_draft_creation.R) reads pick.athlete.
-        prospects = _draft_prospects_in_order(int(season))
-        picks = raw.get("picks") or []
-        for idx, pk in enumerate(picks):
-            if idx < len(prospects) and isinstance(pk, dict):
-                pk["athlete"] = prospects[idx]
+        raw = _resp_json(download(DRAFT_URL.format(season=int(season))))
+        if raw.get("year") != int(season):
+            msg = f"asked for the {season} draft, got {raw.get('year')}"
+            logger.warning(f"refused {out_path}: {msg}")
+            return f"refused {season}: {msg}"
+        matched = merge_prospects(raw, _draft_prospects(int(season)))
         if not write_payload(out_path, raw, indent=0):
             logger.warning(f"refused error/empty payload: {out_path}")
             return f"refused {out_path.stem}"
-        return f"ok {season} ({len(prospects)} prospects -> {len(picks)} picks)"
+        return f"ok {season} ({matched} of {len(raw.get('picks') or [])} picks matched)"
     except Exception as e:
         logger.warning(f"season={season} failed: {e!r}")
         return f"err {season}: {e}"
@@ -141,7 +142,8 @@ def download_draft_batch(
             total=len(futs),
             desc="NBA draft",
         ):
-            fut.result()
+            # The daily log keeps stdout: a refused or failed draft must show there.
+            tqdm.write(fut.result())
 
 
 def main() -> None:
@@ -213,7 +215,7 @@ if __name__ == "__main__":
         const=True,
         default=False,
         type=lambda v: str(v).lower() in ("true", "1", "yes", "y", "t"),
-        help="Re-scrape standings even when the output file already exists. Accepts a true/false value (e.g. `-r true`) for compat with the legacy umbrella workflow; bare `-r` defaults to True.",
+        help="Re-scrape the draft even when the output file already exists. Accepts a true/false value (e.g. `-r true`) for compat with the legacy umbrella workflow; bare `-r` defaults to True.",
     )
     parser.add_argument(
         "--force",
