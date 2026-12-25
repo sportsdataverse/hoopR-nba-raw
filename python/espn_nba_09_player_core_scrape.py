@@ -45,10 +45,13 @@ import gc
 import io
 import json
 import logging
+import sys
 import time
 from pathlib import Path
 
+from scrape_common.outcomes import finish_step
 from sportsdataverse.dl_utils import download
+from sportsdataverse.errors import NoDataError
 from sportsdataverse.nba import espn_nba_player_core
 from sportsdataverse.scrape.espn.persist import write_payload
 from tqdm import tqdm
@@ -68,7 +71,7 @@ PLAYER_BOX_RELEASE = (
 DEFAULT_THREADS = 4
 
 
-def _athlete_ids_for_season(season):
+def _athlete_ids_for_season(season, outcomes):
     """Unique integer athlete ids that appeared in ``season``'s box scores.
 
     Never raises -- on any failure (network, missing release asset, schema
@@ -89,12 +92,16 @@ def _athlete_ids_for_season(season):
                 if str(x).strip().isdigit() or isinstance(x, (int, float))
             }
         )
+    except NoDataError:
+        logger.info(f"no player_box release for {season} yet")
+        return []
     except Exception as e:  # noqa: BLE001
         logger.warning(f"could not list player_box athletes for {season}: {e!r}")
+        outcomes.append(f"err player_box_{season}: {e}")
         return []
 
 
-def _athlete_ids_for_range(start_year, end_year):
+def _athlete_ids_for_range(start_year, end_year, outcomes):
     """Union of athlete ids across the requested season range.
 
     A core record is per-athlete, so an athlete spanning ten seasons is
@@ -102,7 +109,7 @@ def _athlete_ids_for_range(start_year, end_year):
     """
     seen = set()
     for season in range(start_year, end_year + 1):
-        ids = _athlete_ids_for_season(season)
+        ids = _athlete_ids_for_season(season, outcomes)
         logger.info(f"season={season} player_box athletes={len(ids)}")
         seen.update(ids)
     return sorted(seen)
@@ -120,12 +127,15 @@ def download_player_core(athlete_id, rerun_existing):
             logger.warning(f"refused error/empty payload: {out_path}")
             return f"refused {out_path.stem}"
         return f"ok {athlete_id}"
+    except NoDataError:
+        return f"no_data {athlete_id}"
     except Exception as e:  # noqa: BLE001
         logger.warning(f"athlete_id={athlete_id} failed: {e!r}")
         return f"err {athlete_id}: {e}"
 
 
 def download_player_core_batch(athlete_ids, rerun_existing, cores):
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(athlete_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -137,7 +147,8 @@ def download_player_core_batch(athlete_ids, rerun_existing, cores):
             total=len(futs),
             desc="NBA player core",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
 def main():
@@ -146,18 +157,20 @@ def main():
     cores = args.cores if args.cores is not None else DEFAULT_THREADS
 
     Path(PATH_TO_OUTPUT).mkdir(parents=True, exist_ok=True)
-    athlete_ids = _athlete_ids_for_range(start_year, end_year)
+    outcomes: list[str] = []
+    athlete_ids = _athlete_ids_for_range(start_year, end_year, outcomes)
     logger.info(f"range={start_year}-{end_year} unique athletes={len(athlete_ids)}")
     if not athlete_ids:
         logger.info("No athlete ids resolved; nothing to scrape.")
-        return
+        return finish_step("player core", outcomes)
 
     t0 = time.time()
-    download_player_core_batch(athlete_ids, args.rerun_existing, cores)
+    outcomes += download_player_core_batch(athlete_ids, args.rerun_existing, cores)
     logger.info(
         f"{(time.time() - t0) / 60:.2f} minutes to download {len(athlete_ids)} core records."
     )
     gc.collect()
+    return finish_step("player core", outcomes)
 
 
 if __name__ == "__main__":
@@ -193,4 +206,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

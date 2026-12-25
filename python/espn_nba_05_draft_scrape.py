@@ -17,11 +17,14 @@ import concurrent.futures
 import gc
 import json
 import logging
+import sys
 import time
 from pathlib import Path
 from typing import Any
 
+from scrape_common.outcomes import finish_step
 from sportsdataverse.dl_utils import download
+from sportsdataverse.errors import NoDataError
 from sportsdataverse.scrape.espn.persist import write_payload
 from tqdm import tqdm
 
@@ -118,6 +121,8 @@ def download_draft(
             logger.warning(f"refused error/empty payload: {out_path}")
             return f"refused {out_path.stem}"
         return f"ok {season} ({matched} of {len(raw.get('picks') or [])} picks matched)"
+    except NoDataError:
+        return f"no_data {season}"
     except Exception as e:
         logger.warning(f"season={season} failed: {e!r}")
         return f"err {season}: {e}"
@@ -128,7 +133,8 @@ def download_draft_batch(
     output_dir: Path,
     rerun_existing: bool,
     cores: int,
-) -> None:
+) -> list[str]:
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(seasons)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -143,10 +149,12 @@ def download_draft_batch(
             desc="NBA draft",
         ):
             # The daily log keeps stdout: a refused or failed draft must show there.
-            tqdm.write(fut.result())
+            outcomes.append(fut.result())
+            tqdm.write(outcomes[-1])
+    return outcomes
 
 
-def main() -> None:
+def main() -> int:
     # ESPN NBA draft coverage starts in the 2002 season.
     if args.start_year < 2003:
         start_year = 2003
@@ -158,18 +166,20 @@ def main() -> None:
     base_output_dir.mkdir(parents=True, exist_ok=True)
     rerun_existing = args.rerun_existing or args.force
 
+    outcomes: list[str] = []
     seasons = list(range(start_year, end_year + 1))
     logger.info(f"seasons={seasons}")
     if not seasons:
-        return
+        return finish_step("draft", outcomes)
     t0 = time.time()
-    download_draft_batch(seasons, base_output_dir, rerun_existing, cores)
+    outcomes += download_draft_batch(seasons, base_output_dir, rerun_existing, cores)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(seasons)} draft payloads."
     )
 
     gc.collect()
+    return finish_step("draft", outcomes)
 
 
 if __name__ == "__main__":
@@ -224,4 +234,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

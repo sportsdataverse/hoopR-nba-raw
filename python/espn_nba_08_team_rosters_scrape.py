@@ -27,9 +27,12 @@ import concurrent.futures
 import gc
 import json
 import logging
+import sys
 import time
 from pathlib import Path
 
+from scrape_common.outcomes import finish_step
+from sportsdataverse.errors import NoDataError
 from sportsdataverse.scrape.espn.persist import write_payload
 from sportsdataverse.wbb.wbb_team_roster import _espn_basketball_team_roster
 from tqdm import tqdm
@@ -45,7 +48,7 @@ PATH_TO_SCHEDULES = "nba/schedules/parquet"
 DEFAULT_THREADS = 8
 
 
-def fetch_team_ids_for_season(season: int) -> list[int]:
+def fetch_team_ids_for_season(season: int, outcomes: list[str]) -> list[int]:
     schedule_path = Path(f"{PATH_TO_SCHEDULES}/nba_schedule_{season}.parquet")
     if not schedule_path.exists():
         logger.warning(
@@ -67,6 +70,7 @@ def fetch_team_ids_for_season(season: int) -> list[int]:
         return sorted(set(ids))
     except Exception as e:  # noqa: BLE001
         logger.warning(f"could not read team ids for {season}: {e!r}")
+        outcomes.append(f"err schedule_{season}: {e}")
         return []
 
 
@@ -86,6 +90,8 @@ def download_team_roster(
             logger.warning(f"refused error/empty payload: {out_path}")
             return f"refused {out_path.stem}"
         return f"ok {team_id}"
+    except NoDataError:
+        return f"no_data {team_id}"
     except Exception as e:  # noqa: BLE001
         logger.warning(f"season={season} team_id={team_id} failed: {e!r}")
         return f"err {team_id}: {e}"
@@ -93,7 +99,8 @@ def download_team_roster(
 
 def download_team_rosters_batch(
     season: int, team_ids: list[int], output_dir: Path, rerun_existing: bool, cores: int
-) -> None:
+) -> list[str]:
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(team_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -107,34 +114,39 @@ def download_team_rosters_batch(
             total=len(futs),
             desc=f"NBA rosters {season}",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
-def scrape_season(season: int, cores: int, rerun_existing: bool) -> None:
+def scrape_season(season: int, cores: int, rerun_existing: bool) -> list[str]:
     output_dir = Path(f"{PATH_TO_OUTPUT}/{season}")
     output_dir.mkdir(parents=True, exist_ok=True)
-    team_ids = fetch_team_ids_for_season(season)
+    outcomes: list[str] = []
+    team_ids = fetch_team_ids_for_season(season, outcomes)
     logger.info(f"season={season} teams={len(team_ids)}")
     if not team_ids:
         logger.info(f"No team ids for {season}; skipping")
-        return
+        return outcomes
     t0 = time.time()
-    download_team_rosters_batch(season, team_ids, output_dir, rerun_existing, cores)
+    outcomes += download_team_rosters_batch(season, team_ids, output_dir, rerun_existing, cores)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(team_ids)} rosters for {season}."
     )
+    return outcomes
 
 
-def main() -> None:
+def main() -> int:
     start_year = 2002 if args.start_year < 2002 else args.start_year
     end_year = args.end_year if args.end_year is not None else start_year
     cores = args.cores if args.cores is not None else DEFAULT_THREADS
 
+    outcomes: list[str] = []
     for season in range(start_year, end_year + 1):
-        scrape_season(season, cores, args.rerun_existing)
+        outcomes += scrape_season(season, cores, args.rerun_existing)
 
     gc.collect()
+    return finish_step("team rosters", outcomes)
 
 
 if __name__ == "__main__":
@@ -160,4 +172,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

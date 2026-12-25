@@ -40,10 +40,13 @@ import gc
 import io
 import json
 import logging
+import sys
 import time
 from pathlib import Path
 
+from scrape_common.outcomes import finish_step
 from sportsdataverse.dl_utils import download
+from sportsdataverse.errors import NoDataError
 
 # _v3 == the site.web.api common/v3 .../athletes/{id}/stats career endpoint.
 # The unsuffixed espn_nba_player_stats is core-v2 and returns a different
@@ -68,7 +71,7 @@ PLAYER_BOX_RELEASE = (
 DEFAULT_THREADS = 4
 
 
-def _athlete_ids_for_season(season: int) -> list[int]:
+def _athlete_ids_for_season(season: int, outcomes: list[str]) -> list[int]:
     """Read the espn_nba_player_boxscores release parquet for ``season`` and
     return the unique integer athlete ids that appeared that year."""
     url = PLAYER_BOX_RELEASE.format(season=int(season))
@@ -86,16 +89,20 @@ def _athlete_ids_for_season(season: int) -> list[int]:
             }
         )
         return ids
+    except NoDataError:
+        logger.info(f"no player_box release for {season} yet")
+        return []
     except Exception as e:  # noqa: BLE001
         logger.warning(f"could not list player_box athletes for {season}: {e!r}")
+        outcomes.append(f"err player_box_{season}: {e}")
         return []
 
 
-def _athlete_ids_for_range(start_year: int, end_year: int) -> list[int]:
+def _athlete_ids_for_range(start_year: int, end_year: int, outcomes: list[str]) -> list[int]:
     """Union of athlete ids across the requested season range."""
     seen: set[int] = set()
     for season in range(start_year, end_year + 1):
-        ids = _athlete_ids_for_season(season)
+        ids = _athlete_ids_for_season(season, outcomes)
         logger.info(f"season={season} player_box athletes={len(ids)}")
         seen.update(ids)
     return sorted(seen)
@@ -117,6 +124,8 @@ def download_player_stats(athlete_id: int, season: int, rerun_existing: bool) ->
             logger.warning(f"refused error/empty payload: {out_path}")
             return f"refused {out_path.stem}"
         return f"ok {athlete_id}"
+    except NoDataError:
+        return f"no_data {athlete_id}"
     except Exception as e:  # noqa: BLE001
         logger.warning(f"athlete_id={athlete_id} failed: {e!r}")
         return f"err {athlete_id}: {e}"
@@ -124,7 +133,8 @@ def download_player_stats(athlete_id: int, season: int, rerun_existing: bool) ->
 
 def download_player_stats_batch(
     athlete_ids: list[int], season: int, rerun_existing: bool, cores: int
-) -> None:
+) -> list[str]:
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(athlete_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -136,10 +146,11 @@ def download_player_stats_batch(
             total=len(futs),
             desc="NBA player stats",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
-def main() -> None:
+def main() -> int:
     # ESPN NBA athlete-stats coverage tracks the box-score release, which
     # starts in 2002.
     start_year = 2002 if args.start_year < 2002 else args.start_year
@@ -148,22 +159,24 @@ def main() -> None:
 
     Path(PATH_TO_OUTPUT).mkdir(parents=True, exist_ok=True)
 
-    athlete_ids = _athlete_ids_for_range(start_year, end_year)
+    outcomes: list[str] = []
+    athlete_ids = _athlete_ids_for_range(start_year, end_year, outcomes)
     logger.info(f"range={start_year}-{end_year} unique athletes={len(athlete_ids)}")
     if not athlete_ids:
         logger.info("No athlete ids resolved; skipping")
-        return
+        return finish_step("player stats", outcomes)
 
     t0 = time.time()
     # Pass end_year as the nominal season arg (ignored by ESPN; kept for the
     # signature). One fetch per athlete returns all of their seasons.
-    download_player_stats_batch(athlete_ids, end_year, args.rerun_existing, cores)
+    outcomes += download_player_stats_batch(athlete_ids, end_year, args.rerun_existing, cores)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(athlete_ids)} player-stat payloads."
     )
 
     gc.collect()
+    return finish_step("player stats", outcomes)
 
 
 if __name__ == "__main__":
@@ -207,4 +220,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

@@ -87,6 +87,7 @@ python/
   espn_nba_07_team_stats_scrape.py   # -> nba/team_stats/
   espn_nba_08_team_rosters_scrape.py # -> nba/team_rosters/
   espn_nba_09_player_core_scrape.py  # -> nba/player_core/
+  scrape_common/outcomes.py          # finish_step(): a failed fetch makes the step exit 1
 scripts/
   daily_nba_scraper.sh        # CI entry point — per-season loop over 9 scrapers
   check_scrape_log.sh         # Fails on "!!! SCRAPER FAILED" / push errors in a season log
@@ -127,6 +128,12 @@ per-season log under `logs/`). That push fires
   `!!! SCRAPER FAILED` / `::error` lines (the 2026-12-03/04 schedules 403s,
   hoopR-nba-data #39). It does not cover a run that never starts or never
   pushes.
+- **A failed fetch fails its step.** The per-key workers in steps 03 to 09 return `ok`, `skip`,
+  `no_data` (HTTP 404, an answer), `refused` (an error body `write_payload` would not save) or
+  `err <cause>`. Collect those strings and end `main()` with `return finish_step(step, outcomes)`,
+  called through `sys.exit(main())`: it runs after the last season, so everything fetched is saved
+  and committed, and one `err` or `refused` makes the step exit 1. Dropping `fut.result()` made a
+  403 on every request look like a quiet day.
 
 The Python scrapers depend on `sportsdataverse-py` (declared in
 `pyproject.toml`, pinned to git `main` via `[tool.uv.sources]`); they call `sdv.nba.espn_nba_pbp(game_id, raw=True)`,
