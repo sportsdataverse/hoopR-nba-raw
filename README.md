@@ -105,12 +105,12 @@ Schedules start in 1993-94; the other files start when ESPN's own coverage does.
 
 | Folder or file | What it holds |
 |---|---|
-| `nba/nba_schedule_master.parquet` | Every game of every season, in one table |
+| `nba/nba_schedule_master.parquet` | Every season's schedule in one table: regular-season, play-in and playoff games only |
 | `nba/schedules/` | One schedule per season, as `parquet` and `rds` |
 | `nba/json/raw/` | Each game as ESPN returned it, one file per game id |
 | `nba/json/final/` | Each game after cleaning: play-by-play, box scores and game details. The build reads these |
 | `nba/game_rosters/` | Who was on each roster, by game |
-| `nba/team_rosters/` | Team rosters, by season |
+| `nba/team_rosters/` | Team rosters, by season. ESPN always sends the current roster, so each file is the roster on the day it was fetched |
 | `nba/player_core/` | One file per player: name, position, size, birth date |
 | `nba/player_season_stats/` | Season statistics by player |
 | `nba/team_stats/` | Season statistics by team |
@@ -141,7 +141,9 @@ Other game ids are in `nba/nba_schedule_master.parquet`.
 | `bash scripts/daily_nba_scraper.sh -s 2027 -e 2027 -r false` | The same for a range of seasons, skipping files already saved |
 | `bash scripts/daily_nba_scraper.sh --print-season` | Prints the seasons it would scrape, and stops |
 
-- **Reprocess or recreate:** `-r true`, the default, asks ESPN for every file again. `-r false` fetches only what is missing, so use it to resume a run that stopped. It also keeps the saved schedule: if games were added since, refresh that first with `uv run python python/espn_nba_01_schedules_scrape.py -s 2027 -e 2027 -r true`.
+- **Reprocess or recreate:** `-r true`, the default, asks ESPN for every file again. `-r false` skips files already saved, so use it to resume a run that stopped. A game counts as saved once its file is in `nba/json/final/`: if a run died while writing one, delete that file first, and if only the raw file is missing, delete the final one to fetch both. It also keeps the saved schedule and never fetches a missing one: if games were added or a season has no schedule file, fetch its schedule first with `uv run python python/espn_nba_01_schedules_scrape.py -s 2027 -e 2027 -r true`.
+- **Rosters:** ESPN ignores the season you ask for, so don't run a past season with `-r true` unless you mean to replace its saved rosters with today's.
+- **Player statistics** take their player ids from the published player box score release, so a player new to it appears only after that release is rebuilt.
 - **One dataset at a time:** each numbered script in `python/` takes the same `-s`, `-e` and `-r` options and doesn't commit.
 - **A push to `main` starts the NBA data build** through `hoopR_nba_data_trigger.yaml`. Put `[skip ci]` in the message of a commit that changes no data.
 
