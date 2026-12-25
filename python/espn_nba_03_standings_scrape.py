@@ -24,10 +24,13 @@ import argparse
 import concurrent.futures
 import gc
 import logging
+import sys
 import time
 from pathlib import Path
 from typing import Any
 
+from scrape_common.outcomes import finish_step
+from sportsdataverse.errors import NoDataError
 from sportsdataverse.nba import espn_nba_standings
 from sportsdataverse.scrape.espn.persist import write_payload
 from tqdm import tqdm
@@ -59,6 +62,8 @@ def download_standings(
             logger.warning(f"refused error/empty payload: {out_path}")
             return f"refused {out_path.stem}"
         return f"ok {season}"
+    except NoDataError:
+        return f"no_data {season}"
     except Exception as e:
         logger.warning(f"season={season} failed: {e!r}")
         return f"err {season}: {e}"
@@ -69,7 +74,8 @@ def download_standings_batch(
     output_dir: Path,
     rerun_existing: bool,
     cores: int,
-) -> None:
+) -> list[str]:
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(seasons)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -83,10 +89,11 @@ def download_standings_batch(
             total=len(futs),
             desc="NBA standings",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
-def main() -> None:
+def main() -> int:
     # ESPN NBA standings coverage starts in the 2002 season.
     if args.start_year < 2002:
         start_year = 2002
@@ -101,15 +108,16 @@ def main() -> None:
     seasons = list(range(start_year, end_year + 1))
     logger.info(f"seasons={seasons}")
     if not seasons:
-        return
+        return 0
     t0 = time.time()
-    download_standings_batch(seasons, base_output_dir, rerun_existing, cores)
+    outcomes = download_standings_batch(seasons, base_output_dir, rerun_existing, cores)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(seasons)} standings payloads."
     )
 
     gc.collect()
+    return finish_step("standings", outcomes)
 
 
 if __name__ == "__main__":
@@ -164,4 +172,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())
