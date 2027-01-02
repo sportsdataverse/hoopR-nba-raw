@@ -1988,7 +1988,7 @@
 "status": "Day-To-Day",
 "injuries": {
 "status": "Day-To-Day",
-"date": "2027-01-01T00:13Z",
+"date": "2027-01-02T05:25Z",
 "type": {
 "id": "6",
 "name": "INJURY_STATUS_DAYTODAY",
@@ -2003,7 +2003,7 @@
 },
 "type": "Rest",
 "location": "Other",
-"returnDate": "2027-01-01"
+"returnDate": "2027-01-02"
 }
 }
 },
@@ -2087,7 +2087,7 @@
 "status": "Day-To-Day",
 "injuries": {
 "status": "Day-To-Day",
-"date": "2027-01-01T00:13Z",
+"date": "2027-01-02T05:25Z",
 "type": {
 "id": "6",
 "name": "INJURY_STATUS_DAYTODAY",
@@ -2102,7 +2102,7 @@
 },
 "type": "Rest",
 "location": "Other",
-"returnDate": "2027-01-01"
+"returnDate": "2027-01-02"
 }
 }
 },
@@ -2195,7 +2195,7 @@
 "status": "Day-To-Day",
 "injuries": {
 "status": "Day-To-Day",
-"date": "2027-01-01T00:18Z",
+"date": "2027-01-02T05:25Z",
 "type": {
 "id": "6",
 "name": "INJURY_STATUS_DAYTODAY",
@@ -2210,7 +2210,7 @@
 },
 "type": "Rest",
 "location": "Other",
-"returnDate": "2027-01-01"
+"returnDate": "2027-01-02"
 }
 }
 },
@@ -2455,9 +2455,9 @@
 },
 "details": {
 "fantasyStatus": {
-"description": "OUT",
-"abbreviation": "OUT",
-"displayDescription": "Out"
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
 },
 "type": "Foot",
 "location": "Leg",
@@ -2564,9 +2564,9 @@
 },
 "details": {
 "fantasyStatus": {
-"description": "OUT",
-"abbreviation": "OUT",
-"displayDescription": "Out"
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
 },
 "type": "Foot",
 "location": "Leg",
@@ -2818,67 +2818,21 @@
 "uid": "s:40~l:46~e:401910240~c:401910240",
 "date": "2027-01-02T02:30:00Z",
 "timeValid": true,
-"status": "pre",
+"status": "post",
 "statusType": {
-"id": "1",
-"name": "STATUS_SCHEDULED",
-"state": "pre",
-"completed": false,
-"description": "Scheduled",
-"detail": "Fri, January 1st at 9:30 PM EST",
-"shortDetail": "1/1 - 9:30 PM EST"
+"id": "3",
+"name": "STATUS_FINAL",
+"state": "post",
+"completed": true,
+"description": "Final",
+"detail": "Final",
+"shortDetail": "Final"
 },
 "neutralSite": false,
-"broadcasts": [
-{
-"type": {
-"id": "6",
-"shortName": "Subscription Package"
-},
-"market": {
-"id": "3",
-"type": "Away"
-},
-"media": {
-"shortName": "NBA League Pass"
-},
-"lang": "en",
-"region": "us"
-},
-{
-"type": {
-"id": "1",
-"shortName": "TV"
-},
-"market": {
-"id": "2",
-"type": "Home"
-},
-"media": {
-"shortName": "KJZZ-TV"
-},
-"lang": "en",
-"region": "us"
-},
-{
-"type": {
-"id": "4",
-"shortName": "Streaming"
-},
-"market": {
-"id": "2",
-"type": "Home"
-},
-"media": {
-"shortName": "Jazz+"
-},
-"lang": "en",
-"region": "us"
-}
-],
 "competitors": [
 {
 "homeAway": "home",
+"winner": false,
 "team": {
 "id": "26",
 "uid": "s:40~l:46~t:26",
@@ -2943,10 +2897,11 @@
 }
 ]
 },
-"score": "0"
+"score": "107"
 },
 {
 "homeAway": "away",
+"winner": true,
 "team": {
 "id": "2",
 "uid": "s:40~l:46~t:2",
@@ -3011,7 +2966,7 @@
 }
 ]
 },
-"score": "0"
+"score": "121"
 }
 ],
 "links": [
@@ -3116,7 +3071,126 @@
 "injuries": [
 {
 "status": "Day-To-Day",
-"date": "2027-01-01T00:18Z",
+"date": "2027-01-02T06:01Z",
+"athlete": {
+"id": "4251",
+"uid": "s:40~l:46~a:4251",
+"guid": "d7e5e918-d53f-018e-9d15-f9005b2390ad",
+"lastName": "George",
+"fullName": "Paul George",
+"displayName": "Paul George",
+"shortName": "P. George",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nba/player/_/id/4251/paul-george",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+"alt": "Paul George"
+},
+"jersey": "13",
+"position": {
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F"
+},
+"collegeAthlete": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/41772?lang=en&region=us"
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
+},
+"type": "Arm",
+"location": "Arm",
+"side": "Left",
+"returnDate": "2027-01-02"
+}
+},
+{
+"status": "Day-To-Day",
+"date": "2027-01-02T05:25Z",
+"athlete": {
+"id": "4065648",
+"uid": "s:40~l:46~a:4065648",
+"guid": "ed3343b0-2ffa-f6b4-e422-3a1920938c81",
+"lastName": "Tatum",
+"fullName": "Jayson Tatum",
+"displayName": "Jayson Tatum",
+"shortName": "J. Tatum",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nba/player/_/id/4065648/jayson-tatum",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+"alt": "Jayson Tatum"
+},
+"jersey": "0",
+"position": {
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F"
+},
+"collegeAthlete": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4065648?lang=en&region=us"
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
+},
+"type": "Rest",
+"location": "Other",
+"returnDate": "2027-01-02"
+}
+},
+{
+"status": "Day-To-Day",
+"date": "2027-01-02T05:25Z",
 "athlete": {
 "id": "4351852",
 "uid": "s:40~l:46~a:4351852",
@@ -3167,12 +3241,12 @@
 },
 "type": "Rest",
 "location": "Other",
-"returnDate": "2027-01-01"
+"returnDate": "2027-01-02"
 }
 },
 {
 "status": "Day-To-Day",
-"date": "2027-01-01T00:16Z",
+"date": "2027-01-02T05:25Z",
 "athlete": {
 "id": "4433188",
 "uid": "s:40~l:46~a:4433188",
@@ -3228,66 +3302,7 @@
 "location": "Arm",
 "detail": "Sprain",
 "side": "Right",
-"returnDate": "2027-01-01"
-}
-},
-{
-"status": "Day-To-Day",
-"date": "2027-01-01T00:13Z",
-"athlete": {
-"id": "4065648",
-"uid": "s:40~l:46~a:4065648",
-"guid": "ed3343b0-2ffa-f6b4-e422-3a1920938c81",
-"lastName": "Tatum",
-"fullName": "Jayson Tatum",
-"displayName": "Jayson Tatum",
-"shortName": "J. Tatum",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nba/player/_/id/4065648/jayson-tatum",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
-"alt": "Jayson Tatum"
-},
-"jersey": "0",
-"position": {
-"name": "Forward",
-"displayName": "Forward",
-"abbreviation": "F"
-},
-"collegeAthlete": {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4065648?lang=en&region=us"
-},
-"status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
-}
-},
-"type": {
-"id": "6",
-"name": "INJURY_STATUS_DAYTODAY",
-"description": "day-to-day",
-"abbreviation": "DD"
-},
-"details": {
-"fantasyStatus": {
-"description": "GTD",
-"abbreviation": "GTD",
-"displayDescription": "GTD"
-},
-"type": "Rest",
-"location": "Other",
-"returnDate": "2027-01-01"
+"returnDate": "2027-01-02"
 }
 }
 ]
@@ -3359,6 +3374,128 @@
 },
 "injuries": [
 {
+"status": "Day-To-Day",
+"date": "2027-01-02T05:27Z",
+"athlete": {
+"id": "4397077",
+"uid": "s:40~l:46~a:4397077",
+"guid": "4cd92ac1-73ce-653d-c3b1-9c68e9c7a4d0",
+"lastName": "Hayes",
+"fullName": "Jaxson Hayes",
+"displayName": "Jaxson Hayes",
+"shortName": "J. Hayes",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
+"alt": "Jaxson Hayes"
+},
+"jersey": "11",
+"position": {
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C"
+},
+"collegeAthlete": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4397077?lang=en&region=us"
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
+},
+"type": "Knee",
+"location": "Leg",
+"detail": "Tendinitis",
+"side": "Left",
+"returnDate": "2027-01-02"
+}
+},
+{
+"status": "Day-To-Day",
+"date": "2027-01-02T05:26Z",
+"athlete": {
+"id": "4873138",
+"uid": "s:40~l:46~a:4873138",
+"guid": "51ddca1a-e632-38f9-a875-b8858a2884de",
+"lastName": "Bailey",
+"fullName": "Ace Bailey",
+"displayName": "Ace Bailey",
+"shortName": "A. Bailey",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+"alt": "Ace Bailey"
+},
+"jersey": "19",
+"position": {
+"name": "Guard",
+"displayName": "Guard",
+"abbreviation": "G"
+},
+"collegeAthlete": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4873138?lang=en&region=us"
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
+},
+"type": "Hip",
+"location": "Torso",
+"detail": "Soreness",
+"side": "Right",
+"returnDate": "2027-01-02"
+}
+},
+{
 "status": "Out",
 "date": "2027-01-01T00:13Z",
 "athlete": {
@@ -3421,128 +3558,6 @@
 },
 {
 "status": "Out",
-"date": "2027-01-01T00:09Z",
-"athlete": {
-"id": "4873138",
-"uid": "s:40~l:46~a:4873138",
-"guid": "51ddca1a-e632-38f9-a875-b8858a2884de",
-"lastName": "Bailey",
-"fullName": "Ace Bailey",
-"displayName": "Ace Bailey",
-"shortName": "A. Bailey",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
-"alt": "Ace Bailey"
-},
-"jersey": "19",
-"position": {
-"name": "Guard",
-"displayName": "Guard",
-"abbreviation": "G"
-},
-"collegeAthlete": {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4873138?lang=en&region=us"
-},
-"status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
-}
-},
-"type": {
-"id": "4",
-"name": "INJURY_STATUS_OUT",
-"description": "out",
-"abbreviation": "O"
-},
-"details": {
-"fantasyStatus": {
-"description": "OUT",
-"abbreviation": "OUT",
-"displayDescription": "Out"
-},
-"type": "Hip",
-"location": "Torso",
-"detail": "Soreness",
-"side": "Right",
-"returnDate": "2027-01-02"
-}
-},
-{
-"status": "Out",
-"date": "2027-01-01T00:06Z",
-"athlete": {
-"id": "4397077",
-"uid": "s:40~l:46~a:4397077",
-"guid": "4cd92ac1-73ce-653d-c3b1-9c68e9c7a4d0",
-"lastName": "Hayes",
-"fullName": "Jaxson Hayes",
-"displayName": "Jaxson Hayes",
-"shortName": "J. Hayes",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
-"alt": "Jaxson Hayes"
-},
-"jersey": "11",
-"position": {
-"name": "Center",
-"displayName": "Center",
-"abbreviation": "C"
-},
-"collegeAthlete": {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4397077?lang=en&region=us"
-},
-"status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
-}
-},
-"type": {
-"id": "4",
-"name": "INJURY_STATUS_OUT",
-"description": "out",
-"abbreviation": "O"
-},
-"details": {
-"fantasyStatus": {
-"description": "OUT",
-"abbreviation": "OUT",
-"displayDescription": "Out"
-},
-"type": "Knee",
-"location": "Leg",
-"detail": "Tendinitis",
-"side": "Left",
-"returnDate": "2027-01-02"
-}
-},
-{
-"status": "Out",
 "date": "2027-01-01T00:02Z",
 "athlete": {
 "id": "3102530",
@@ -3588,9 +3603,9 @@
 },
 "details": {
 "fantasyStatus": {
-"description": "OUT",
-"abbreviation": "OUT",
-"displayDescription": "Out"
+"description": "GTD",
+"abbreviation": "GTD",
+"displayDescription": "GTD"
 },
 "type": "Foot",
 "location": "Leg",
@@ -4074,25 +4089,25 @@
 },
 "articles": [
 {
-"id": 50936036,
-"nowId": "1-50936036",
-"contentKey": "50936036-1-22-1",
-"dataSourceIdentifier": "1b8326c6e0fd1",
+"id": 50943376,
+"nowId": "1-50943376",
+"contentKey": "50943376-1-22-1",
+"dataSourceIdentifier": "0f3714a2213b2",
 "type": "Preview",
-"headline": "Milwaukee plays Philadelphia on 4-game home skid",
-"description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-"lastModified": "2027-01-01T07:04:44Z",
-"published": "2027-01-01T07:04:44Z",
+"headline": "Orlando faces Memphis in non-conference matchup",
+"description": "Memphis Grizzlies (22-13, sixth in the Western Conference) vs. Orlando Magic (18-16, sixth in the Eastern Conference)",
+"lastModified": "2027-01-02T07:04:32Z",
+"published": "2027-01-02T07:04:32Z",
 "images": [
 {
 "type": "stitcher",
 "name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.applewatch.awayhome.1"
 },
 {
 "type": "stitcher",
 "name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.homeaway.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.applewatch.homeaway.1"
 },
 {
 "type": "stitcher",
@@ -4100,7 +4115,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.awayhome.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.awayhome.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4108,7 +4123,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.homeaway.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.homeaway.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4116,7 +4131,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.awayhome.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.awayhome.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4124,7 +4139,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.homeaway.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.homeaway.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4132,7 +4147,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.awayhome.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.awayhome.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4140,7 +4155,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.homeaway.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.homeaway.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4148,7 +4163,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.awayhome.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.awayhome.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4156,7 +4171,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.homeaway.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.homeaway.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4164,7 +4179,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.awayhome.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.awayhome.5x2.2"
 },
 {
 "type": "stitcher",
@@ -4172,7 +4187,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.all.homeaway.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910253.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
@@ -4203,54 +4218,54 @@
 }
 },
 {
-"id": 4453,
+"id": 4309,
 "type": "team",
-"uid": "s:40~l:46~t:15",
-"guid": "f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f",
-"description": "Milwaukee Bucks",
+"uid": "s:40~l:46~t:19",
+"guid": "74c23102-8c27-c8e6-ec1b-8a8fd4d42554",
+"description": "Orlando Magic",
 "sportId": 46,
-"teamId": 15,
+"teamId": 19,
 "team": {
-"id": 15,
-"description": "Milwaukee Bucks",
-"abbreviation": "MIL",
-"shortDisplayName": "Bucks",
+"id": 19,
+"description": "Orlando Magic",
+"abbreviation": "ORL",
+"shortDisplayName": "Magic",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/mil/milwaukee-bucks"
+"href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/mil/milwaukee-bucks"
+"href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
 }
 }
 }
 }
 },
 {
-"id": 4323,
+"id": 4584,
 "type": "team",
-"uid": "s:40~l:46~t:20",
-"guid": "ca1685ed-b799-53e4-7924-e58ea6eb8f3a",
-"description": "Philadelphia 76ers",
+"uid": "s:40~l:46~t:29",
+"guid": "af5d4942-aeb5-2d07-2a8a-f70b54617e51",
+"description": "Memphis Grizzlies",
 "sportId": 46,
-"teamId": 20,
+"teamId": 29,
 "team": {
-"id": 20,
-"description": "Philadelphia 76ers",
-"abbreviation": "PHI",
-"shortDisplayName": "76ers",
+"id": 29,
+"description": "Memphis Grizzlies",
+"abbreviation": "MEM",
+"shortDisplayName": "Grizzlies",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
+"href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
+"href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
 }
 }
 }
@@ -4258,58 +4273,58 @@
 },
 {
 "type": "event",
-"uid": "s:40~l:46~e:401910238",
-"guid": "06a9c1b0-513a-3bfd-9a32-51b6c038400d",
-"description": "Philadelphia 76ers @ Milwaukee Bucks",
-"eventId": 401910238,
+"uid": "s:40~l:46~e:401910253",
+"guid": "2c9ec0d4-9f1d-3a01-81d2-aeb6123c78f9",
+"description": "Memphis Grizzlies @ Orlando Magic",
+"eventId": 401910253,
 "event": {
-"id": 401910238,
+"id": 401910253,
 "sport": "basketball",
 "league": "nba",
-"description": "Philadelphia 76ers @ Milwaukee Bucks"
+"description": "Memphis Grizzlies @ Orlando Magic"
 }
 }
 ],
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50936036"
+"href": "https://content.core.api.espn.com/v1/sports/news/50943376"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50936036"
+"href": "sportscenter://x-callback-url/showStory?uid=50943376"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50936036"
+"href": "http://m.espn.go.com/nba/story?storyId=50943376"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910238"
+"href": "http://www.espn.com/nba/preview?gameId=401910253"
 }
 },
 "premium": false
 },
 {
-"id": 50936035,
-"nowId": "1-50936035",
-"contentKey": "50936035-1-22-1",
-"dataSourceIdentifier": "e4f3d6cc0811b",
+"id": 50943356,
+"nowId": "1-50943356",
+"contentKey": "50943356-1-22-1",
+"dataSourceIdentifier": "dc157122f5dd9",
 "type": "Preview",
-"headline": "Miami takes on New Orleans on 5-game slide",
-"description": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
-"lastModified": "2027-01-01T07:04:43Z",
-"published": "2027-01-01T07:04:43Z",
+"headline": "Gilgeous-Alexander leads Oklahoma City against Utah after 40-point game",
+"description": "Utah Jazz (9-26, 12th in the Western Conference) vs. Oklahoma City Thunder (20-14, eighth in the Western Conference)",
+"lastModified": "2027-01-02T07:03:50Z",
+"published": "2027-01-02T07:03:50Z",
 "images": [
 {
 "type": "stitcher",
 "name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.applewatch.awayhome.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.applewatch.awayhome.1"
 },
 {
 "type": "stitcher",
 "name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.applewatch.homeaway.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.applewatch.homeaway.1"
 },
 {
 "type": "stitcher",
@@ -4317,7 +4332,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.awayhome.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.awayhome.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4325,7 +4340,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.homeaway.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.homeaway.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4333,7 +4348,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.awayhome.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.awayhome.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4341,7 +4356,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.homeaway.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.homeaway.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4349,7 +4364,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.awayhome.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.awayhome.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4357,7 +4372,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.homeaway.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.homeaway.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4365,7 +4380,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.awayhome.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.awayhome.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4373,7 +4388,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.homeaway.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.homeaway.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4381,7 +4396,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.awayhome.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.awayhome.5x2.2"
 },
 {
 "type": "stitcher",
@@ -4389,7 +4404,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.all.homeaway.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910247.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
@@ -4420,54 +4435,54 @@
 }
 },
 {
-"id": 114922,
+"id": 4695,
 "type": "team",
-"uid": "s:40~l:46~t:3",
-"guid": "9461f397-7882-94c0-c18c-e89bdc9e570e",
-"description": "New Orleans Pelicans",
+"uid": "s:40~l:46~t:25",
+"guid": "bd458c44-2d33-47eb-cebc-35d3d4ac595c",
+"description": "Oklahoma City Thunder",
 "sportId": 46,
-"teamId": 3,
+"teamId": 25,
 "team": {
-"id": 3,
-"description": "New Orleans Pelicans",
-"abbreviation": "NO",
-"shortDisplayName": "Pelicans",
+"id": 25,
+"description": "Oklahoma City Thunder",
+"abbreviation": "OKC",
+"shortDisplayName": "Thunder",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/no/new-orleans-pelicans"
+"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/no/new-orleans-pelicans"
+"href": "https://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder"
 }
 }
 }
 }
 },
 {
-"id": 4259,
+"id": 4564,
 "type": "team",
-"uid": "s:40~l:46~t:14",
-"guid": "81e3212c-30ef-9b1b-5edb-453b13ff265a",
-"description": "Miami Heat",
+"uid": "s:40~l:46~t:26",
+"guid": "77cea2fb-1388-b7c8-d171-2e72b3aecbfb",
+"description": "Utah Jazz",
 "sportId": 46,
-"teamId": 14,
+"teamId": 26,
 "team": {
-"id": 14,
-"description": "Miami Heat",
-"abbreviation": "MIA",
-"shortDisplayName": "Heat",
+"id": 26,
+"description": "Utah Jazz",
+"abbreviation": "UTAH",
+"shortDisplayName": "Jazz",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/mia/miami-heat"
+"href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/mia/miami-heat"
+"href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
 }
 }
 }
@@ -4475,58 +4490,58 @@
 },
 {
 "type": "event",
-"uid": "s:40~l:46~e:401910244",
-"guid": "69d5703c-c4c1-338c-ba3a-9d36dc691028",
-"description": "Miami Heat @ New Orleans Pelicans",
-"eventId": 401910244,
+"uid": "s:40~l:46~e:401910247",
+"guid": "ab949573-d18b-30c4-8f07-f477885f72ce",
+"description": "Utah Jazz @ Oklahoma City Thunder",
+"eventId": 401910247,
 "event": {
-"id": 401910244,
+"id": 401910247,
 "sport": "basketball",
 "league": "nba",
-"description": "Miami Heat @ New Orleans Pelicans"
+"description": "Utah Jazz @ Oklahoma City Thunder"
 }
 }
 ],
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50936035"
+"href": "https://content.core.api.espn.com/v1/sports/news/50943356"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50936035"
+"href": "sportscenter://x-callback-url/showStory?uid=50943356"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50936035"
+"href": "http://m.espn.go.com/nba/story?storyId=50943356"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910244"
+"href": "http://www.espn.com/nba/preview?gameId=401910247"
 }
 },
 "premium": false
 },
 {
-"id": 50936034,
-"nowId": "1-50936034",
-"contentKey": "50936034-1-22-1",
-"dataSourceIdentifier": "d251c73c254bc",
+"id": 50943355,
+"nowId": "1-50943355",
+"contentKey": "50943355-1-22-1",
+"dataSourceIdentifier": "f003fd88acb3e",
 "type": "Preview",
-"headline": "Los Angeles takes road win streak into matchup with Chicago",
-"description": "Los Angeles Lakers (26-8, second in the Western Conference) vs. Chicago Bulls (13-20, 12th in the Eastern Conference)",
-"lastModified": "2027-01-01T07:04:41Z",
-"published": "2027-01-01T07:04:41Z",
+"headline": "Boston puts road win streak on the line against Portland",
+"description": "Boston Celtics (26-8, first in the Eastern Conference) vs. Portland Trail Blazers (18-15, ninth in the Western Conference)",
+"lastModified": "2027-01-02T07:03:49Z",
+"published": "2027-01-02T07:03:49Z",
 "images": [
 {
 "type": "stitcher",
 "name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.applewatch.awayhome.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.applewatch.awayhome.1"
 },
 {
 "type": "stitcher",
 "name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.applewatch.homeaway.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.applewatch.homeaway.1"
 },
 {
 "type": "stitcher",
@@ -4534,7 +4549,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.awayhome.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.awayhome.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4542,7 +4557,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.homeaway.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.homeaway.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4550,7 +4565,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.awayhome.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.awayhome.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4558,7 +4573,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.homeaway.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.homeaway.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4566,7 +4581,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.awayhome.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.awayhome.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4574,7 +4589,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.homeaway.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.homeaway.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4582,7 +4597,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.awayhome.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.awayhome.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4590,7 +4605,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.homeaway.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.homeaway.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4598,7 +4613,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.awayhome.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.awayhome.5x2.2"
 },
 {
 "type": "stitcher",
@@ -4606,7 +4621,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.all.homeaway.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910250.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
@@ -4637,54 +4652,54 @@
 }
 },
 {
-"id": 4392,
+"id": 4659,
 "type": "team",
-"uid": "s:40~l:46~t:4",
-"guid": "e588ccf1-ba03-ea43-c34c-9a9c8d1895ca",
-"description": "Chicago Bulls",
+"uid": "s:40~l:46~t:22",
+"guid": "ed294c02-3c44-db14-9e06-1b4e8cff9558",
+"description": "Portland Trail Blazers",
 "sportId": 46,
-"teamId": 4,
+"teamId": 22,
 "team": {
-"id": 4,
-"description": "Chicago Bulls",
-"abbreviation": "CHI",
-"shortDisplayName": "Bulls",
+"id": 22,
+"description": "Portland Trail Blazers",
+"abbreviation": "POR",
+"shortDisplayName": "Trail Blazers",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
+"href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
+"href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers"
 }
 }
 }
 }
 },
 {
-"id": 4630,
+"id": 4245,
 "type": "team",
-"uid": "s:40~l:46~t:13",
-"guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
-"description": "Los Angeles Lakers",
+"uid": "s:40~l:46~t:2",
+"guid": "2ca761df-5f60-b2e9-22ed-e099c46d889b",
+"description": "Boston Celtics",
 "sportId": 46,
-"teamId": 13,
+"teamId": 2,
 "team": {
-"id": 13,
-"description": "Los Angeles Lakers",
-"abbreviation": "LAL",
-"shortDisplayName": "Lakers",
+"id": 2,
+"description": "Boston Celtics",
+"abbreviation": "BOS",
+"shortDisplayName": "Celtics",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+"href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+"href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics"
 }
 }
 }
@@ -4692,58 +4707,58 @@
 },
 {
 "type": "event",
-"uid": "s:40~l:46~e:401910246",
-"guid": "7d32738e-c89b-3845-97c2-8a42c1608b01",
-"description": "Los Angeles Lakers @ Chicago Bulls",
-"eventId": 401910246,
+"uid": "s:40~l:46~e:401910250",
+"guid": "b3f80fc4-bfee-3fc3-8123-2097e10b1166",
+"description": "Boston Celtics @ Portland Trail Blazers",
+"eventId": 401910250,
 "event": {
-"id": 401910246,
+"id": 401910250,
 "sport": "basketball",
 "league": "nba",
-"description": "Los Angeles Lakers @ Chicago Bulls"
+"description": "Boston Celtics @ Portland Trail Blazers"
 }
 }
 ],
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50936034"
+"href": "https://content.core.api.espn.com/v1/sports/news/50943355"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50936034"
+"href": "sportscenter://x-callback-url/showStory?uid=50943355"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50936034"
+"href": "http://m.espn.go.com/nba/story?storyId=50943355"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910246"
+"href": "http://www.espn.com/nba/preview?gameId=401910250"
 }
 },
 "premium": false
 },
 {
-"id": 50936033,
-"nowId": "1-50936033",
-"contentKey": "50936033-1-22-1",
-"dataSourceIdentifier": "fbb1d36d4b0a1",
+"id": 50943354,
+"nowId": "1-50943354",
+"contentKey": "50943354-1-22-1",
+"dataSourceIdentifier": "d3cdd8fc7fc43",
 "type": "Preview",
-"headline": "Pacers host the Timberwolves for cross-conference matchup",
-"description": "Minnesota Timberwolves (22-13, fifth in the Western Conference) vs. Indiana Pacers (15-19, ninth in the Eastern Conference)",
-"lastModified": "2027-01-01T07:04:40Z",
-"published": "2027-01-01T07:04:40Z",
+"headline": "Los Angeles faces Washington, looks to stop 5-game skid",
+"description": "Los Angeles Clippers (6-28, 14th in the Western Conference) vs. Washington Wizards (12-23, 14th in the Eastern Conference)",
+"lastModified": "2027-01-02T07:03:48Z",
+"published": "2027-01-02T07:03:48Z",
 "images": [
 {
 "type": "stitcher",
 "name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.applewatch.awayhome.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.applewatch.awayhome.1"
 },
 {
 "type": "stitcher",
 "name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.applewatch.homeaway.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.applewatch.homeaway.1"
 },
 {
 "type": "stitcher",
@@ -4751,7 +4766,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.awayhome.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.awayhome.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4759,7 +4774,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.homeaway.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.homeaway.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4767,7 +4782,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.awayhome.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.awayhome.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4775,7 +4790,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.homeaway.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.homeaway.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4783,7 +4798,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.awayhome.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.awayhome.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4791,7 +4806,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.homeaway.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.homeaway.5x2.1"
 },
 {
 "type": "stitcher",
@@ -4799,7 +4814,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.awayhome.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.awayhome.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4807,7 +4822,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.homeaway.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.homeaway.16x9.2"
 },
 {
 "type": "stitcher",
@@ -4815,7 +4830,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.awayhome.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.awayhome.5x2.2"
 },
 {
 "type": "stitcher",
@@ -4823,7 +4838,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.all.homeaway.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910255.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
@@ -4854,54 +4869,54 @@
 }
 },
 {
-"id": 4438,
+"id": 4339,
 "type": "team",
-"uid": "s:40~l:46~t:11",
-"guid": "547fc042-3e02-4795-9637-9ab84322b625",
-"description": "Indiana Pacers",
+"uid": "s:40~l:46~t:27",
+"guid": "64d73af6-b8ec-e213-87e8-a4eab3a692e7",
+"description": "Washington Wizards",
 "sportId": 46,
-"teamId": 11,
+"teamId": 27,
 "team": {
-"id": 11,
-"description": "Indiana Pacers",
-"abbreviation": "IND",
-"shortDisplayName": "Pacers",
+"id": 27,
+"description": "Washington Wizards",
+"abbreviation": "WSH",
+"shortDisplayName": "Wizards",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+"href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+"href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
 }
 }
 }
 }
 },
 {
-"id": 4533,
+"id": 154798,
 "type": "team",
-"uid": "s:40~l:46~t:16",
-"guid": "13f727cb-254d-b484-a337-93fcc0047add",
-"description": "Minnesota Timberwolves",
+"uid": "s:40~l:46~t:12",
+"guid": "083a58a6-b849-3501-e67b-059290d12295",
+"description": "LA Clippers",
 "sportId": 46,
-"teamId": 16,
+"teamId": 12,
 "team": {
-"id": 16,
-"description": "Minnesota Timberwolves",
-"abbreviation": "MIN",
-"shortDisplayName": "Timberwolves",
+"id": 12,
+"description": "LA Clippers",
+"abbreviation": "LAC",
+"shortDisplayName": "Clippers",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+"href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+"href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
 }
 }
 }
@@ -4909,58 +4924,58 @@
 },
 {
 "type": "event",
-"uid": "s:40~l:46~e:401910243",
-"guid": "a8ebde0b-9b6f-31ba-be47-4fc0de6b6cb8",
-"description": "Minnesota Timberwolves @ Indiana Pacers",
-"eventId": 401910243,
+"uid": "s:40~l:46~e:401910255",
+"guid": "27deeef7-adeb-3fed-8bc1-fc241c93ca1c",
+"description": "LA Clippers @ Washington Wizards",
+"eventId": 401910255,
 "event": {
-"id": 401910243,
+"id": 401910255,
 "sport": "basketball",
 "league": "nba",
-"description": "Minnesota Timberwolves @ Indiana Pacers"
+"description": "LA Clippers @ Washington Wizards"
 }
 }
 ],
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50936033"
+"href": "https://content.core.api.espn.com/v1/sports/news/50943354"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50936033"
+"href": "sportscenter://x-callback-url/showStory?uid=50943354"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50936033"
+"href": "http://m.espn.go.com/nba/story?storyId=50943354"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910243"
+"href": "http://www.espn.com/nba/preview?gameId=401910255"
 }
 },
 "premium": false
 },
 {
-"id": 50936032,
-"nowId": "1-50936032",
-"contentKey": "50936032-1-22-1",
-"dataSourceIdentifier": "3d7504a6fa1d7",
+"id": 50943353,
+"nowId": "1-50943353",
+"contentKey": "50943353-1-22-1",
+"dataSourceIdentifier": "aa3ca6b6f3715",
 "type": "Preview",
-"headline": "Charlotte hosts Cleveland after Mitchell's 42-point game",
-"description": "Cleveland Cavaliers (16-18, eighth in the Eastern Conference) vs. Charlotte Hornets (14-19, 10th in the Eastern Conference)",
-"lastModified": "2027-01-01T07:04:39Z",
-"published": "2027-01-01T07:04:39Z",
+"headline": "Dallas puts road win streak on the line against Atlanta",
+"description": "Dallas Mavericks (21-11, third in the Western Conference) vs. Atlanta Hawks (20-13, fourth in the Eastern Conference)",
+"lastModified": "2027-01-02T07:03:46Z",
+"published": "2027-01-02T07:03:46Z",
 "images": [
 {
 "type": "stitcher",
 "name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.applewatch.awayhome.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.applewatch.awayhome.1"
 },
 {
 "type": "stitcher",
 "name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.applewatch.homeaway.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.applewatch.homeaway.1"
 },
 {
 "type": "stitcher",
@@ -4968,7 +4983,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.awayhome.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.awayhome.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4976,7 +4991,7 @@
 "ratio": "16x9",
 "height": 173,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.homeaway.16x9.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.homeaway.16x9.1"
 },
 {
 "type": "stitcher",
@@ -4984,7 +4999,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.awayhome.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.awayhome.1x1.1"
 },
 {
 "type": "stitcher",
@@ -4992,7 +5007,7 @@
 "ratio": "1x1",
 "height": 308,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.homeaway.1x1.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.homeaway.1x1.1"
 },
 {
 "type": "stitcher",
@@ -5000,7 +5015,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.awayhome.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.awayhome.5x2.1"
 },
 {
 "type": "stitcher",
@@ -5008,7 +5023,7 @@
 "ratio": "5x2",
 "height": 124,
 "width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.homeaway.5x2.1"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.homeaway.5x2.1"
 },
 {
 "type": "stitcher",
@@ -5016,7 +5031,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.awayhome.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.awayhome.16x9.2"
 },
 {
 "type": "stitcher",
@@ -5024,7 +5039,7 @@
 "ratio": "16x9",
 "height": 353,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.homeaway.16x9.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.homeaway.16x9.2"
 },
 {
 "type": "stitcher",
@@ -5032,7 +5047,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.awayhome.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.awayhome.5x2.2"
 },
 {
 "type": "stitcher",
@@ -5040,7 +5055,7 @@
 "ratio": "5x2",
 "height": 251,
 "width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.all.homeaway.5x2.2"
+"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910245.png?templateId=espn.all.homeaway.5x2.2"
 }
 ],
 "categories": [
@@ -5071,54 +5086,54 @@
 }
 },
 {
-"id": 127884,
+"id": 4358,
 "type": "team",
-"uid": "s:40~l:46~t:30",
-"guid": "377633c2-0dd1-91a1-83c0-9ed2d0c00ea1",
-"description": "Charlotte Hornets",
+"uid": "s:40~l:46~t:1",
+"guid": "15096a54-f015-c987-5ec8-55afedf6272f",
+"description": "Atlanta Hawks",
 "sportId": 46,
-"teamId": 30,
+"teamId": 1,
 "team": {
-"id": 30,
-"description": "Charlotte Hornets",
-"abbreviation": "CHA",
-"shortDisplayName": "Hornets",
+"id": 1,
+"description": "Atlanta Hawks",
+"abbreviation": "ATL",
+"shortDisplayName": "Hawks",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets"
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets"
+"href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
 }
 }
 }
 }
 },
 {
-"id": 4408,
+"id": 4485,
 "type": "team",
-"uid": "s:40~l:46~t:5",
-"guid": "ec79ad1f-e6d2-7762-a2db-7fe97d35126b",
-"description": "Cleveland Cavaliers",
+"uid": "s:40~l:46~t:6",
+"guid": "f00d1f4e-4ce6-d581-466c-5b52531cf7ad",
+"description": "Dallas Mavericks",
 "sportId": 46,
-"teamId": 5,
+"teamId": 6,
 "team": {
-"id": 5,
-"description": "Cleveland Cavaliers",
-"abbreviation": "CLE",
-"shortDisplayName": "Cavaliers",
+"id": 6,
+"description": "Dallas Mavericks",
+"abbreviation": "DAL",
+"shortDisplayName": "Mavericks",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers"
+"href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers"
+"href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
 }
 }
 }
@@ -5126,141 +5141,77 @@
 },
 {
 "type": "event",
-"uid": "s:40~l:46~e:401910241",
-"guid": "bfbb50e3-2b4f-3c0e-881e-9cd3dd355085",
-"description": "Cleveland Cavaliers @ Charlotte Hornets",
-"eventId": 401910241,
+"uid": "s:40~l:46~e:401910245",
+"guid": "6201aa35-3f8a-3d73-8d05-5f6605584b7f",
+"description": "Dallas Mavericks @ Atlanta Hawks",
+"eventId": 401910245,
 "event": {
-"id": 401910241,
+"id": 401910245,
 "sport": "basketball",
 "league": "nba",
-"description": "Cleveland Cavaliers @ Charlotte Hornets"
+"description": "Dallas Mavericks @ Atlanta Hawks"
 }
 }
 ],
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50936032"
+"href": "https://content.core.api.espn.com/v1/sports/news/50943353"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50936032"
+"href": "sportscenter://x-callback-url/showStory?uid=50943353"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50936032"
+"href": "http://m.espn.go.com/nba/story?storyId=50943353"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910241"
+"href": "http://www.espn.com/nba/preview?gameId=401910245"
 }
 },
 "premium": false
 },
 {
-"id": 50936031,
-"nowId": "1-50936031",
-"contentKey": "50936031-1-22-1",
-"dataSourceIdentifier": "d206d35c8e9be",
-"type": "Preview",
-"headline": "Sacramento faces Phoenix, seeks to end 6-game skid",
-"description": "Sacramento Kings (4-28, 15th in the Western Conference) vs. Phoenix Suns (18-16, 10th in the Western Conference)",
-"lastModified": "2027-01-01T07:04:38Z",
-"published": "2027-01-01T07:04:38Z",
+"id": 50943205,
+"nowId": "1-50943205",
+"contentKey": "50943205-1-5-1",
+"dataSourceIdentifier": "cd35e9411c64e",
+"type": "HeadlineNews",
+"headline": "Rockets have fallen 'way below' standard, Durant says, as skid reaches four",
+"description": "After Houston dropped a 114-104 decision to depleted Dallas, Kevin Durant described the Rockets' next outing as their most important game of the season.",
+"lastModified": "2027-01-02T11:40:30Z",
+"published": "2027-01-02T11:40:30Z",
 "images": [
 {
-"type": "stitcher",
-"name": "espn.applewatch.awayhome.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.applewatch.awayhome.1"
+"dataSourceIdentifier": "e03c061202b11",
+"id": 50943192,
+"type": "header",
+"name": "Kevin Durant [600x600]",
+"credit": "Getty Images",
+"height": 600,
+"width": 600,
+"url": "https://a.espncdn.com/photo/2027/0102/r1766401_600x600_1-1.jpg"
 },
 {
-"type": "stitcher",
-"name": "espn.applewatch.homeaway.1",
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.applewatch.homeaway.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.16x9.1",
-"ratio": "16x9",
-"height": 173,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.awayhome.16x9.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.16x9.1",
-"ratio": "16x9",
-"height": 173,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.homeaway.16x9.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.1x1.1",
-"ratio": "1x1",
-"height": 308,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.awayhome.1x1.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.1x1.1",
-"ratio": "1x1",
-"height": 308,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.homeaway.1x1.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.5x2.1",
-"ratio": "5x2",
-"height": 124,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.awayhome.5x2.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.5x2.1",
-"ratio": "5x2",
-"height": 124,
-"width": 308,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.homeaway.5x2.1"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.16x9.2",
-"ratio": "16x9",
-"height": 353,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.awayhome.16x9.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.16x9.2",
-"ratio": "16x9",
-"height": 353,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.homeaway.16x9.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.awayhome.5x2.2",
-"ratio": "5x2",
-"height": 251,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.awayhome.5x2.2"
-},
-{
-"type": "stitcher",
-"name": "espn.all.homeaway.5x2.2",
-"ratio": "5x2",
-"height": 251,
-"width": 628,
-"url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910249.png?templateId=espn.all.homeaway.5x2.2"
+"type": "Media",
+"name": "Dallas Mavericks vs. Houston Rockets: Game Highlights",
+"caption": "Dallas Mavericks vs. Houston Rockets: Game Highlights",
+"height": 324,
+"width": 576,
+"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0102/68656987-ee49-4e00-bb02-72b78df60518/68656987-ee49-4e00-bb02-72b78df60518.jpg"
 }
 ],
 "categories": [
+{
+"id": 409224,
+"type": "topic",
+"guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+"description": "news",
+"sportId": 0,
+"topicId": 781
+},
 {
 "id": 9577,
 "type": "league",
@@ -5288,89 +5239,86 @@
 }
 },
 {
-"id": 4644,
+"id": 4517,
 "type": "team",
-"uid": "s:40~l:46~t:21",
-"guid": "c6eade89-5971-0e84-8ccb-cd91482b2b50",
-"description": "Phoenix Suns",
+"uid": "s:40~l:46~t:10",
+"guid": "78113ad4-1ac7-0c04-dada-388a6ff4e15e",
+"description": "Houston Rockets",
 "sportId": 46,
-"teamId": 21,
+"teamId": 10,
 "team": {
-"id": 21,
-"description": "Phoenix Suns",
-"abbreviation": "PHX",
-"shortDisplayName": "Suns",
+"id": 10,
+"description": "Houston Rockets",
+"abbreviation": "HOU",
+"shortDisplayName": "Rockets",
 "links": {
 "mobile": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/phx/phoenix-suns"
+"href": "https://www.espn.com/nba/team/_/name/hou/houston-rockets"
 }
 },
 "web": {
 "teams": {
-"href": "https://www.espn.com/nba/team/_/name/phx/phoenix-suns"
+"href": "https://www.espn.com/nba/team/_/name/hou/houston-rockets"
 }
 }
 }
 }
 },
 {
-"id": 4676,
-"type": "team",
-"uid": "s:40~l:46~t:23",
-"guid": "e266c4ea-9af3-1bd8-06fb-fd608fd30e26",
-"description": "Sacramento Kings",
+"id": 51682,
+"type": "athlete",
+"uid": "s:40~l:46~a:3202",
+"guid": "dc324fde-eee8-98e2-09ac-d31d8ad9909e",
+"description": "Kevin Durant",
 "sportId": 46,
-"teamId": 23,
-"team": {
-"id": 23,
-"description": "Sacramento Kings",
-"abbreviation": "SAC",
-"shortDisplayName": "Kings",
+"athleteId": 3202,
+"athlete": {
+"id": 3202,
+"description": "Kevin Durant",
 "links": {
 "mobile": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/3202/kevin-durant"
 }
 },
 "web": {
-"teams": {
-"href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+"athletes": {
+"href": "https://www.espn.com/nba/player/_/id/3202/kevin-durant"
 }
 }
 }
 }
 },
 {
-"type": "event",
-"uid": "s:40~l:46~e:401910249",
-"guid": "92c2e68a-9bd1-383c-a88c-e829cdebd7ed",
-"description": "Sacramento Kings @ Phoenix Suns",
-"eventId": 401910249,
-"event": {
-"id": 401910249,
-"sport": "basketball",
-"league": "nba",
-"description": "Sacramento Kings @ Phoenix Suns"
+"id": 701625,
+"type": "contributor",
+"guid": "59e56689-5313-381e-bc03-00fcae3aa714",
+"description": "Michael C. Wright",
+"slug": "michael-c.-wright",
+"contributor": {
+"id": 2126,
+"description": "Michael C. Wright"
 }
 }
 ],
+"byline": "Michael C. Wright",
 "links": {
 "api": {
 "self": {
-"href": "https://content.core.api.espn.com/v1/sports/news/50936031"
+"href": "https://content.core.api.espn.com/v1/sports/news/50943205"
 }
 },
 "app": {
 "sportscenter": {
-"href": "sportscenter://x-callback-url/showStory?uid=50936031"
+"href": "sportscenter://x-callback-url/showStory?uid=50943205"
 }
 },
 "mobile": {
-"href": "http://m.espn.go.com/nba/story?storyId=50936031"
+"href": "http://m.espn.go.com/nba/story?storyId=50943205"
 },
 "web": {
-"href": "http://www.espn.com/nba/preview?gameId=401910249"
+"href": "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4"
 }
 },
 "premium": false
@@ -25413,2468 +25361,6 @@
 ]
 }
 },
-"winprobability": [
-{
-"homeWinPercentage": 0.84,
-"tiePercentage": 0.0,
-"playId": "4019101364"
-},
-{
-"homeWinPercentage": 0.823,
-"tiePercentage": 0.0,
-"playId": "4019101368"
-},
-{
-"homeWinPercentage": 0.811,
-"tiePercentage": 0.0,
-"playId": "40191013610"
-},
-{
-"homeWinPercentage": 0.808,
-"tiePercentage": 0.0,
-"playId": "40191013611"
-},
-{
-"homeWinPercentage": 0.802,
-"tiePercentage": 0.0,
-"playId": "40191013612"
-},
-{
-"homeWinPercentage": 0.807,
-"tiePercentage": 0.0,
-"playId": "40191013613"
-},
-{
-"homeWinPercentage": 0.793,
-"tiePercentage": 0.0,
-"playId": "40191013614"
-},
-{
-"homeWinPercentage": 0.788,
-"tiePercentage": 0.0,
-"playId": "40191013615"
-},
-{
-"homeWinPercentage": 0.816,
-"tiePercentage": 0.0,
-"playId": "40191013616"
-},
-{
-"homeWinPercentage": 0.806,
-"tiePercentage": 0.0,
-"playId": "40191013617"
-},
-{
-"homeWinPercentage": 0.791,
-"tiePercentage": 0.0,
-"playId": "40191013619"
-},
-{
-"homeWinPercentage": 0.786,
-"tiePercentage": 0.0,
-"playId": "40191013620"
-},
-{
-"homeWinPercentage": 0.799,
-"tiePercentage": 0.0,
-"playId": "40191013621"
-},
-{
-"homeWinPercentage": 0.804,
-"tiePercentage": 0.0,
-"playId": "40191013622"
-},
-{
-"homeWinPercentage": 0.826,
-"tiePercentage": 0.0,
-"playId": "40191013623"
-},
-{
-"homeWinPercentage": 0.829,
-"tiePercentage": 0.0,
-"playId": "40191013625"
-},
-{
-"homeWinPercentage": 0.834,
-"tiePercentage": 0.0,
-"playId": "40191013626"
-},
-{
-"homeWinPercentage": 0.84,
-"tiePercentage": 0.0,
-"playId": "40191013627"
-},
-{
-"homeWinPercentage": 0.802,
-"tiePercentage": 0.0,
-"playId": "40191013632"
-},
-{
-"homeWinPercentage": 0.832,
-"tiePercentage": 0.0,
-"playId": "40191013633"
-},
-{
-"homeWinPercentage": 0.841,
-"tiePercentage": 0.0,
-"playId": "40191013634"
-},
-{
-"homeWinPercentage": 0.844,
-"tiePercentage": 0.0,
-"playId": "40191013635"
-},
-{
-"homeWinPercentage": 0.834,
-"tiePercentage": 0.0,
-"playId": "40191013637"
-},
-{
-"homeWinPercentage": 0.844,
-"tiePercentage": 0.0,
-"playId": "40191013638"
-},
-{
-"homeWinPercentage": 0.834,
-"tiePercentage": 0.0,
-"playId": "40191013639"
-},
-{
-"homeWinPercentage": 0.83,
-"tiePercentage": 0.0,
-"playId": "40191013640"
-},
-{
-"homeWinPercentage": 0.843,
-"tiePercentage": 0.0,
-"playId": "40191013645"
-},
-{
-"homeWinPercentage": 0.83,
-"tiePercentage": 0.0,
-"playId": "40191013647"
-},
-{
-"homeWinPercentage": 0.833,
-"tiePercentage": 0.0,
-"playId": "40191013648"
-},
-{
-"homeWinPercentage": 0.83,
-"tiePercentage": 0.0,
-"playId": "40191013649"
-},
-{
-"homeWinPercentage": 0.798,
-"tiePercentage": 0.0,
-"playId": "40191013650"
-},
-{
-"homeWinPercentage": 0.829,
-"tiePercentage": 0.0,
-"playId": "40191013652"
-},
-{
-"homeWinPercentage": 0.838,
-"tiePercentage": 0.0,
-"playId": "40191013654"
-},
-{
-"homeWinPercentage": 0.841,
-"tiePercentage": 0.0,
-"playId": "40191013655"
-},
-{
-"homeWinPercentage": 0.841,
-"tiePercentage": 0.0,
-"playId": "40191013656"
-},
-{
-"homeWinPercentage": 0.83,
-"tiePercentage": 0.0,
-"playId": "40191013658"
-},
-{
-"homeWinPercentage": 0.827,
-"tiePercentage": 0.0,
-"playId": "40191013659"
-},
-{
-"homeWinPercentage": 0.84,
-"tiePercentage": 0.0,
-"playId": "40191013660"
-},
-{
-"homeWinPercentage": 0.854,
-"tiePercentage": 0.0,
-"playId": "40191013662"
-},
-{
-"homeWinPercentage": 0.866,
-"tiePercentage": 0.0,
-"playId": "40191013663"
-},
-{
-"homeWinPercentage": 0.884,
-"tiePercentage": 0.0,
-"playId": "40191013665"
-},
-{
-"homeWinPercentage": 0.884,
-"tiePercentage": 0.0,
-"playId": "40191013667"
-},
-{
-"homeWinPercentage": 0.884,
-"tiePercentage": 0.0,
-"playId": "40191013669"
-},
-{
-"homeWinPercentage": 0.886,
-"tiePercentage": 0.0,
-"playId": "40191013670"
-},
-{
-"homeWinPercentage": 0.878,
-"tiePercentage": 0.0,
-"playId": "40191013671"
-},
-{
-"homeWinPercentage": 0.859,
-"tiePercentage": 0.0,
-"playId": "40191013672"
-},
-{
-"homeWinPercentage": 0.868,
-"tiePercentage": 0.0,
-"playId": "40191013674"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013675"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013680"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013681"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013682"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013683"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013686"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013687"
-},
-{
-"homeWinPercentage": 0.877,
-"tiePercentage": 0.0,
-"playId": "40191013688"
-},
-{
-"homeWinPercentage": 0.888,
-"tiePercentage": 0.0,
-"playId": "40191013689"
-},
-{
-"homeWinPercentage": 0.896,
-"tiePercentage": 0.0,
-"playId": "40191013691"
-},
-{
-"homeWinPercentage": 0.888,
-"tiePercentage": 0.0,
-"playId": "40191013692"
-},
-{
-"homeWinPercentage": 0.89,
-"tiePercentage": 0.0,
-"playId": "40191013693"
-},
-{
-"homeWinPercentage": 0.898,
-"tiePercentage": 0.0,
-"playId": "40191013694"
-},
-{
-"homeWinPercentage": 0.898,
-"tiePercentage": 0.0,
-"playId": "40191013695"
-},
-{
-"homeWinPercentage": 0.887,
-"tiePercentage": 0.0,
-"playId": "40191013697"
-},
-{
-"homeWinPercentage": 0.887,
-"tiePercentage": 0.0,
-"playId": "40191013698"
-},
-{
-"homeWinPercentage": 0.875,
-"tiePercentage": 0.0,
-"playId": "401910136101"
-},
-{
-"homeWinPercentage": 0.866,
-"tiePercentage": 0.0,
-"playId": "401910136103"
-},
-{
-"homeWinPercentage": 0.863,
-"tiePercentage": 0.0,
-"playId": "401910136104"
-},
-{
-"homeWinPercentage": 0.849,
-"tiePercentage": 0.0,
-"playId": "401910136105"
-},
-{
-"homeWinPercentage": 0.868,
-"tiePercentage": 0.0,
-"playId": "401910136107"
-},
-{
-"homeWinPercentage": 0.837,
-"tiePercentage": 0.0,
-"playId": "401910136109"
-},
-{
-"homeWinPercentage": 0.833,
-"tiePercentage": 0.0,
-"playId": "401910136110"
-},
-{
-"homeWinPercentage": 0.848,
-"tiePercentage": 0.0,
-"playId": "401910136111"
-},
-{
-"homeWinPercentage": 0.861,
-"tiePercentage": 0.0,
-"playId": "401910136113"
-},
-{
-"homeWinPercentage": 0.87,
-"tiePercentage": 0.0,
-"playId": "401910136114"
-},
-{
-"homeWinPercentage": 0.873,
-"tiePercentage": 0.0,
-"playId": "401910136115"
-},
-{
-"homeWinPercentage": 0.863,
-"tiePercentage": 0.0,
-"playId": "401910136116"
-},
-{
-"homeWinPercentage": 0.86,
-"tiePercentage": 0.0,
-"playId": "401910136117"
-},
-{
-"homeWinPercentage": 0.847,
-"tiePercentage": 0.0,
-"playId": "401910136118"
-},
-{
-"homeWinPercentage": 0.82,
-"tiePercentage": 0.0,
-"playId": "401910136119"
-},
-{
-"homeWinPercentage": 0.82,
-"tiePercentage": 0.0,
-"playId": "401910136122"
-},
-{
-"homeWinPercentage": 0.831,
-"tiePercentage": 0.0,
-"playId": "401910136123"
-},
-{
-"homeWinPercentage": 0.819,
-"tiePercentage": 0.0,
-"playId": "401910136124"
-},
-{
-"homeWinPercentage": 0.815,
-"tiePercentage": 0.0,
-"playId": "401910136125"
-},
-{
-"homeWinPercentage": 0.796,
-"tiePercentage": 0.0,
-"playId": "401910136126"
-},
-{
-"homeWinPercentage": 0.796,
-"tiePercentage": 0.0,
-"playId": "401910136128"
-},
-{
-"homeWinPercentage": 0.782,
-"tiePercentage": 0.0,
-"playId": "401910136129"
-},
-{
-"homeWinPercentage": 0.777,
-"tiePercentage": 0.0,
-"playId": "401910136130"
-},
-{
-"homeWinPercentage": 0.747,
-"tiePercentage": 0.0,
-"playId": "401910136131"
-},
-{
-"homeWinPercentage": 0.755,
-"tiePercentage": 0.0,
-"playId": "401910136134"
-},
-{
-"homeWinPercentage": 0.739,
-"tiePercentage": 0.0,
-"playId": "401910136136"
-},
-{
-"homeWinPercentage": 0.733,
-"tiePercentage": 0.0,
-"playId": "401910136137"
-},
-{
-"homeWinPercentage": 0.686,
-"tiePercentage": 0.0,
-"playId": "401910136138"
-},
-{
-"homeWinPercentage": 0.731,
-"tiePercentage": 0.0,
-"playId": "401910136140"
-},
-{
-"homeWinPercentage": 0.768,
-"tiePercentage": 0.0,
-"playId": "401910136141"
-},
-{
-"homeWinPercentage": 0.768,
-"tiePercentage": 0.0,
-"playId": "401910136144"
-},
-{
-"homeWinPercentage": 0.768,
-"tiePercentage": 0.0,
-"playId": "401910136146"
-},
-{
-"homeWinPercentage": 0.756,
-"tiePercentage": 0.0,
-"playId": "401910136147"
-},
-{
-"homeWinPercentage": 0.772,
-"tiePercentage": 0.0,
-"playId": "401910136149"
-},
-{
-"homeWinPercentage": 0.772,
-"tiePercentage": 0.0,
-"playId": "401910136151"
-},
-{
-"homeWinPercentage": 0.758,
-"tiePercentage": 0.0,
-"playId": "401910136152"
-},
-{
-"homeWinPercentage": 0.771,
-"tiePercentage": 0.0,
-"playId": "401910136153"
-},
-{
-"homeWinPercentage": 0.809,
-"tiePercentage": 0.0,
-"playId": "401910136154"
-},
-{
-"homeWinPercentage": 0.82,
-"tiePercentage": 0.0,
-"playId": "401910136155"
-},
-{
-"homeWinPercentage": 0.808,
-"tiePercentage": 0.0,
-"playId": "401910136156"
-},
-{
-"homeWinPercentage": 0.778,
-"tiePercentage": 0.0,
-"playId": "401910136157"
-},
-{
-"homeWinPercentage": 0.791,
-"tiePercentage": 0.0,
-"playId": "401910136159"
-},
-{
-"homeWinPercentage": 0.808,
-"tiePercentage": 0.0,
-"playId": "401910136160"
-},
-{
-"homeWinPercentage": 0.824,
-"tiePercentage": 0.0,
-"playId": "401910136161"
-},
-{
-"homeWinPercentage": 0.824,
-"tiePercentage": 0.0,
-"playId": "401910136162"
-},
-{
-"homeWinPercentage": 0.808,
-"tiePercentage": 0.0,
-"playId": "401910136163"
-},
-{
-"homeWinPercentage": 0.819,
-"tiePercentage": 0.0,
-"playId": "401910136165"
-},
-{
-"homeWinPercentage": 0.823,
-"tiePercentage": 0.0,
-"playId": "401910136166"
-},
-{
-"homeWinPercentage": 0.855,
-"tiePercentage": 0.0,
-"playId": "401910136169"
-},
-{
-"homeWinPercentage": 0.863,
-"tiePercentage": 0.0,
-"playId": "401910136171"
-},
-{
-"homeWinPercentage": 0.865,
-"tiePercentage": 0.0,
-"playId": "401910136172"
-},
-{
-"homeWinPercentage": 0.892,
-"tiePercentage": 0.0,
-"playId": "401910136174"
-},
-{
-"homeWinPercentage": 0.9,
-"tiePercentage": 0.0,
-"playId": "401910136176"
-},
-{
-"homeWinPercentage": 0.891,
-"tiePercentage": 0.0,
-"playId": "401910136177"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136178"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136182"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136183"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136184"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136190"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136191"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136192"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136193"
-},
-{
-"homeWinPercentage": 0.897,
-"tiePercentage": 0.0,
-"playId": "401910136194"
-},
-{
-"homeWinPercentage": 0.892,
-"tiePercentage": 0.0,
-"playId": "401910136196"
-},
-{
-"homeWinPercentage": 0.9,
-"tiePercentage": 0.0,
-"playId": "401910136197"
-},
-{
-"homeWinPercentage": 0.891,
-"tiePercentage": 0.0,
-"playId": "401910136198"
-},
-{
-"homeWinPercentage": 0.902,
-"tiePercentage": 0.0,
-"playId": "401910136204"
-},
-{
-"homeWinPercentage": 0.917,
-"tiePercentage": 0.0,
-"playId": "401910136205"
-},
-{
-"homeWinPercentage": 0.91,
-"tiePercentage": 0.0,
-"playId": "401910136207"
-},
-{
-"homeWinPercentage": 0.902,
-"tiePercentage": 0.0,
-"playId": "401910136208"
-},
-{
-"homeWinPercentage": 0.902,
-"tiePercentage": 0.0,
-"playId": "401910136209"
-},
-{
-"homeWinPercentage": 0.91,
-"tiePercentage": 0.0,
-"playId": "401910136210"
-},
-{
-"homeWinPercentage": 0.912,
-"tiePercentage": 0.0,
-"playId": "401910136211"
-},
-{
-"homeWinPercentage": 0.922,
-"tiePercentage": 0.0,
-"playId": "401910136213"
-},
-{
-"homeWinPercentage": 0.922,
-"tiePercentage": 0.0,
-"playId": "401910136214"
-},
-{
-"homeWinPercentage": 0.922,
-"tiePercentage": 0.0,
-"playId": "401910136217"
-},
-{
-"homeWinPercentage": 0.922,
-"tiePercentage": 0.0,
-"playId": "401910136219"
-},
-{
-"homeWinPercentage": 0.902,
-"tiePercentage": 0.0,
-"playId": "401910136220"
-},
-{
-"homeWinPercentage": 0.893,
-"tiePercentage": 0.0,
-"playId": "401910136222"
-},
-{
-"homeWinPercentage": 0.89,
-"tiePercentage": 0.0,
-"playId": "401910136223"
-},
-{
-"homeWinPercentage": 0.901,
-"tiePercentage": 0.0,
-"playId": "401910136224"
-},
-{
-"homeWinPercentage": 0.912,
-"tiePercentage": 0.0,
-"playId": "401910136225"
-},
-{
-"homeWinPercentage": 0.919,
-"tiePercentage": 0.0,
-"playId": "401910136227"
-},
-{
-"homeWinPercentage": 0.922,
-"tiePercentage": 0.0,
-"playId": "401910136228"
-},
-{
-"homeWinPercentage": 0.912,
-"tiePercentage": 0.0,
-"playId": "401910136229"
-},
-{
-"homeWinPercentage": 0.895,
-"tiePercentage": 0.0,
-"playId": "401910136231"
-},
-{
-"homeWinPercentage": 0.892,
-"tiePercentage": 0.0,
-"playId": "401910136233"
-},
-{
-"homeWinPercentage": 0.901,
-"tiePercentage": 0.0,
-"playId": "401910136234"
-},
-{
-"homeWinPercentage": 0.921,
-"tiePercentage": 0.0,
-"playId": "401910136235"
-},
-{
-"homeWinPercentage": 0.93,
-"tiePercentage": 0.0,
-"playId": "401910136236"
-},
-{
-"homeWinPercentage": 0.93,
-"tiePercentage": 0.0,
-"playId": "401910136237"
-},
-{
-"homeWinPercentage": 0.923,
-"tiePercentage": 0.0,
-"playId": "401910136239"
-},
-{
-"homeWinPercentage": 0.92,
-"tiePercentage": 0.0,
-"playId": "401910136240"
-},
-{
-"homeWinPercentage": 0.905,
-"tiePercentage": 0.0,
-"playId": "401910136241"
-},
-{
-"homeWinPercentage": 0.903,
-"tiePercentage": 0.0,
-"playId": "401910136243"
-},
-{
-"homeWinPercentage": 0.912,
-"tiePercentage": 0.0,
-"playId": "401910136244"
-},
-{
-"homeWinPercentage": 0.929,
-"tiePercentage": 0.0,
-"playId": "401910136245"
-},
-{
-"homeWinPercentage": 0.936,
-"tiePercentage": 0.0,
-"playId": "401910136247"
-},
-{
-"homeWinPercentage": 0.938,
-"tiePercentage": 0.0,
-"playId": "401910136248"
-},
-{
-"homeWinPercentage": 0.948,
-"tiePercentage": 0.0,
-"playId": "401910136249"
-},
-{
-"homeWinPercentage": 0.943,
-"tiePercentage": 0.0,
-"playId": "401910136251"
-},
-{
-"homeWinPercentage": 0.938,
-"tiePercentage": 0.0,
-"playId": "401910136252"
-},
-{
-"homeWinPercentage": 0.938,
-"tiePercentage": 0.0,
-"playId": "401910136254"
-},
-{
-"homeWinPercentage": 0.929,
-"tiePercentage": 0.0,
-"playId": "401910136255"
-},
-{
-"homeWinPercentage": 0.929,
-"tiePercentage": 0.0,
-"playId": "401910136256"
-},
-{
-"homeWinPercentage": 0.938,
-"tiePercentage": 0.0,
-"playId": "401910136257"
-},
-{
-"homeWinPercentage": 0.938,
-"tiePercentage": 0.0,
-"playId": "401910136259"
-},
-{
-"homeWinPercentage": 0.951,
-"tiePercentage": 0.0,
-"playId": "401910136260"
-},
-{
-"homeWinPercentage": 0.938,
-"tiePercentage": 0.0,
-"playId": "401910136263"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136265"
-},
-{
-"homeWinPercentage": 0.942,
-"tiePercentage": 0.0,
-"playId": "401910136267"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136269"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136273"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136274"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136275"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136279"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136280"
-},
-{
-"homeWinPercentage": 0.939,
-"tiePercentage": 0.0,
-"playId": "401910136281"
-},
-{
-"homeWinPercentage": 0.946,
-"tiePercentage": 0.0,
-"playId": "401910136282"
-},
-{
-"homeWinPercentage": 0.94,
-"tiePercentage": 0.0,
-"playId": "401910136283"
-},
-{
-"homeWinPercentage": 0.946,
-"tiePercentage": 0.0,
-"playId": "401910136284"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136285"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136286"
-},
-{
-"homeWinPercentage": 0.946,
-"tiePercentage": 0.0,
-"playId": "401910136287"
-},
-{
-"homeWinPercentage": 0.94,
-"tiePercentage": 0.0,
-"playId": "401910136289"
-},
-{
-"homeWinPercentage": 0.946,
-"tiePercentage": 0.0,
-"playId": "401910136290"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136291"
-},
-{
-"homeWinPercentage": 0.957,
-"tiePercentage": 0.0,
-"playId": "401910136292"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136293"
-},
-{
-"homeWinPercentage": 0.957,
-"tiePercentage": 0.0,
-"playId": "401910136294"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136295"
-},
-{
-"homeWinPercentage": 0.946,
-"tiePercentage": 0.0,
-"playId": "401910136296"
-},
-{
-"homeWinPercentage": 0.955,
-"tiePercentage": 0.0,
-"playId": "401910136297"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136299"
-},
-{
-"homeWinPercentage": 0.959,
-"tiePercentage": 0.0,
-"playId": "401910136300"
-},
-{
-"homeWinPercentage": 0.959,
-"tiePercentage": 0.0,
-"playId": "401910136302"
-},
-{
-"homeWinPercentage": 0.967,
-"tiePercentage": 0.0,
-"playId": "401910136303"
-},
-{
-"homeWinPercentage": 0.968,
-"tiePercentage": 0.0,
-"playId": "401910136305"
-},
-{
-"homeWinPercentage": 0.964,
-"tiePercentage": 0.0,
-"playId": "401910136306"
-},
-{
-"homeWinPercentage": 0.959,
-"tiePercentage": 0.0,
-"playId": "401910136307"
-},
-{
-"homeWinPercentage": 0.948,
-"tiePercentage": 0.0,
-"playId": "401910136309"
-},
-{
-"homeWinPercentage": 0.959,
-"tiePercentage": 0.0,
-"playId": "401910136311"
-},
-{
-"homeWinPercentage": 0.959,
-"tiePercentage": 0.0,
-"playId": "401910136312"
-},
-{
-"homeWinPercentage": 0.952,
-"tiePercentage": 0.0,
-"playId": "401910136317"
-},
-{
-"homeWinPercentage": 0.959,
-"tiePercentage": 0.0,
-"playId": "401910136319"
-},
-{
-"homeWinPercentage": 0.969,
-"tiePercentage": 0.0,
-"playId": "401910136320"
-},
-{
-"homeWinPercentage": 0.979,
-"tiePercentage": 0.0,
-"playId": "401910136321"
-},
-{
-"homeWinPercentage": 0.974,
-"tiePercentage": 0.0,
-"playId": "401910136323"
-},
-{
-"homeWinPercentage": 0.97,
-"tiePercentage": 0.0,
-"playId": "401910136324"
-},
-{
-"homeWinPercentage": 0.978,
-"tiePercentage": 0.0,
-"playId": "401910136326"
-},
-{
-"homeWinPercentage": 0.972,
-"tiePercentage": 0.0,
-"playId": "401910136328"
-},
-{
-"homeWinPercentage": 0.975,
-"tiePercentage": 0.0,
-"playId": "401910136330"
-},
-{
-"homeWinPercentage": 0.978,
-"tiePercentage": 0.0,
-"playId": "401910136331"
-},
-{
-"homeWinPercentage": 0.978,
-"tiePercentage": 0.0,
-"playId": "401910136332"
-},
-{
-"homeWinPercentage": 0.984,
-"tiePercentage": 0.0,
-"playId": "401910136333"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136335"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136337"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136339"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136340"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136341"
-},
-{
-"homeWinPercentage": 0.994,
-"tiePercentage": 0.0,
-"playId": "401910136343"
-},
-{
-"homeWinPercentage": 0.994,
-"tiePercentage": 0.0,
-"playId": "401910136345"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136346"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136348"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136351"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136352"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136353"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136354"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136355"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136356"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136357"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136359"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136360"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136361"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136362"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136363"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136368"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136369"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136371"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136372"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136374"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136375"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136376"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136377"
-},
-{
-"homeWinPercentage": 0.994,
-"tiePercentage": 0.0,
-"playId": "401910136378"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136379"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136381"
-},
-{
-"homeWinPercentage": 0.994,
-"tiePercentage": 0.0,
-"playId": "401910136382"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136383"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136384"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136385"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136386"
-},
-{
-"homeWinPercentage": 0.991,
-"tiePercentage": 0.0,
-"playId": "401910136388"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136389"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136390"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136391"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136392"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136393"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136396"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136398"
-},
-{
-"homeWinPercentage": 0.989,
-"tiePercentage": 0.0,
-"playId": "401910136399"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136403"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136406"
-},
-{
-"homeWinPercentage": 0.987,
-"tiePercentage": 0.0,
-"playId": "401910136407"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136411"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136412"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136413"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136415"
-},
-{
-"homeWinPercentage": 0.993,
-"tiePercentage": 0.0,
-"playId": "401910136417"
-},
-{
-"homeWinPercentage": 0.99,
-"tiePercentage": 0.0,
-"playId": "401910136419"
-},
-{
-"homeWinPercentage": 0.989,
-"tiePercentage": 0.0,
-"playId": "401910136421"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136422"
-},
-{
-"homeWinPercentage": 0.984,
-"tiePercentage": 0.0,
-"playId": "401910136423"
-},
-{
-"homeWinPercentage": 0.986,
-"tiePercentage": 0.0,
-"playId": "401910136425"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136426"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136427"
-},
-{
-"homeWinPercentage": 0.986,
-"tiePercentage": 0.0,
-"playId": "401910136428"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136429"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136430"
-},
-{
-"homeWinPercentage": 0.988,
-"tiePercentage": 0.0,
-"playId": "401910136432"
-},
-{
-"homeWinPercentage": 0.992,
-"tiePercentage": 0.0,
-"playId": "401910136434"
-},
-{
-"homeWinPercentage": 0.994,
-"tiePercentage": 0.0,
-"playId": "401910136436"
-},
-{
-"homeWinPercentage": 0.996,
-"tiePercentage": 0.0,
-"playId": "401910136438"
-},
-{
-"homeWinPercentage": 0.996,
-"tiePercentage": 0.0,
-"playId": "401910136440"
-},
-{
-"homeWinPercentage": 0.996,
-"tiePercentage": 0.0,
-"playId": "401910136443"
-},
-{
-"homeWinPercentage": 0.997,
-"tiePercentage": 0.0,
-"playId": "401910136444"
-},
-{
-"homeWinPercentage": 0.997,
-"tiePercentage": 0.0,
-"playId": "401910136445"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136446"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136448"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136449"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136450"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136451"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136452"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136455"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136456"
-},
-{
-"homeWinPercentage": 0.997,
-"tiePercentage": 0.0,
-"playId": "401910136458"
-},
-{
-"homeWinPercentage": 0.997,
-"tiePercentage": 0.0,
-"playId": "401910136460"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136461"
-},
-{
-"homeWinPercentage": 0.998,
-"tiePercentage": 0.0,
-"playId": "401910136462"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136463"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136465"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136466"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136467"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136469"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136470"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136471"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136472"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136473"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136475"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136477"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136481"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136482"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136483"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136484"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136485"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136486"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136488"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136490"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136492"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136496"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136497"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136498"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136499"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136500"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136502"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136503"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136504"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136506"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136507"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136509"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136510"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136512"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136514"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136516"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136517"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136518"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136519"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136520"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136521"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136522"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136523"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136524"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136526"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136527"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136528"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136530"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136531"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136532"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136534"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136536"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136537"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136538"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136540"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136542"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136543"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136544"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136546"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136547"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136548"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136550"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136551"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136552"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136554"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136556"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136557"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136558"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136560"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136562"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136563"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136564"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136565"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136566"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136567"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136571"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136572"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136573"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136577"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136578"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136579"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136581"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136582"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136583"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136585"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136587"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136588"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136589"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136591"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136592"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136593"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136594"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136596"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136598"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136600"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136601"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136602"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136603"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136605"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136606"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136607"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136608"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136611"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136613"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136615"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136618"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136619"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136620"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136621"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136623"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136624"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136625"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136627"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136628"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136629"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136632"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136633"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136635"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136637"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136638"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136639"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136640"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136642"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136644"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136645"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136646"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136648"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136649"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136650"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136651"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136652"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136653"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136656"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136657"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136659"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136660"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136661"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136662"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136663"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136665"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136666"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136669"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136671"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136674"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136676"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136677"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136678"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136679"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136680"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136683"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136684"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136685"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136686"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136687"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136690"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136691"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136692"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136693"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136694"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136696"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136697"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136698"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136699"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136700"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136701"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136703"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136705"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136706"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136708"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136711"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136712"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136713"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136715"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136716"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136717"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136718"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136719"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136721"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136722"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136723"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136725"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136726"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136727"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136728"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136729"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136730"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136732"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136733"
-},
-{
-"homeWinPercentage": 0.999,
-"tiePercentage": 0.0,
-"playId": "401910136735"
-},
-{
-"homeWinPercentage": 1.0,
-"tiePercentage": 0.0,
-"playId": "401910136737"
-},
-{
-"homeWinPercentage": 1.0,
-"tiePercentage": 0.0,
-"playId": "401910136738"
-}
-],
 "article": {
 "id": 50823398,
 "nowId": "1-50823398",
@@ -30514,6 +28000,2468 @@
 }
 ],
 "wallclockAvailable": true,
+"winprobability": [
+{
+"homeWinPercentage": 0.84,
+"tiePercentage": 0.0,
+"playId": "4019101364"
+},
+{
+"homeWinPercentage": 0.823,
+"tiePercentage": 0.0,
+"playId": "4019101368"
+},
+{
+"homeWinPercentage": 0.811,
+"tiePercentage": 0.0,
+"playId": "40191013610"
+},
+{
+"homeWinPercentage": 0.808,
+"tiePercentage": 0.0,
+"playId": "40191013611"
+},
+{
+"homeWinPercentage": 0.802,
+"tiePercentage": 0.0,
+"playId": "40191013612"
+},
+{
+"homeWinPercentage": 0.807,
+"tiePercentage": 0.0,
+"playId": "40191013613"
+},
+{
+"homeWinPercentage": 0.793,
+"tiePercentage": 0.0,
+"playId": "40191013614"
+},
+{
+"homeWinPercentage": 0.788,
+"tiePercentage": 0.0,
+"playId": "40191013615"
+},
+{
+"homeWinPercentage": 0.816,
+"tiePercentage": 0.0,
+"playId": "40191013616"
+},
+{
+"homeWinPercentage": 0.806,
+"tiePercentage": 0.0,
+"playId": "40191013617"
+},
+{
+"homeWinPercentage": 0.791,
+"tiePercentage": 0.0,
+"playId": "40191013619"
+},
+{
+"homeWinPercentage": 0.786,
+"tiePercentage": 0.0,
+"playId": "40191013620"
+},
+{
+"homeWinPercentage": 0.799,
+"tiePercentage": 0.0,
+"playId": "40191013621"
+},
+{
+"homeWinPercentage": 0.804,
+"tiePercentage": 0.0,
+"playId": "40191013622"
+},
+{
+"homeWinPercentage": 0.826,
+"tiePercentage": 0.0,
+"playId": "40191013623"
+},
+{
+"homeWinPercentage": 0.829,
+"tiePercentage": 0.0,
+"playId": "40191013625"
+},
+{
+"homeWinPercentage": 0.834,
+"tiePercentage": 0.0,
+"playId": "40191013626"
+},
+{
+"homeWinPercentage": 0.84,
+"tiePercentage": 0.0,
+"playId": "40191013627"
+},
+{
+"homeWinPercentage": 0.802,
+"tiePercentage": 0.0,
+"playId": "40191013632"
+},
+{
+"homeWinPercentage": 0.832,
+"tiePercentage": 0.0,
+"playId": "40191013633"
+},
+{
+"homeWinPercentage": 0.841,
+"tiePercentage": 0.0,
+"playId": "40191013634"
+},
+{
+"homeWinPercentage": 0.844,
+"tiePercentage": 0.0,
+"playId": "40191013635"
+},
+{
+"homeWinPercentage": 0.834,
+"tiePercentage": 0.0,
+"playId": "40191013637"
+},
+{
+"homeWinPercentage": 0.844,
+"tiePercentage": 0.0,
+"playId": "40191013638"
+},
+{
+"homeWinPercentage": 0.834,
+"tiePercentage": 0.0,
+"playId": "40191013639"
+},
+{
+"homeWinPercentage": 0.83,
+"tiePercentage": 0.0,
+"playId": "40191013640"
+},
+{
+"homeWinPercentage": 0.843,
+"tiePercentage": 0.0,
+"playId": "40191013645"
+},
+{
+"homeWinPercentage": 0.83,
+"tiePercentage": 0.0,
+"playId": "40191013647"
+},
+{
+"homeWinPercentage": 0.833,
+"tiePercentage": 0.0,
+"playId": "40191013648"
+},
+{
+"homeWinPercentage": 0.83,
+"tiePercentage": 0.0,
+"playId": "40191013649"
+},
+{
+"homeWinPercentage": 0.798,
+"tiePercentage": 0.0,
+"playId": "40191013650"
+},
+{
+"homeWinPercentage": 0.829,
+"tiePercentage": 0.0,
+"playId": "40191013652"
+},
+{
+"homeWinPercentage": 0.838,
+"tiePercentage": 0.0,
+"playId": "40191013654"
+},
+{
+"homeWinPercentage": 0.841,
+"tiePercentage": 0.0,
+"playId": "40191013655"
+},
+{
+"homeWinPercentage": 0.841,
+"tiePercentage": 0.0,
+"playId": "40191013656"
+},
+{
+"homeWinPercentage": 0.83,
+"tiePercentage": 0.0,
+"playId": "40191013658"
+},
+{
+"homeWinPercentage": 0.827,
+"tiePercentage": 0.0,
+"playId": "40191013659"
+},
+{
+"homeWinPercentage": 0.84,
+"tiePercentage": 0.0,
+"playId": "40191013660"
+},
+{
+"homeWinPercentage": 0.854,
+"tiePercentage": 0.0,
+"playId": "40191013662"
+},
+{
+"homeWinPercentage": 0.866,
+"tiePercentage": 0.0,
+"playId": "40191013663"
+},
+{
+"homeWinPercentage": 0.884,
+"tiePercentage": 0.0,
+"playId": "40191013665"
+},
+{
+"homeWinPercentage": 0.884,
+"tiePercentage": 0.0,
+"playId": "40191013667"
+},
+{
+"homeWinPercentage": 0.884,
+"tiePercentage": 0.0,
+"playId": "40191013669"
+},
+{
+"homeWinPercentage": 0.886,
+"tiePercentage": 0.0,
+"playId": "40191013670"
+},
+{
+"homeWinPercentage": 0.878,
+"tiePercentage": 0.0,
+"playId": "40191013671"
+},
+{
+"homeWinPercentage": 0.859,
+"tiePercentage": 0.0,
+"playId": "40191013672"
+},
+{
+"homeWinPercentage": 0.868,
+"tiePercentage": 0.0,
+"playId": "40191013674"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013675"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013680"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013681"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013682"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013683"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013686"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013687"
+},
+{
+"homeWinPercentage": 0.877,
+"tiePercentage": 0.0,
+"playId": "40191013688"
+},
+{
+"homeWinPercentage": 0.888,
+"tiePercentage": 0.0,
+"playId": "40191013689"
+},
+{
+"homeWinPercentage": 0.896,
+"tiePercentage": 0.0,
+"playId": "40191013691"
+},
+{
+"homeWinPercentage": 0.888,
+"tiePercentage": 0.0,
+"playId": "40191013692"
+},
+{
+"homeWinPercentage": 0.89,
+"tiePercentage": 0.0,
+"playId": "40191013693"
+},
+{
+"homeWinPercentage": 0.898,
+"tiePercentage": 0.0,
+"playId": "40191013694"
+},
+{
+"homeWinPercentage": 0.898,
+"tiePercentage": 0.0,
+"playId": "40191013695"
+},
+{
+"homeWinPercentage": 0.887,
+"tiePercentage": 0.0,
+"playId": "40191013697"
+},
+{
+"homeWinPercentage": 0.887,
+"tiePercentage": 0.0,
+"playId": "40191013698"
+},
+{
+"homeWinPercentage": 0.875,
+"tiePercentage": 0.0,
+"playId": "401910136101"
+},
+{
+"homeWinPercentage": 0.866,
+"tiePercentage": 0.0,
+"playId": "401910136103"
+},
+{
+"homeWinPercentage": 0.863,
+"tiePercentage": 0.0,
+"playId": "401910136104"
+},
+{
+"homeWinPercentage": 0.849,
+"tiePercentage": 0.0,
+"playId": "401910136105"
+},
+{
+"homeWinPercentage": 0.868,
+"tiePercentage": 0.0,
+"playId": "401910136107"
+},
+{
+"homeWinPercentage": 0.837,
+"tiePercentage": 0.0,
+"playId": "401910136109"
+},
+{
+"homeWinPercentage": 0.833,
+"tiePercentage": 0.0,
+"playId": "401910136110"
+},
+{
+"homeWinPercentage": 0.848,
+"tiePercentage": 0.0,
+"playId": "401910136111"
+},
+{
+"homeWinPercentage": 0.861,
+"tiePercentage": 0.0,
+"playId": "401910136113"
+},
+{
+"homeWinPercentage": 0.87,
+"tiePercentage": 0.0,
+"playId": "401910136114"
+},
+{
+"homeWinPercentage": 0.873,
+"tiePercentage": 0.0,
+"playId": "401910136115"
+},
+{
+"homeWinPercentage": 0.863,
+"tiePercentage": 0.0,
+"playId": "401910136116"
+},
+{
+"homeWinPercentage": 0.86,
+"tiePercentage": 0.0,
+"playId": "401910136117"
+},
+{
+"homeWinPercentage": 0.847,
+"tiePercentage": 0.0,
+"playId": "401910136118"
+},
+{
+"homeWinPercentage": 0.82,
+"tiePercentage": 0.0,
+"playId": "401910136119"
+},
+{
+"homeWinPercentage": 0.82,
+"tiePercentage": 0.0,
+"playId": "401910136122"
+},
+{
+"homeWinPercentage": 0.831,
+"tiePercentage": 0.0,
+"playId": "401910136123"
+},
+{
+"homeWinPercentage": 0.819,
+"tiePercentage": 0.0,
+"playId": "401910136124"
+},
+{
+"homeWinPercentage": 0.815,
+"tiePercentage": 0.0,
+"playId": "401910136125"
+},
+{
+"homeWinPercentage": 0.796,
+"tiePercentage": 0.0,
+"playId": "401910136126"
+},
+{
+"homeWinPercentage": 0.796,
+"tiePercentage": 0.0,
+"playId": "401910136128"
+},
+{
+"homeWinPercentage": 0.782,
+"tiePercentage": 0.0,
+"playId": "401910136129"
+},
+{
+"homeWinPercentage": 0.777,
+"tiePercentage": 0.0,
+"playId": "401910136130"
+},
+{
+"homeWinPercentage": 0.747,
+"tiePercentage": 0.0,
+"playId": "401910136131"
+},
+{
+"homeWinPercentage": 0.755,
+"tiePercentage": 0.0,
+"playId": "401910136134"
+},
+{
+"homeWinPercentage": 0.739,
+"tiePercentage": 0.0,
+"playId": "401910136136"
+},
+{
+"homeWinPercentage": 0.733,
+"tiePercentage": 0.0,
+"playId": "401910136137"
+},
+{
+"homeWinPercentage": 0.686,
+"tiePercentage": 0.0,
+"playId": "401910136138"
+},
+{
+"homeWinPercentage": 0.731,
+"tiePercentage": 0.0,
+"playId": "401910136140"
+},
+{
+"homeWinPercentage": 0.768,
+"tiePercentage": 0.0,
+"playId": "401910136141"
+},
+{
+"homeWinPercentage": 0.768,
+"tiePercentage": 0.0,
+"playId": "401910136144"
+},
+{
+"homeWinPercentage": 0.768,
+"tiePercentage": 0.0,
+"playId": "401910136146"
+},
+{
+"homeWinPercentage": 0.756,
+"tiePercentage": 0.0,
+"playId": "401910136147"
+},
+{
+"homeWinPercentage": 0.772,
+"tiePercentage": 0.0,
+"playId": "401910136149"
+},
+{
+"homeWinPercentage": 0.772,
+"tiePercentage": 0.0,
+"playId": "401910136151"
+},
+{
+"homeWinPercentage": 0.758,
+"tiePercentage": 0.0,
+"playId": "401910136152"
+},
+{
+"homeWinPercentage": 0.771,
+"tiePercentage": 0.0,
+"playId": "401910136153"
+},
+{
+"homeWinPercentage": 0.809,
+"tiePercentage": 0.0,
+"playId": "401910136154"
+},
+{
+"homeWinPercentage": 0.82,
+"tiePercentage": 0.0,
+"playId": "401910136155"
+},
+{
+"homeWinPercentage": 0.808,
+"tiePercentage": 0.0,
+"playId": "401910136156"
+},
+{
+"homeWinPercentage": 0.778,
+"tiePercentage": 0.0,
+"playId": "401910136157"
+},
+{
+"homeWinPercentage": 0.791,
+"tiePercentage": 0.0,
+"playId": "401910136159"
+},
+{
+"homeWinPercentage": 0.808,
+"tiePercentage": 0.0,
+"playId": "401910136160"
+},
+{
+"homeWinPercentage": 0.824,
+"tiePercentage": 0.0,
+"playId": "401910136161"
+},
+{
+"homeWinPercentage": 0.824,
+"tiePercentage": 0.0,
+"playId": "401910136162"
+},
+{
+"homeWinPercentage": 0.808,
+"tiePercentage": 0.0,
+"playId": "401910136163"
+},
+{
+"homeWinPercentage": 0.819,
+"tiePercentage": 0.0,
+"playId": "401910136165"
+},
+{
+"homeWinPercentage": 0.823,
+"tiePercentage": 0.0,
+"playId": "401910136166"
+},
+{
+"homeWinPercentage": 0.855,
+"tiePercentage": 0.0,
+"playId": "401910136169"
+},
+{
+"homeWinPercentage": 0.863,
+"tiePercentage": 0.0,
+"playId": "401910136171"
+},
+{
+"homeWinPercentage": 0.865,
+"tiePercentage": 0.0,
+"playId": "401910136172"
+},
+{
+"homeWinPercentage": 0.892,
+"tiePercentage": 0.0,
+"playId": "401910136174"
+},
+{
+"homeWinPercentage": 0.9,
+"tiePercentage": 0.0,
+"playId": "401910136176"
+},
+{
+"homeWinPercentage": 0.891,
+"tiePercentage": 0.0,
+"playId": "401910136177"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136178"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136182"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136183"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136184"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136190"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136191"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136192"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136193"
+},
+{
+"homeWinPercentage": 0.897,
+"tiePercentage": 0.0,
+"playId": "401910136194"
+},
+{
+"homeWinPercentage": 0.892,
+"tiePercentage": 0.0,
+"playId": "401910136196"
+},
+{
+"homeWinPercentage": 0.9,
+"tiePercentage": 0.0,
+"playId": "401910136197"
+},
+{
+"homeWinPercentage": 0.891,
+"tiePercentage": 0.0,
+"playId": "401910136198"
+},
+{
+"homeWinPercentage": 0.902,
+"tiePercentage": 0.0,
+"playId": "401910136204"
+},
+{
+"homeWinPercentage": 0.917,
+"tiePercentage": 0.0,
+"playId": "401910136205"
+},
+{
+"homeWinPercentage": 0.91,
+"tiePercentage": 0.0,
+"playId": "401910136207"
+},
+{
+"homeWinPercentage": 0.902,
+"tiePercentage": 0.0,
+"playId": "401910136208"
+},
+{
+"homeWinPercentage": 0.902,
+"tiePercentage": 0.0,
+"playId": "401910136209"
+},
+{
+"homeWinPercentage": 0.91,
+"tiePercentage": 0.0,
+"playId": "401910136210"
+},
+{
+"homeWinPercentage": 0.912,
+"tiePercentage": 0.0,
+"playId": "401910136211"
+},
+{
+"homeWinPercentage": 0.922,
+"tiePercentage": 0.0,
+"playId": "401910136213"
+},
+{
+"homeWinPercentage": 0.922,
+"tiePercentage": 0.0,
+"playId": "401910136214"
+},
+{
+"homeWinPercentage": 0.922,
+"tiePercentage": 0.0,
+"playId": "401910136217"
+},
+{
+"homeWinPercentage": 0.922,
+"tiePercentage": 0.0,
+"playId": "401910136219"
+},
+{
+"homeWinPercentage": 0.902,
+"tiePercentage": 0.0,
+"playId": "401910136220"
+},
+{
+"homeWinPercentage": 0.893,
+"tiePercentage": 0.0,
+"playId": "401910136222"
+},
+{
+"homeWinPercentage": 0.89,
+"tiePercentage": 0.0,
+"playId": "401910136223"
+},
+{
+"homeWinPercentage": 0.901,
+"tiePercentage": 0.0,
+"playId": "401910136224"
+},
+{
+"homeWinPercentage": 0.912,
+"tiePercentage": 0.0,
+"playId": "401910136225"
+},
+{
+"homeWinPercentage": 0.919,
+"tiePercentage": 0.0,
+"playId": "401910136227"
+},
+{
+"homeWinPercentage": 0.922,
+"tiePercentage": 0.0,
+"playId": "401910136228"
+},
+{
+"homeWinPercentage": 0.912,
+"tiePercentage": 0.0,
+"playId": "401910136229"
+},
+{
+"homeWinPercentage": 0.895,
+"tiePercentage": 0.0,
+"playId": "401910136231"
+},
+{
+"homeWinPercentage": 0.892,
+"tiePercentage": 0.0,
+"playId": "401910136233"
+},
+{
+"homeWinPercentage": 0.901,
+"tiePercentage": 0.0,
+"playId": "401910136234"
+},
+{
+"homeWinPercentage": 0.921,
+"tiePercentage": 0.0,
+"playId": "401910136235"
+},
+{
+"homeWinPercentage": 0.93,
+"tiePercentage": 0.0,
+"playId": "401910136236"
+},
+{
+"homeWinPercentage": 0.93,
+"tiePercentage": 0.0,
+"playId": "401910136237"
+},
+{
+"homeWinPercentage": 0.923,
+"tiePercentage": 0.0,
+"playId": "401910136239"
+},
+{
+"homeWinPercentage": 0.92,
+"tiePercentage": 0.0,
+"playId": "401910136240"
+},
+{
+"homeWinPercentage": 0.905,
+"tiePercentage": 0.0,
+"playId": "401910136241"
+},
+{
+"homeWinPercentage": 0.903,
+"tiePercentage": 0.0,
+"playId": "401910136243"
+},
+{
+"homeWinPercentage": 0.912,
+"tiePercentage": 0.0,
+"playId": "401910136244"
+},
+{
+"homeWinPercentage": 0.929,
+"tiePercentage": 0.0,
+"playId": "401910136245"
+},
+{
+"homeWinPercentage": 0.936,
+"tiePercentage": 0.0,
+"playId": "401910136247"
+},
+{
+"homeWinPercentage": 0.938,
+"tiePercentage": 0.0,
+"playId": "401910136248"
+},
+{
+"homeWinPercentage": 0.948,
+"tiePercentage": 0.0,
+"playId": "401910136249"
+},
+{
+"homeWinPercentage": 0.943,
+"tiePercentage": 0.0,
+"playId": "401910136251"
+},
+{
+"homeWinPercentage": 0.938,
+"tiePercentage": 0.0,
+"playId": "401910136252"
+},
+{
+"homeWinPercentage": 0.938,
+"tiePercentage": 0.0,
+"playId": "401910136254"
+},
+{
+"homeWinPercentage": 0.929,
+"tiePercentage": 0.0,
+"playId": "401910136255"
+},
+{
+"homeWinPercentage": 0.929,
+"tiePercentage": 0.0,
+"playId": "401910136256"
+},
+{
+"homeWinPercentage": 0.938,
+"tiePercentage": 0.0,
+"playId": "401910136257"
+},
+{
+"homeWinPercentage": 0.938,
+"tiePercentage": 0.0,
+"playId": "401910136259"
+},
+{
+"homeWinPercentage": 0.951,
+"tiePercentage": 0.0,
+"playId": "401910136260"
+},
+{
+"homeWinPercentage": 0.938,
+"tiePercentage": 0.0,
+"playId": "401910136263"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136265"
+},
+{
+"homeWinPercentage": 0.942,
+"tiePercentage": 0.0,
+"playId": "401910136267"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136269"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136273"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136274"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136275"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136279"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136280"
+},
+{
+"homeWinPercentage": 0.939,
+"tiePercentage": 0.0,
+"playId": "401910136281"
+},
+{
+"homeWinPercentage": 0.946,
+"tiePercentage": 0.0,
+"playId": "401910136282"
+},
+{
+"homeWinPercentage": 0.94,
+"tiePercentage": 0.0,
+"playId": "401910136283"
+},
+{
+"homeWinPercentage": 0.946,
+"tiePercentage": 0.0,
+"playId": "401910136284"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136285"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136286"
+},
+{
+"homeWinPercentage": 0.946,
+"tiePercentage": 0.0,
+"playId": "401910136287"
+},
+{
+"homeWinPercentage": 0.94,
+"tiePercentage": 0.0,
+"playId": "401910136289"
+},
+{
+"homeWinPercentage": 0.946,
+"tiePercentage": 0.0,
+"playId": "401910136290"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136291"
+},
+{
+"homeWinPercentage": 0.957,
+"tiePercentage": 0.0,
+"playId": "401910136292"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136293"
+},
+{
+"homeWinPercentage": 0.957,
+"tiePercentage": 0.0,
+"playId": "401910136294"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136295"
+},
+{
+"homeWinPercentage": 0.946,
+"tiePercentage": 0.0,
+"playId": "401910136296"
+},
+{
+"homeWinPercentage": 0.955,
+"tiePercentage": 0.0,
+"playId": "401910136297"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136299"
+},
+{
+"homeWinPercentage": 0.959,
+"tiePercentage": 0.0,
+"playId": "401910136300"
+},
+{
+"homeWinPercentage": 0.959,
+"tiePercentage": 0.0,
+"playId": "401910136302"
+},
+{
+"homeWinPercentage": 0.967,
+"tiePercentage": 0.0,
+"playId": "401910136303"
+},
+{
+"homeWinPercentage": 0.968,
+"tiePercentage": 0.0,
+"playId": "401910136305"
+},
+{
+"homeWinPercentage": 0.964,
+"tiePercentage": 0.0,
+"playId": "401910136306"
+},
+{
+"homeWinPercentage": 0.959,
+"tiePercentage": 0.0,
+"playId": "401910136307"
+},
+{
+"homeWinPercentage": 0.948,
+"tiePercentage": 0.0,
+"playId": "401910136309"
+},
+{
+"homeWinPercentage": 0.959,
+"tiePercentage": 0.0,
+"playId": "401910136311"
+},
+{
+"homeWinPercentage": 0.959,
+"tiePercentage": 0.0,
+"playId": "401910136312"
+},
+{
+"homeWinPercentage": 0.952,
+"tiePercentage": 0.0,
+"playId": "401910136317"
+},
+{
+"homeWinPercentage": 0.959,
+"tiePercentage": 0.0,
+"playId": "401910136319"
+},
+{
+"homeWinPercentage": 0.969,
+"tiePercentage": 0.0,
+"playId": "401910136320"
+},
+{
+"homeWinPercentage": 0.979,
+"tiePercentage": 0.0,
+"playId": "401910136321"
+},
+{
+"homeWinPercentage": 0.974,
+"tiePercentage": 0.0,
+"playId": "401910136323"
+},
+{
+"homeWinPercentage": 0.97,
+"tiePercentage": 0.0,
+"playId": "401910136324"
+},
+{
+"homeWinPercentage": 0.978,
+"tiePercentage": 0.0,
+"playId": "401910136326"
+},
+{
+"homeWinPercentage": 0.972,
+"tiePercentage": 0.0,
+"playId": "401910136328"
+},
+{
+"homeWinPercentage": 0.975,
+"tiePercentage": 0.0,
+"playId": "401910136330"
+},
+{
+"homeWinPercentage": 0.978,
+"tiePercentage": 0.0,
+"playId": "401910136331"
+},
+{
+"homeWinPercentage": 0.978,
+"tiePercentage": 0.0,
+"playId": "401910136332"
+},
+{
+"homeWinPercentage": 0.984,
+"tiePercentage": 0.0,
+"playId": "401910136333"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136335"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136337"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136339"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136340"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136341"
+},
+{
+"homeWinPercentage": 0.994,
+"tiePercentage": 0.0,
+"playId": "401910136343"
+},
+{
+"homeWinPercentage": 0.994,
+"tiePercentage": 0.0,
+"playId": "401910136345"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136346"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136348"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136351"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136352"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136353"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136354"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136355"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136356"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136357"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136359"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136360"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136361"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136362"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136363"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136368"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136369"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136371"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136372"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136374"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136375"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136376"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136377"
+},
+{
+"homeWinPercentage": 0.994,
+"tiePercentage": 0.0,
+"playId": "401910136378"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136379"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136381"
+},
+{
+"homeWinPercentage": 0.994,
+"tiePercentage": 0.0,
+"playId": "401910136382"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136383"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136384"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136385"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136386"
+},
+{
+"homeWinPercentage": 0.991,
+"tiePercentage": 0.0,
+"playId": "401910136388"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136389"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136390"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136391"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136392"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136393"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136396"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136398"
+},
+{
+"homeWinPercentage": 0.989,
+"tiePercentage": 0.0,
+"playId": "401910136399"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136403"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136406"
+},
+{
+"homeWinPercentage": 0.987,
+"tiePercentage": 0.0,
+"playId": "401910136407"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136411"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136412"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136413"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136415"
+},
+{
+"homeWinPercentage": 0.993,
+"tiePercentage": 0.0,
+"playId": "401910136417"
+},
+{
+"homeWinPercentage": 0.99,
+"tiePercentage": 0.0,
+"playId": "401910136419"
+},
+{
+"homeWinPercentage": 0.989,
+"tiePercentage": 0.0,
+"playId": "401910136421"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136422"
+},
+{
+"homeWinPercentage": 0.984,
+"tiePercentage": 0.0,
+"playId": "401910136423"
+},
+{
+"homeWinPercentage": 0.986,
+"tiePercentage": 0.0,
+"playId": "401910136425"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136426"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136427"
+},
+{
+"homeWinPercentage": 0.986,
+"tiePercentage": 0.0,
+"playId": "401910136428"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136429"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136430"
+},
+{
+"homeWinPercentage": 0.988,
+"tiePercentage": 0.0,
+"playId": "401910136432"
+},
+{
+"homeWinPercentage": 0.992,
+"tiePercentage": 0.0,
+"playId": "401910136434"
+},
+{
+"homeWinPercentage": 0.994,
+"tiePercentage": 0.0,
+"playId": "401910136436"
+},
+{
+"homeWinPercentage": 0.996,
+"tiePercentage": 0.0,
+"playId": "401910136438"
+},
+{
+"homeWinPercentage": 0.996,
+"tiePercentage": 0.0,
+"playId": "401910136440"
+},
+{
+"homeWinPercentage": 0.996,
+"tiePercentage": 0.0,
+"playId": "401910136443"
+},
+{
+"homeWinPercentage": 0.997,
+"tiePercentage": 0.0,
+"playId": "401910136444"
+},
+{
+"homeWinPercentage": 0.997,
+"tiePercentage": 0.0,
+"playId": "401910136445"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136446"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136448"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136449"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136450"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136451"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136452"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136455"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136456"
+},
+{
+"homeWinPercentage": 0.997,
+"tiePercentage": 0.0,
+"playId": "401910136458"
+},
+{
+"homeWinPercentage": 0.997,
+"tiePercentage": 0.0,
+"playId": "401910136460"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136461"
+},
+{
+"homeWinPercentage": 0.998,
+"tiePercentage": 0.0,
+"playId": "401910136462"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136463"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136465"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136466"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136467"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136469"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136470"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136471"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136472"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136473"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136475"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136477"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136481"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136482"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136483"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136484"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136485"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136486"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136488"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136490"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136492"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136496"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136497"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136498"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136499"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136500"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136502"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136503"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136504"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136506"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136507"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136509"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136510"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136512"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136514"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136516"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136517"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136518"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136519"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136520"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136521"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136522"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136523"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136524"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136526"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136527"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136528"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136530"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136531"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136532"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136534"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136536"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136537"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136538"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136540"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136542"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136543"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136544"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136546"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136547"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136548"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136550"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136551"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136552"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136554"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136556"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136557"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136558"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136560"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136562"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136563"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136564"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136565"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136566"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136567"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136571"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136572"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136573"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136577"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136578"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136579"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136581"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136582"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136583"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136585"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136587"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136588"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136589"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136591"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136592"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136593"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136594"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136596"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136598"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136600"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136601"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136602"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136603"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136605"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136606"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136607"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136608"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136611"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136613"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136615"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136618"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136619"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136620"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136621"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136623"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136624"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136625"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136627"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136628"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136629"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136632"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136633"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136635"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136637"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136638"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136639"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136640"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136642"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136644"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136645"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136646"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136648"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136649"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136650"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136651"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136652"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136653"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136656"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136657"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136659"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136660"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136661"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136662"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136663"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136665"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136666"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136669"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136671"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136674"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136676"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136677"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136678"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136679"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136680"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136683"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136684"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136685"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136686"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136687"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136690"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136691"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136692"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136693"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136694"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136696"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136697"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136698"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136699"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136700"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136701"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136703"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136705"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136706"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136708"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136711"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136712"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136713"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136715"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136716"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136717"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136718"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136719"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136721"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136722"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136723"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136725"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136726"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136727"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136728"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136729"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136730"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136732"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136733"
+},
+{
+"homeWinPercentage": 0.999,
+"tiePercentage": 0.0,
+"playId": "401910136735"
+},
+{
+"homeWinPercentage": 1.0,
+"tiePercentage": 0.0,
+"playId": "401910136737"
+},
+{
+"homeWinPercentage": 1.0,
+"tiePercentage": 0.0,
+"playId": "401910136738"
+}
+],
 "meta": {
 "gp_topic": "gp-basketball-nba-401910136",
 "gameSwitcherEnabled": true,
@@ -30879,8 +30827,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 12.5,
-"displayValue": "12.5"
+"value": 13.0,
+"displayValue": "13"
 },
 {
 "name": "losses",
@@ -30889,8 +30837,8 @@
 "description": "Losses",
 "abbreviation": "L",
 "type": "losses",
-"value": 25.0,
-"displayValue": "25"
+"value": 26.0,
+"displayValue": "26"
 },
 {
 "name": "streak",
@@ -30899,8 +30847,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": -1.0,
-"displayValue": "L1"
+"value": -2.0,
+"displayValue": "L2"
 },
 {
 "name": "winPercent",
@@ -30909,8 +30857,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.2647059,
-"displayValue": ".265"
+"value": 0.25714287,
+"displayValue": ".257"
 },
 {
 "name": "wins",
@@ -30992,8 +30940,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": 13.0,
-"displayValue": "W13"
+"value": 14.0,
+"displayValue": "W14"
 },
 {
 "name": "winPercent",
@@ -31002,8 +30950,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.75757575,
-"displayValue": ".758"
+"value": 0.7647059,
+"displayValue": ".765"
 },
 {
 "name": "wins",
@@ -31012,8 +30960,8 @@
 "description": "Wins",
 "abbreviation": "W",
 "type": "wins",
-"value": 25.0,
-"displayValue": "25"
+"value": 26.0,
+"displayValue": "26"
 }
 ],
 "logo": [
@@ -31075,8 +31023,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": -1.0,
-"displayValue": "L1"
+"value": 1.0,
+"displayValue": "W1"
 },
 {
 "name": "winPercent",
@@ -31085,8 +31033,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.64705884,
-"displayValue": ".647"
+"value": 0.6571429,
+"displayValue": ".657"
 },
 {
 "name": "wins",
@@ -31095,8 +31043,8 @@
 "description": "Wins",
 "abbreviation": "W",
 "type": "wins",
-"value": 22.0,
-"displayValue": "22"
+"value": 23.0,
+"displayValue": "23"
 }
 ],
 "logo": [
@@ -31138,8 +31086,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 8.5,
-"displayValue": "8.5"
+"value": 9.0,
+"displayValue": "9"
 },
 {
 "name": "losses",
@@ -31241,8 +31189,8 @@
 "description": "Current Streak",
 "abbreviation": "STRK",
 "type": "streak",
-"value": 2.0,
-"displayValue": "W2"
+"value": 3.0,
+"displayValue": "W3"
 },
 {
 "name": "winPercent",
@@ -31251,8 +31199,8 @@
 "description": "Winning Percentage",
 "abbreviation": "PCT",
 "type": "winpercent",
-"value": 0.42424244,
-"displayValue": ".424"
+"value": 0.44117647,
+"displayValue": ".441"
 },
 {
 "name": "wins",
@@ -31261,8 +31209,8 @@
 "description": "Wins",
 "abbreviation": "W",
 "type": "wins",
-"value": 14.0,
-"displayValue": "14"
+"value": 15.0,
+"displayValue": "15"
 }
 ],
 "logo": [
@@ -31304,8 +31252,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "gamesbehind",
-"value": 12.5,
-"displayValue": "12.5"
+"value": 13.0,
+"displayValue": "13"
 },
 {
 "name": "losses",
